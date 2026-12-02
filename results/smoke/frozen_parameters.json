@@ -1,0 +1,20 @@
+{
+  "parameters": {
+    "coefficients": [
+      0.3,
+      0.5,
+      0.2
+    ],
+    "eta": 1.0,
+    "gamma": 0.5,
+    "evidence_k": 5,
+    "usefulness_k": 5,
+    "usefulness_temperature": 0.2,
+    "constraint_mix": 0.0,
+    "confidence_tau": 2.0,
+    "llm_tau": 3.0
+  },
+  "constant_gate": {
+    "confidence": 0.6000000000000001
+  }
+}

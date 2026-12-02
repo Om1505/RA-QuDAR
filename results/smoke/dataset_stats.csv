@@ -1,0 +1,4 @@
+dataset,split,documents,queries,judgments
+fiqa,dev,57638,12,34
+fiqa,test,57638,12,33
+scidocs,test,25657,12,357

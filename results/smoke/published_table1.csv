@@ -1,0 +1,35 @@
+dataset,method,Recall@10,nDCG@10,Precision@1
+fiqa,Original-Sparse,0.3135,0.25,0.2299
+scidocs,Original-Sparse,0.1655,0.1578,0.181
+fiqa,Original-Dense,0.1649,0.1299,0.1173
+scidocs,Original-Dense,0.1112,0.1031,0.116
+fiqa,Expanded-Sparse,0.2085,0.1496,0.1127
+scidocs,Expanded-Sparse,0.1497,0.137,0.146
+fiqa,Expanded-Dense,0.1835,0.1363,0.1049
+scidocs,Expanded-Dense,0.1487,0.139,0.157
+fiqa,Retriever Grid metric average,0.2787,0.2232,0.2044
+scidocs,Retriever Grid metric average,0.1597,0.1504,0.1703
+fiqa,Retriever Grid metric-wise maximum (oracle),0.3361,0.2718,0.25
+scidocs,Retriever Grid metric-wise maximum (oracle),0.1776,0.1683,0.197
+fiqa,DAT (adapted),0.2842,0.2332,0.2284
+scidocs,DAT (adapted),0.1614,0.1525,0.172
+fiqa,Query Sparse Grid metric average,0.2979,0.2303,0.1939
+scidocs,Query Sparse Grid metric average,0.1682,0.1583,0.1759
+fiqa,Query Sparse Grid metric-wise maximum (oracle),0.3404,0.2726,0.2423
+scidocs,Query Sparse Grid metric-wise maximum (oracle),0.1757,0.1666,0.188
+fiqa,Query Dense Grid metric average,0.1647,0.1262,0.1063
+scidocs,Query Dense Grid metric average,0.1362,0.1289,0.151
+fiqa,Query Dense Grid metric-wise maximum (oracle),0.181,0.1406,0.1265
+scidocs,Query Dense Grid metric-wise maximum (oracle),0.1479,0.1413,0.175
+fiqa,Dual Grid metric average,0.2779,0.2143,0.1806
+scidocs,Dual Grid metric average,0.1715,0.1615,0.182
+fiqa,Dual Grid metric-wise maximum (oracle),0.3715,0.2915,0.2562
+scidocs,Dual Grid metric-wise maximum (oracle),0.1917,0.1813,0.206
+fiqa,QuDAR-simple (RRF),0.3219,0.2461,0.1944
+scidocs,QuDAR-simple (RRF),0.1893,0.1757,0.195
+fiqa,QuDAR-simple (Equal),0.3402,0.2654,0.2284
+scidocs,QuDAR-simple (Equal),0.1906,0.1792,0.2
+fiqa,QuDAR-confidence,0.3438,0.2684,0.233
+scidocs,QuDAR-confidence,0.192,0.1799,0.199
+fiqa,QuDAR-llm,0.3639,0.2837,0.2454
+scidocs,QuDAR-llm,0.192,0.1816,0.205

@@ -1,0 +1,1090 @@
+[
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest improvement",
+    "qid": "4700",
+    "query": "Better to get loan from finance company or bank considering the drop of credit score?",
+    "expansion": "When deciding between getting a loan from a finance company versus a traditional bank, it's crucial to consider several factors, including your financial situation and creditworthiness. A finance company typically offers more flexible terms and may have lower interest rates compared to banks, which can make them an attractive option for those looking to secure financing quickly. However, their reputation and customer service might vary, potentially leading to less personalized assistance. On the other hand, banks generally provide better security features and stricter underwriting criteria, ensuring higher levels of trust and reliability. Additionally, banks often offer longer repayment periods and more options for managing debt, such as balance transfers and cash",
+    "C": 0.8330843448638916,
+    "E": 0.18901935182511806,
+    "U": 0.20835304939655155,
+    "R": 0.38610558925103683,
+    "claims": [
+      {
+        "claim": "When deciding between getting a loan from a finance company versus a traditional bank, it's crucial to consider several factors, including your financial situation and creditworthiness.",
+        "support_doc": "458312",
+        "support_chunk": 0,
+        "support_text": "In general, you would have to be the age of majority (generally, 18) to take out a loan. Additionally, your credit rating must be sufficient for the bank or loan company to be comfortable loaning you money.",
+        "contradiction_doc": "345137",
+        "contradiction_text": "If your primary concern is a drop in your credit score, go to a mortgage broker instead of multiple banks and finance companies. Each time you ask a bank or financial institution for a loan, they do a hard pull on your credit rating which costs you a couple of points. Visit a dozen lenders and you'll lose 24 points. You will also be signalling to lenders that you're shopping for money. If you visit a mortgage broker he does a single hard pull on your credit score and offers your loan query to a dozen or more lenders, some of which you may not have even heard of. This costs you 2 points instead of 24. If you are only going to visit one financial institution or another specific one, the drop in credit score is the same couple of points. The above answer only applies if you make loan inquiries at multiple institutions.",
+        "entailment": 0.9486384987831116,
+        "contradiction": 0.007083479315042496,
+        "neutral": 0.05135331302881241,
+        "score": 0.9450967591255903,
+        "status": "supported candidate"
+      },
+      {
+        "claim": "A finance company typically offers more flexible terms and may have lower interest rates compared to banks, which can make them an attractive option for those looking to secure financing quickly.",
+        "support_doc": "474184",
+        "support_chunk": 0,
+        "support_text": "I suggest you to apply for a car loan in other banks like DCU or wells fargo, you might get the loan with not the best rate, but after a year you can refinance your loan with a better rate in a different bank since you are going to have a better credit as long as you make your payments in time. I bought a Jetta 2014 last year, my loan is from Wells Fargo. Like you, my credit was low before the loan because I didn't have too much credit history. They gave me the loan with a 8.9% of interest.",
+        "contradiction_doc": "566234",
+        "contradiction_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "entailment": 0.0015978956362232566,
+        "contradiction": 0.008678367361426353,
+        "neutral": 0.9982269406318665,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "However, their reputation and customer service might vary, potentially leading to less personalized assistance.",
+        "support_doc": "566234",
+        "support_chunk": 0,
+        "support_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "contradiction_doc": "566234",
+        "contradiction_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "entailment": 0.0004215299850329757,
+        "contradiction": 0.0011600874131545424,
+        "neutral": 0.9984183311462402,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "On the other hand, banks generally provide better security features and stricter underwriting criteria, ensuring higher levels of trust and reliability.",
+        "support_doc": "566234",
+        "support_chunk": 0,
+        "support_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "contradiction_doc": "566234",
+        "contradiction_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "entailment": 0.000512232247274369,
+        "contradiction": 0.0017071649199351668,
+        "neutral": 0.9977806210517883,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Additionally, banks often offer longer repayment periods and more options for managing debt, such as balance transfers and cash",
+        "support_doc": "566234",
+        "support_chunk": 0,
+        "support_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "contradiction_doc": "345137",
+        "contradiction_text": "If your primary concern is a drop in your credit score, go to a mortgage broker instead of multiple banks and finance companies. Each time you ask a bank or financial institution for a loan, they do a hard pull on your credit rating which costs you a couple of points. Visit a dozen lenders and you'll lose 24 points. You will also be signalling to lenders that you're shopping for money. If you visit a mortgage broker he does a single hard pull on your credit score and offers your loan query to a dozen or more lenders, some of which you may not have even heard of. This costs you 2 points instead of 24. If you are only going to visit one financial institution or another specific one, the drop in credit score is the same couple of points. The above answer only applies if you make loan inquiries at multiple institutions.",
+        "entailment": 0.00024853579816408455,
+        "contradiction": 0.001590436790138483,
+        "neutral": 0.9983336329460144,
+        "score": 0,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.2577656956101,
+      0.24223852214402986,
+      0.25675210780667884,
+      0.24324367443919134
+    ],
+    "adjusted": [
+      0.3719265467163345,
+      0.3495226035002587,
+      0.1430382422267363,
+      0.13551260755667058
+    ],
+    "base_docs": [
+      [
+        "486604",
+        "Apart from the reasons currently given (which have to do with personal relations), wouldn't a good reason to take the loan from the bank be to build up a credit history and/or improve your credit score?"
+      ],
+      [
+        "545123",
+        "You walk into the finance company with a written quote from the supplier for the equipment you want to buy. You then fill out forms and sign a promissory note. The finance company then writes out a check to the supplier for the amount of the quoted equipment. Usually you need to provide at least 3 things: They will require you to provide your social security number and sign a document allowing them to check your credit history which they will look up using the social security number. Note that banks will generally give better rates on a personal loan than a finance company. People usually only use finance companies when their credit is so bad that a bank will not loan them money. Heating and cooling companies that provide equipment will often loan the money to buy that equipment. As a point of advice, it is generally poor financial management to take out personal loans and may indicate a person that is wasting money or be in financial difficulties. For personal loan items (furniture, cars, clothing, jewelry, etc) you are far better off saving money to buy the item, not borrowing beyond your means. If you need a new furnace and it is an emergency, for example, if it were winter (which it is not) and your furnace could not be repaired, then that might justifiable. But borrowing money at a high rate to just upgrade a furnace or get a luxury like AC is unwise."
+      ],
+      [
+        "456440",
+        "A bank can reject a loan if they feel you do not meet the eligibility criteria.  You can talk to few banks and find out."
+      ],
+      [
+        "26263",
+        "Get in touch with a reliable company if you are looking for a range of small business financing solutions. Such companies offer consolidation loans to help smaller businesses take care of their previous obligations and this way manage their finances better"
+      ],
+      [
+        "458312",
+        "In general, you would have to be the age of majority (generally, 18) to take out a loan. Additionally, your credit rating must be sufficient for the bank or loan company to be comfortable loaning you money."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "486604",
+        "Apart from the reasons currently given (which have to do with personal relations), wouldn't a good reason to take the loan from the bank be to build up a credit history and/or improve your credit score?"
+      ],
+      [
+        "345137",
+        "If your primary concern is a drop in your credit score, go to a mortgage broker instead of multiple banks and finance companies. Each time you ask a bank or financial institution for a loan, they do a hard pull on your credit rating which costs you a couple of points. Visit a dozen lenders and you'll lose 24 points. You will also be signalling to lenders that you're shopping for money. If you visit a mortgage broker he does a single hard pull on your credit score and offers your loan query to a dozen or more lenders, some of which you may not have even heard of. This costs you 2 points instead of 24. If you are only going to visit one financial institution or another specific one, the drop in credit score is the same couple of points. The above answer only applies if you make loan inquiries at multiple institutions."
+      ],
+      [
+        "456440",
+        "A bank can reject a loan if they feel you do not meet the eligibility criteria.  You can talk to few banks and find out."
+      ],
+      [
+        "566234",
+        "Generally speaking personal loans have higher rates than car loans.  During fairly recent times, the market for car loans has become very competitive.  A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate.  In comparison personal loans are typically in the 10-14% range.   Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan.  Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score?  There is no correlation between credit score and wealth.  There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time.  One will always be limited by income when the amount able to borrow is calculated regardless of score.   I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc..  By why credit score?  This is further complicated by a evolving algorithm.  Attempts to game the score today, may not work in the future."
+      ],
+      [
+        "26263",
+        "Get in touch with a reliable company if you are looking for a range of small business financing solutions. Such companies offer consolidation loans to help smaller businesses take care of their previous obligations and this way manage their finances better"
+      ]
+    ],
+    "delta": 0.27472256646343535
+  },
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest degradation",
+    "qid": "10809",
+    "query": "Definitions of leverage and of leverage factor",
+    "expansion": "Leverage and leverage factor refer to financial concepts used in investment analysis and portfolio management. Leverage involves using borrowed funds to amplify returns on investments, allowing investors to potentially achieve higher gains but also increasing risk. A leverage factor quantifies the extent to which an investor uses debt financing relative to their equity capital. For instance, if an investor has 100% equity and borrows $50 million to invest in assets worth $100 million, they have a leverage ratio of 2:1 (50/25). Understanding these metrics helps investors assess the potential impact of borrowing on overall portfolio performance and manage associated",
+    "C": 0.9063060879707336,
+    "E": 0.19011337086558341,
+    "U": 0.5808504394807316,
+    "R": 0.4831185997201581,
+    "claims": [
+      {
+        "claim": "Leverage and leverage factor refer to financial concepts used in investment analysis and portfolio management.",
+        "support_doc": "334436",
+        "support_chunk": 0,
+        "support_text": "I wouldn't use it to take leverage unless you don't mind loosing your entire investment (this is a possibility as shares are already quite volatile). However, you don't have to take leverage and still trade CFDs. Benefits of doing so: Disadvantages:",
+        "contradiction_doc": "314410",
+        "contradiction_text": "\"None of the previous answers (which are all good) mention margin accounts (loans from your broker). You may also have heard them described as \"\"leverage\"\". It may seem odd to mention this rather narrow form of debt here, but it's important because overuse of leverage has played a large part in pretty much every financial crisis you can think of (including the most recent one). As the Investopedia definitions indicate, leverage magnifies gains, but also magnifies losses. I consider margin/leverage to be \"\"bad\"\" debt.\"",
+        "entailment": 0.0037518597673624754,
+        "contradiction": 0.01542901061475277,
+        "neutral": 0.9925642609596252,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Leverage involves using borrowed funds to amplify returns on investments, allowing investors to potentially achieve higher gains but also increasing risk.",
+        "support_doc": "314410",
+        "support_chunk": 0,
+        "support_text": "\"None of the previous answers (which are all good) mention margin accounts (loans from your broker). You may also have heard them described as \"\"leverage\"\". It may seem odd to mention this rather narrow form of debt here, but it's important because overuse of leverage has played a large part in pretty much every financial crisis you can think of (including the most recent one). As the Investopedia definitions indicate, leverage magnifies gains, but also magnifies losses. I consider margin/leverage to be \"\"bad\"\" debt.\"",
+        "contradiction_doc": "334436",
+        "contradiction_text": "I wouldn't use it to take leverage unless you don't mind loosing your entire investment (this is a possibility as shares are already quite volatile). However, you don't have to take leverage and still trade CFDs. Benefits of doing so: Disadvantages:",
+        "entailment": 0.9546687006950378,
+        "contradiction": 0.008203692734241486,
+        "neutral": 0.04526481032371521,
+        "score": 0.9505668543279171,
+        "status": "supported candidate"
+      },
+      {
+        "claim": "A leverage factor quantifies the extent to which an investor uses debt financing relative to their equity capital.",
+        "support_doc": "334436",
+        "support_chunk": 0,
+        "support_text": "I wouldn't use it to take leverage unless you don't mind loosing your entire investment (this is a possibility as shares are already quite volatile). However, you don't have to take leverage and still trade CFDs. Benefits of doing so: Disadvantages:",
+        "contradiction_doc": "334436",
+        "contradiction_text": "I wouldn't use it to take leverage unless you don't mind loosing your entire investment (this is a possibility as shares are already quite volatile). However, you don't have to take leverage and still trade CFDs. Benefits of doing so: Disadvantages:",
+        "entailment": 0.0014226463390514255,
+        "contradiction": 0.006590825039893389,
+        "neutral": 0.9919865131378174,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "For instance, if an investor has 100% equity and borrows $50 million to invest in assets worth $100 million, they have a leverage ratio of 2:1 (50/25).",
+        "support_doc": "306815",
+        "support_chunk": 0,
+        "support_text": "Yes, more leverage increases the variance of your individual portfolio (variance of your personal net worth). The simple way to think about it is that if you only own only 50% of your risky assets, then you can own twice as many risky assets. That means they will move around twice as much (in absolute terms). Expected returns and risk (if risk is variance) both go up. If you lend rather than borrow, then you might have only half your net worth in risky assets, and then your expected returns and variation in returns will go down. Note, the practice of using leverage differs from portfolio theory in a couple important ways.",
+        "contradiction_doc": "334436",
+        "contradiction_text": "I wouldn't use it to take leverage unless you don't mind loosing your entire investment (this is a possibility as shares are already quite volatile). However, you don't have to take leverage and still trade CFDs. Benefits of doing so: Disadvantages:",
+        "entailment": 0.0029516019858419895,
+        "contradiction": 0.964687168598175,
+        "neutral": 0.9924435019493103,
+        "score": 0,
+        "status": "contradiction candidate"
+      },
+      {
+        "claim": "Understanding these metrics helps investors assess the potential impact of borrowing on overall portfolio performance and manage associated",
+        "support_doc": "306815",
+        "support_chunk": 0,
+        "support_text": "Yes, more leverage increases the variance of your individual portfolio (variance of your personal net worth). The simple way to think about it is that if you only own only 50% of your risky assets, then you can own twice as many risky assets. That means they will move around twice as much (in absolute terms). Expected returns and risk (if risk is variance) both go up. If you lend rather than borrow, then you might have only half your net worth in risky assets, and then your expected returns and variation in returns will go down. Note, the practice of using leverage differs from portfolio theory in a couple important ways.",
+        "contradiction_doc": "334436",
+        "contradiction_text": "I wouldn't use it to take leverage unless you don't mind loosing your entire investment (this is a possibility as shares are already quite volatile). However, you don't have to take leverage and still trade CFDs. Benefits of doing so: Disadvantages:",
+        "entailment": 0.0004599408130161464,
+        "contradiction": 0.004063813015818596,
+        "neutral": 0.99935382604599,
+        "score": 0,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.25133141811291915,
+      0.2528894106888416,
+      0.24039752346526233,
+      0.25538164773297706
+    ],
+    "adjusted": [
+      0.33792869965114486,
+      0.34002350502486484,
+      0.15615721057062817,
+      0.16589058475336227
+    ],
+    "base_docs": [
+      [
+        "543811",
+        "\"I think to some extent you may be confusing the terms margin and leverage. From Investopedia Two concepts that are important to traders are margin and leverage. Margin is a loan extended by your broker that allows you to leverage the funds and securities in your account to enter larger trades. In order to use margin, you must open and be approved for a margin account. The loan is collateralized by the securities and cash in your margin account. The borrowed money doesn't come free, however; it has to be paid back with interest. If you are a day trader or scalper this may not be a concern; but if you are a swing trader, you can expect to pay between 5 and 10% interest on the borrowed money, or margin. Going hand-in-hand with margin is leverage; you use margin to create leverage. Leverage is the increased buying power that is available to margin account holders.  Essentially, leverage allows you to pay less than full price for a trade, giving you the ability to enter larger positions than would be possible with your account funds alone. Leverage is expressed as a ratio. A 2:1 leverage, for example, means that you would be able to hold a position that is twice the value of your trading account. If you had $25,000 in your trading account with 2:1 leverage, you would be able to purchase $50,000 worth of stock. Margin refers to essentially buying with borrowed money.  This must be paid back, with interest.  You also may have a \"\"margin call\"\" forcing you to liquidate assets if you go beyond your margin limits. Leverage can be achieved in a number of ways when investing, one of which is investing with a margin account.\""
+      ],
+      [
+        "93890",
+        "\"The main difference between a bull market and a bear market is due the \"\"the leverage effect\"\". http://www.princeton.edu/~yacine/leverage.pdf The leverage effect refers to the observed tendency of an asset’s   volatility to be negatively correlated with the asset’s returns.   Typically, rising asset prices are accompanied by declining   volatility, and vice versa. The term “leverage” refers to one possible   economic interpretation of this phenomenon, developed in Black (1976)   and Christie (1982): as asset prices decline, companies become   mechanically more leveraged since the relative value of their debt   rises relative to that of their equity. As a result, it is natural to   expect that their stock becomes riskier, hence more volatile. More volatile assets in a bear market are not such good investments as less volatile assets in a bull market.\""
+      ],
+      [
+        "286141",
+        "This would clear out a lot more. 1) Leverage is the act of taking on debt in lieu of the equity you hold. Not always related to firms, it applies to personal situations too. When you take a loan, you get a certain %age of the loan, the bank establishes your equity by looking at your past financial records and then decides the amount it is going to lend, deciding on the safest leverage. In the current action leverage is the whole act of borrowing yen and profiting from it. The leverage factor mentions the amount of leverage happening. 10000 yen being borrowed with an equity of 1000 yen. 2) Commercial banks: 10 to 1 -> They don't deal in complicated investments, derivatives except for hedging, and are under stricter controls of the government. They have to have certain amount of liquidity and can loan out the rest for business. Investment banks: 30 to 1 -> Their main idea is making money and trade heavily. Their deposits are limited by the amount clients have deposited. And as their main motive is to get maximum returns from the available amount, they trade heavily. Derivatives, one of the instruments, are structured on underlyings and sometimes in multiple layers which build up quite a bit of leverage. And all of the trades happen on margins. You don't invest $10k to buy $10k of a traded stock. You put in, maybe $500 to take up the position and borrow the rest of the amount per se. It improves liquidity in the markets and increases efficiency. Else you could do only with what you have. So these margins add up to the leverage the bank is taking on."
+      ],
+      [
+        "306815",
+        "Yes, more leverage increases the variance of your individual portfolio (variance of your personal net worth). The simple way to think about it is that if you only own only 50% of your risky assets, then you can own twice as many risky assets. That means they will move around twice as much (in absolute terms). Expected returns and risk (if risk is variance) both go up. If you lend rather than borrow, then you might have only half your net worth in risky assets, and then your expected returns and variation in returns will go down. Note, the practice of using leverage differs from portfolio theory in a couple important ways."
+      ],
+      [
+        "153179",
+        "Its the relative leverage available to retail traders between the two.  In the US one can trade equities with 2:1 leverage while with commodities the leverage can go much higher.  Combine this with the highly volatile nature of commodities, and it makes losing BIG too easy for the average trader."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "93890",
+        "\"The main difference between a bull market and a bear market is due the \"\"the leverage effect\"\". http://www.princeton.edu/~yacine/leverage.pdf The leverage effect refers to the observed tendency of an asset’s   volatility to be negatively correlated with the asset’s returns.   Typically, rising asset prices are accompanied by declining   volatility, and vice versa. The term “leverage” refers to one possible   economic interpretation of this phenomenon, developed in Black (1976)   and Christie (1982): as asset prices decline, companies become   mechanically more leveraged since the relative value of their debt   rises relative to that of their equity. As a result, it is natural to   expect that their stock becomes riskier, hence more volatile. More volatile assets in a bear market are not such good investments as less volatile assets in a bull market.\""
+      ],
+      [
+        "543811",
+        "\"I think to some extent you may be confusing the terms margin and leverage. From Investopedia Two concepts that are important to traders are margin and leverage. Margin is a loan extended by your broker that allows you to leverage the funds and securities in your account to enter larger trades. In order to use margin, you must open and be approved for a margin account. The loan is collateralized by the securities and cash in your margin account. The borrowed money doesn't come free, however; it has to be paid back with interest. If you are a day trader or scalper this may not be a concern; but if you are a swing trader, you can expect to pay between 5 and 10% interest on the borrowed money, or margin. Going hand-in-hand with margin is leverage; you use margin to create leverage. Leverage is the increased buying power that is available to margin account holders.  Essentially, leverage allows you to pay less than full price for a trade, giving you the ability to enter larger positions than would be possible with your account funds alone. Leverage is expressed as a ratio. A 2:1 leverage, for example, means that you would be able to hold a position that is twice the value of your trading account. If you had $25,000 in your trading account with 2:1 leverage, you would be able to purchase $50,000 worth of stock. Margin refers to essentially buying with borrowed money.  This must be paid back, with interest.  You also may have a \"\"margin call\"\" forcing you to liquidate assets if you go beyond your margin limits. Leverage can be achieved in a number of ways when investing, one of which is investing with a margin account.\""
+      ],
+      [
+        "306815",
+        "Yes, more leverage increases the variance of your individual portfolio (variance of your personal net worth). The simple way to think about it is that if you only own only 50% of your risky assets, then you can own twice as many risky assets. That means they will move around twice as much (in absolute terms). Expected returns and risk (if risk is variance) both go up. If you lend rather than borrow, then you might have only half your net worth in risky assets, and then your expected returns and variation in returns will go down. Note, the practice of using leverage differs from portfolio theory in a couple important ways."
+      ],
+      [
+        "153179",
+        "Its the relative leverage available to retail traders between the two.  In the US one can trade equities with 2:1 leverage while with commodities the leverage can go much higher.  Combine this with the highly volatile nature of commodities, and it makes losing BIG too easy for the average trader."
+      ],
+      [
+        "286141",
+        "This would clear out a lot more. 1) Leverage is the act of taking on debt in lieu of the equity you hold. Not always related to firms, it applies to personal situations too. When you take a loan, you get a certain %age of the loan, the bank establishes your equity by looking at your past financial records and then decides the amount it is going to lend, deciding on the safest leverage. In the current action leverage is the whole act of borrowing yen and profiting from it. The leverage factor mentions the amount of leverage happening. 10000 yen being borrowed with an equity of 1000 yen. 2) Commercial banks: 10 to 1 -> They don't deal in complicated investments, derivatives except for hedging, and are under stricter controls of the government. They have to have certain amount of liquidity and can loan out the rest for business. Investment banks: 30 to 1 -> Their main idea is making money and trade heavily. Their deposits are limited by the amount clients have deposited. And as their main motive is to get maximum returns from the available amount, they trade heavily. Derivatives, one of the instruments, are structured on underlyings and sometimes in multiple layers which build up quite a bit of leverage. And all of the trades happen on margins. You don't invest $10k to buy $10k of a traded stock. You put in, maybe $500 to take up the position and borrow the rest of the amount per se. It improves liquidity in the markets and increases efficiency. Else you could do only with what you have. So these margins add up to the leverage the bank is taking on."
+      ]
+    ],
+    "delta": -0.20113852595695816
+  },
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest expansion benefit",
+    "qid": "4265",
+    "query": "Does it make any sense to directly contribute to reducing the US national debt?",
+    "expansion": "The question of whether direct contributions can effectively reduce the US national debt is complex and multifaceted. Direct contributions refer to financial transfers from individuals, businesses, or other entities to government programs aimed at addressing fiscal imbalances. While these contributions may have some impact on reducing the national debt over time, their effectiveness varies significantly depending on several factors.\n\nFirstly, the nature of the contribution matters greatly. For instance, if an individual decides to pay off a portion of their own personal debt rather than contributing to a public program, such as Social Security or Medicare, the overall reduction in the national debt would likely be minimal. Conversely, if a corporation",
+    "C": 0.8651129603385925,
+    "E": 0.1452814427514871,
+    "U": 0.6521368657985706,
+    "R": 0.46260198263703545,
+    "claims": [
+      {
+        "claim": "The question of whether direct contributions can effectively reduce the US national debt is complex and multifaceted.",
+        "support_doc": "157553",
+        "support_chunk": 0,
+        "support_text": "No, it makes no sense. The US national debt is different from other debt on TWO KEY WAYS : 1.) The national debt is not money we owe to our government IT IS MONEY WE OWE TO OURSELVES. 2.) If the GNP of our country can grow at a rate equal to or greater than the national debt interest, then the figure of national debt has no bearing on anything. So a more philanthropic endeavor would be to help grow the economy.",
+        "contradiction_doc": "190325",
+        "contradiction_text": "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs. You can roll over amounts from Archer MSAs and other HSAs into an HSA. You do not have to be an eligible individual to make a rollover contribution from your existing HSA to a new HSA. Rollover contributions do not need to be in cash. Rollovers are not subject to the annual contribution limits. You must roll over the amount within 60 days after the date of receipt. You can make only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to the trustee of another HSA, the transfer is not considered a rollover. There is no limit on the number of these transfers. Do not include the amount transferred in income, deduct it as a contribution, or include it as a distribution on Form",
+        "entailment": 0.0007503596716560423,
+        "contradiction": 0.013489455915987492,
+        "neutral": 0.9990418553352356,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Direct contributions refer to financial transfers from individuals, businesses, or other entities to government programs aimed at addressing fiscal imbalances.",
+        "support_doc": "157553",
+        "support_chunk": 0,
+        "support_text": "No, it makes no sense. The US national debt is different from other debt on TWO KEY WAYS : 1.) The national debt is not money we owe to our government IT IS MONEY WE OWE TO OURSELVES. 2.) If the GNP of our country can grow at a rate equal to or greater than the national debt interest, then the figure of national debt has no bearing on anything. So a more philanthropic endeavor would be to help grow the economy.",
+        "contradiction_doc": "190325",
+        "contradiction_text": "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs. You can roll over amounts from Archer MSAs and other HSAs into an HSA. You do not have to be an eligible individual to make a rollover contribution from your existing HSA to a new HSA. Rollover contributions do not need to be in cash. Rollovers are not subject to the annual contribution limits. You must roll over the amount within 60 days after the date of receipt. You can make only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to the trustee of another HSA, the transfer is not considered a rollover. There is no limit on the number of these transfers. Do not include the amount transferred in income, deduct it as a contribution, or include it as a distribution on Form",
+        "entailment": 0.0011009594891220331,
+        "contradiction": 0.05626291781663895,
+        "neutral": 0.9918118715286255,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "While these contributions may have some impact on reducing the national debt over time, their effectiveness varies significantly depending on several factors.",
+        "support_doc": "157553",
+        "support_chunk": 0,
+        "support_text": "No, it makes no sense. The US national debt is different from other debt on TWO KEY WAYS : 1.) The national debt is not money we owe to our government IT IS MONEY WE OWE TO OURSELVES. 2.) If the GNP of our country can grow at a rate equal to or greater than the national debt interest, then the figure of national debt has no bearing on anything. So a more philanthropic endeavor would be to help grow the economy.",
+        "contradiction_doc": "190325",
+        "contradiction_text": "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs. You can roll over amounts from Archer MSAs and other HSAs into an HSA. You do not have to be an eligible individual to make a rollover contribution from your existing HSA to a new HSA. Rollover contributions do not need to be in cash. Rollovers are not subject to the annual contribution limits. You must roll over the amount within 60 days after the date of receipt. You can make only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to the trustee of another HSA, the transfer is not considered a rollover. There is no limit on the number of these transfers. Do not include the amount transferred in income, deduct it as a contribution, or include it as a distribution on Form",
+        "entailment": 0.0003548875101841986,
+        "contradiction": 0.03736305609345436,
+        "neutral": 0.9994447827339172,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Firstly, the nature of the contribution matters greatly.",
+        "support_doc": "157553",
+        "support_chunk": 0,
+        "support_text": "No, it makes no sense. The US national debt is different from other debt on TWO KEY WAYS : 1.) The national debt is not money we owe to our government IT IS MONEY WE OWE TO OURSELVES. 2.) If the GNP of our country can grow at a rate equal to or greater than the national debt interest, then the figure of national debt has no bearing on anything. So a more philanthropic endeavor would be to help grow the economy.",
+        "contradiction_doc": "190325",
+        "contradiction_text": "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs. You can roll over amounts from Archer MSAs and other HSAs into an HSA. You do not have to be an eligible individual to make a rollover contribution from your existing HSA to a new HSA. Rollover contributions do not need to be in cash. Rollovers are not subject to the annual contribution limits. You must roll over the amount within 60 days after the date of receipt. You can make only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to the trustee of another HSA, the transfer is not considered a rollover. There is no limit on the number of these transfers. Do not include the amount transferred in income, deduct it as a contribution, or include it as a distribution on Form",
+        "entailment": 0.957240879535675,
+        "contradiction": 0.17110444605350494,
+        "neutral": 0.04183027148246765,
+        "score": 0.8716886565089226,
+        "status": "supported candidate"
+      },
+      {
+        "claim": "For instance, if an individual decides to pay off a portion of their own personal debt rather than contributing to a public program, such as Social Security or Medicare, the overall reduction in the national debt would likely be minimal.",
+        "support_doc": "157553",
+        "support_chunk": 0,
+        "support_text": "No, it makes no sense. The US national debt is different from other debt on TWO KEY WAYS : 1.) The national debt is not money we owe to our government IT IS MONEY WE OWE TO OURSELVES. 2.) If the GNP of our country can grow at a rate equal to or greater than the national debt interest, then the figure of national debt has no bearing on anything. So a more philanthropic endeavor would be to help grow the economy.",
+        "contradiction_doc": "190325",
+        "contradiction_text": "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs. You can roll over amounts from Archer MSAs and other HSAs into an HSA. You do not have to be an eligible individual to make a rollover contribution from your existing HSA to a new HSA. Rollover contributions do not need to be in cash. Rollovers are not subject to the annual contribution limits. You must roll over the amount within 60 days after the date of receipt. You can make only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to the trustee of another HSA, the transfer is not considered a rollover. There is no limit on the number of these transfers. Do not include the amount transferred in income, deduct it as a contribution, or include it as a distribution on Form",
+        "entailment": 0.001803595689125359,
+        "contradiction": 0.14051418006420135,
+        "neutral": 0.9976074695587158,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Conversely, if a corporation",
+        "support_doc": "190325",
+        "support_chunk": 0,
+        "support_text": "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs. You can roll over amounts from Archer MSAs and other HSAs into an HSA. You do not have to be an eligible individual to make a rollover contribution from your existing HSA to a new HSA. Rollover contributions do not need to be in cash. Rollovers are not subject to the annual contribution limits. You must roll over the amount within 60 days after the date of receipt. You can make only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to the trustee of another HSA, the transfer is not considered a rollover. There is no limit on the number of these transfers. Do not include the amount transferred in income, deduct it as a contribution, or include it as a distribution on Form",
+        "contradiction_doc": "190325",
+        "contradiction_text": "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs. You can roll over amounts from Archer MSAs and other HSAs into an HSA. You do not have to be an eligible individual to make a rollover contribution from your existing HSA to a new HSA. Rollover contributions do not need to be in cash. Rollovers are not subject to the annual contribution limits. You must roll over the amount within 60 days after the date of receipt. You can make only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to the trustee of another HSA, the transfer is not considered a rollover. There is no limit on the number of these transfers. Do not include the amount transferred in income, deduct it as a contribution, or include it as a distribution on Form",
+        "entailment": 0.0002796946500893682,
+        "contradiction": 0.006966395769268274,
+        "neutral": 0.9927539229393005,
+        "score": 0,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.2455130040705522,
+      0.25901640616184923,
+      0.24812409251749065,
+      0.24734649725010785
+    ],
+    "adjusted": [
+      0.3346071467584526,
+      0.3530107945098466,
+      0.15643615674122,
+      0.1559459019904809
+    ],
+    "base_docs": [
+      [
+        "157553",
+        "No, it makes no sense.   The US national debt is different from other debt on TWO KEY WAYS : 1.) The national debt is not money we owe to our government IT IS MONEY WE OWE TO OURSELVES. 2.) If the GNP of our country can grow at a rate equal to or greater than the national debt interest, then the figure of national debt has no bearing on anything. So a more philanthropic endeavor would be to help grow the economy."
+      ],
+      [
+        "90189",
+        "It's amazing that there is this assumption that Government does not contribute to a nation's economy. In the US, so many radical right wingers want to remove government taxation and spending entirely because they honestly believe that it has zero effect on the economy. These were the sort of people who were getting excited during the debt limit debate in the US a few years back.  As for me, I would love to see American politicians decide on principle to cut government spending by 75% (no medicare, no NASA, etc). The resulting economic and social collapse would kill off that ideology for a few generations at least."
+      ],
+      [
+        "190325",
+        "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not   deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs.   You can roll over amounts from Archer   MSAs and other HSAs into an HSA. You do not have to be an eligible   individual to make a rollover contribution from your existing HSA to a   new HSA. Rollover contributions do not need to be in cash. Rollovers   are not subject to the annual contribution limits.   You must roll   over the amount within 60 days after the date of receipt. You can make   only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to   the trustee of another HSA, the transfer is not considered a rollover.   There is no limit on the number of these transfers. Do not include the   amount transferred in income, deduct it as a contribution, or include   it as a distribution on Form 8889, line 14a. (italics mine) So if you transfer the money yourself, you can only do it once per year, but there are no limits to when or how many times you can instruct the old HSA trustee to transfer funds directly to the new trustee.\""
+      ],
+      [
+        "529543",
+        "\"I may be missing something here, but I don't think this is a disadvantage. The fact that the employer contribution will be taxed is the same as it would be if it were a match in a traditional account, so the amount you lose to taxes on it is a wash. The employer contribution is only smaller if you can't afford to contribute as much to the Roth because it's post-tax, and therefore your contribution is under the cap for the match. If you're contributing the maximum the employer will match or higher, then I don't think there's any disadvantage on the match portion. First, the 5% cap on employer contributions is calculated on the gross, even in a Roth account. Second, the taxing of the amount contributed to a Roth does not reduce the dollar amount that goes into the Roth account, it just reduces your net pay. So if your contribution is $100 to a Traditional account, your gross pay is reduced by $100 and your Traditional account gains $100. In the Roth, your gross pay is still taxed as though that $100 were included, but the $100 is put into the Roth. The tax portion of that \"\"after tax\"\" money does not reduce the amount of the contribution.\""
+      ],
+      [
+        "42814",
+        "IRS Publication 969 gives all the details about HSA accounts and High Deductible plans: According to your question you are covered by a plan that can have an HSA.  There a few points of interest for you: Contributions to an HSA Any eligible individual can contribute to an HSA. For an employee's   HSA, the employee, the employee's employer, or both may contribute to   the employee's HSA in the same year. For an HSA established by a   self-employed (or unemployed) individual, the individual can   contribute. Family members or any other person may also make   contributions on behalf of an eligible individual. Contributions to an HSA must be made in cash. Contributions of stock   or property are not allowed. That means that yes you could make a contribution to the HSA. Or if in the future you were the provider of the insurance you could have a HSA. Limit on Contributions  For 2015, if you have self-only HDHP coverage, you can contribute up   to $3,350. If you have family HDHP coverage you can contribute up to   $6,650. It sounds like you have a family plan. Additional contribution.   If you are an eligible individual who is   age 55 or older at the end of your tax year, your contribution limit   is increased by $1,000. Rules for married people.   If either spouse has family HDHP coverage, both spouses are treated as having family HDHP coverage. If   each spouse has family coverage under a separate plan, the   contribution limit for 2014 is $6,550. You must reduce the limit on   contributions, before taking into account any additional   contributions, by the amount contributed to both spouses' Archer MSAs.   After that reduction, the contribution limit is split equally between   the spouses unless you agree on a different division. The rules for married people apply only if both spouses are eligible   individuals. If both spouses are 55 or older and not enrolled in Medicare, each   spouse's contribution limit is increased by the additional   contribution. If both spouses meet the age requirement, the total   contributions under family coverage cannot be more than $8,550. Each   spouse must make the additional contribution to his or her own HSA. Note: most of the document was written with 2014 numbers, but sometimes they mention 2015 numbers. If both are covered under a single plan it should be funded by the person that has the plan. They may get money from their employer. They may be able to have the employer cover the monthly fee that most HSA administrators charge. The non employee can make contributions to the account but care must be taken to make ure the annual limits aren't exceeded. HSA contributions from the employees paycheck may reduce the social security tax paid by the employee. If the non-employee is self employed you will have to see how the contribution impacts the social security situation for the couple. If the non-employee is 55 or older it can make sense to throw in that extra $1000. The employer may not allow it to come from the paycheck contributions because they wouldn't necessarily know the age of the spouse, they may put a maximum limit based on the age of the employee."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "157553",
+        "No, it makes no sense.   The US national debt is different from other debt on TWO KEY WAYS : 1.) The national debt is not money we owe to our government IT IS MONEY WE OWE TO OURSELVES. 2.) If the GNP of our country can grow at a rate equal to or greater than the national debt interest, then the figure of national debt has no bearing on anything. So a more philanthropic endeavor would be to help grow the economy."
+      ],
+      [
+        "90189",
+        "It's amazing that there is this assumption that Government does not contribute to a nation's economy. In the US, so many radical right wingers want to remove government taxation and spending entirely because they honestly believe that it has zero effect on the economy. These were the sort of people who were getting excited during the debt limit debate in the US a few years back.  As for me, I would love to see American politicians decide on principle to cut government spending by 75% (no medicare, no NASA, etc). The resulting economic and social collapse would kill off that ideology for a few generations at least."
+      ],
+      [
+        "190325",
+        "\"To answer your first two questions: according to IRS pub 696 \"\"Contributions to an HSA\"\" section: Rollovers A rollover contribution is not included in your income, is not   deductible, and does not reduce your contribution limit. Archer MSAs and other HSAs.   You can roll over amounts from Archer   MSAs and other HSAs into an HSA. You do not have to be an eligible   individual to make a rollover contribution from your existing HSA to a   new HSA. Rollover contributions do not need to be in cash. Rollovers   are not subject to the annual contribution limits.   You must roll   over the amount within 60 days after the date of receipt. You can make   only one rollover contribution to an HSA during a 1-year period. Note. If you instruct the trustee of your HSA to transfer funds directly to   the trustee of another HSA, the transfer is not considered a rollover.   There is no limit on the number of these transfers. Do not include the   amount transferred in income, deduct it as a contribution, or include   it as a distribution on Form 8889, line 14a. (italics mine) So if you transfer the money yourself, you can only do it once per year, but there are no limits to when or how many times you can instruct the old HSA trustee to transfer funds directly to the new trustee.\""
+      ],
+      [
+        "529543",
+        "\"I may be missing something here, but I don't think this is a disadvantage. The fact that the employer contribution will be taxed is the same as it would be if it were a match in a traditional account, so the amount you lose to taxes on it is a wash. The employer contribution is only smaller if you can't afford to contribute as much to the Roth because it's post-tax, and therefore your contribution is under the cap for the match. If you're contributing the maximum the employer will match or higher, then I don't think there's any disadvantage on the match portion. First, the 5% cap on employer contributions is calculated on the gross, even in a Roth account. Second, the taxing of the amount contributed to a Roth does not reduce the dollar amount that goes into the Roth account, it just reduces your net pay. So if your contribution is $100 to a Traditional account, your gross pay is reduced by $100 and your Traditional account gains $100. In the Roth, your gross pay is still taxed as though that $100 were included, but the $100 is put into the Roth. The tax portion of that \"\"after tax\"\" money does not reduce the amount of the contribution.\""
+      ],
+      [
+        "372283",
+        "Should voters care? What is the scenario in which this debt actually becomes a problem? It seems to me that the money from this debt is largely going into the pockets of US Citizens, so less debt would mean less prosperity for Americans. What are the arguments against this assumption?"
+      ]
+    ],
+    "delta": -0.10086747116627115
+  },
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest expansion harm",
+    "qid": "4700",
+    "query": "Better to get loan from finance company or bank considering the drop of credit score?",
+    "expansion": "When deciding between getting a loan from a finance company versus a traditional bank, it's crucial to consider several factors, including your financial situation and creditworthiness. A finance company typically offers more flexible terms and may have lower interest rates compared to banks, which can make them an attractive option for those looking to secure financing quickly. However, their reputation and customer service might vary, potentially leading to less personalized assistance. On the other hand, banks generally provide better security features and stricter underwriting criteria, ensuring higher levels of trust and reliability. Additionally, banks often offer longer repayment periods and more options for managing debt, such as balance transfers and cash",
+    "C": 0.8330843448638916,
+    "E": 0.18901935182511806,
+    "U": 0.20835304939655155,
+    "R": 0.38610558925103683,
+    "claims": [
+      {
+        "claim": "When deciding between getting a loan from a finance company versus a traditional bank, it's crucial to consider several factors, including your financial situation and creditworthiness.",
+        "support_doc": "458312",
+        "support_chunk": 0,
+        "support_text": "In general, you would have to be the age of majority (generally, 18) to take out a loan. Additionally, your credit rating must be sufficient for the bank or loan company to be comfortable loaning you money.",
+        "contradiction_doc": "345137",
+        "contradiction_text": "If your primary concern is a drop in your credit score, go to a mortgage broker instead of multiple banks and finance companies. Each time you ask a bank or financial institution for a loan, they do a hard pull on your credit rating which costs you a couple of points. Visit a dozen lenders and you'll lose 24 points. You will also be signalling to lenders that you're shopping for money. If you visit a mortgage broker he does a single hard pull on your credit score and offers your loan query to a dozen or more lenders, some of which you may not have even heard of. This costs you 2 points instead of 24. If you are only going to visit one financial institution or another specific one, the drop in credit score is the same couple of points. The above answer only applies if you make loan inquiries at multiple institutions.",
+        "entailment": 0.9486384987831116,
+        "contradiction": 0.007083479315042496,
+        "neutral": 0.05135331302881241,
+        "score": 0.9450967591255903,
+        "status": "supported candidate"
+      },
+      {
+        "claim": "A finance company typically offers more flexible terms and may have lower interest rates compared to banks, which can make them an attractive option for those looking to secure financing quickly.",
+        "support_doc": "474184",
+        "support_chunk": 0,
+        "support_text": "I suggest you to apply for a car loan in other banks like DCU or wells fargo, you might get the loan with not the best rate, but after a year you can refinance your loan with a better rate in a different bank since you are going to have a better credit as long as you make your payments in time. I bought a Jetta 2014 last year, my loan is from Wells Fargo. Like you, my credit was low before the loan because I didn't have too much credit history. They gave me the loan with a 8.9% of interest.",
+        "contradiction_doc": "566234",
+        "contradiction_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "entailment": 0.0015978956362232566,
+        "contradiction": 0.008678367361426353,
+        "neutral": 0.9982269406318665,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "However, their reputation and customer service might vary, potentially leading to less personalized assistance.",
+        "support_doc": "566234",
+        "support_chunk": 0,
+        "support_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "contradiction_doc": "566234",
+        "contradiction_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "entailment": 0.0004215299850329757,
+        "contradiction": 0.0011600874131545424,
+        "neutral": 0.9984183311462402,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "On the other hand, banks generally provide better security features and stricter underwriting criteria, ensuring higher levels of trust and reliability.",
+        "support_doc": "566234",
+        "support_chunk": 0,
+        "support_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "contradiction_doc": "566234",
+        "contradiction_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "entailment": 0.000512232247274369,
+        "contradiction": 0.0017071649199351668,
+        "neutral": 0.9977806210517883,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Additionally, banks often offer longer repayment periods and more options for managing debt, such as balance transfers and cash",
+        "support_doc": "566234",
+        "support_chunk": 0,
+        "support_text": "Generally speaking personal loans have higher rates than car loans. During fairly recent times, the market for car loans has become very competitive. A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate. In comparison personal loans are typically in the 10-14% range. Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan. Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score? There is no correlation between credit score and wealth. There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time. One will always be limited by income when the amount able to borrow is calculated regardless of score. I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc.. By why",
+        "contradiction_doc": "345137",
+        "contradiction_text": "If your primary concern is a drop in your credit score, go to a mortgage broker instead of multiple banks and finance companies. Each time you ask a bank or financial institution for a loan, they do a hard pull on your credit rating which costs you a couple of points. Visit a dozen lenders and you'll lose 24 points. You will also be signalling to lenders that you're shopping for money. If you visit a mortgage broker he does a single hard pull on your credit score and offers your loan query to a dozen or more lenders, some of which you may not have even heard of. This costs you 2 points instead of 24. If you are only going to visit one financial institution or another specific one, the drop in credit score is the same couple of points. The above answer only applies if you make loan inquiries at multiple institutions.",
+        "entailment": 0.00024853579816408455,
+        "contradiction": 0.001590436790138483,
+        "neutral": 0.9983336329460144,
+        "score": 0,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.2577656956101,
+      0.24223852214402986,
+      0.25675210780667884,
+      0.24324367443919134
+    ],
+    "adjusted": [
+      0.3719265467163345,
+      0.3495226035002587,
+      0.1430382422267363,
+      0.13551260755667058
+    ],
+    "base_docs": [
+      [
+        "486604",
+        "Apart from the reasons currently given (which have to do with personal relations), wouldn't a good reason to take the loan from the bank be to build up a credit history and/or improve your credit score?"
+      ],
+      [
+        "545123",
+        "You walk into the finance company with a written quote from the supplier for the equipment you want to buy. You then fill out forms and sign a promissory note. The finance company then writes out a check to the supplier for the amount of the quoted equipment. Usually you need to provide at least 3 things: They will require you to provide your social security number and sign a document allowing them to check your credit history which they will look up using the social security number. Note that banks will generally give better rates on a personal loan than a finance company. People usually only use finance companies when their credit is so bad that a bank will not loan them money. Heating and cooling companies that provide equipment will often loan the money to buy that equipment. As a point of advice, it is generally poor financial management to take out personal loans and may indicate a person that is wasting money or be in financial difficulties. For personal loan items (furniture, cars, clothing, jewelry, etc) you are far better off saving money to buy the item, not borrowing beyond your means. If you need a new furnace and it is an emergency, for example, if it were winter (which it is not) and your furnace could not be repaired, then that might justifiable. But borrowing money at a high rate to just upgrade a furnace or get a luxury like AC is unwise."
+      ],
+      [
+        "456440",
+        "A bank can reject a loan if they feel you do not meet the eligibility criteria.  You can talk to few banks and find out."
+      ],
+      [
+        "26263",
+        "Get in touch with a reliable company if you are looking for a range of small business financing solutions. Such companies offer consolidation loans to help smaller businesses take care of their previous obligations and this way manage their finances better"
+      ],
+      [
+        "458312",
+        "In general, you would have to be the age of majority (generally, 18) to take out a loan. Additionally, your credit rating must be sufficient for the bank or loan company to be comfortable loaning you money."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "486604",
+        "Apart from the reasons currently given (which have to do with personal relations), wouldn't a good reason to take the loan from the bank be to build up a credit history and/or improve your credit score?"
+      ],
+      [
+        "345137",
+        "If your primary concern is a drop in your credit score, go to a mortgage broker instead of multiple banks and finance companies. Each time you ask a bank or financial institution for a loan, they do a hard pull on your credit rating which costs you a couple of points. Visit a dozen lenders and you'll lose 24 points. You will also be signalling to lenders that you're shopping for money. If you visit a mortgage broker he does a single hard pull on your credit score and offers your loan query to a dozen or more lenders, some of which you may not have even heard of. This costs you 2 points instead of 24. If you are only going to visit one financial institution or another specific one, the drop in credit score is the same couple of points. The above answer only applies if you make loan inquiries at multiple institutions."
+      ],
+      [
+        "456440",
+        "A bank can reject a loan if they feel you do not meet the eligibility criteria.  You can talk to few banks and find out."
+      ],
+      [
+        "566234",
+        "Generally speaking personal loans have higher rates than car loans.  During fairly recent times, the market for car loans has become very competitive.  A local credit union offers loans as low as 1.99% which is about half the prevailing mortgage rate.  In comparison personal loans are typically in the 10-14% range.   Even if it made mathematical sense to do so, I doubt any bank would give you a personal loan secured by a car rather than car loan.  Either the brain would not work that way; or, it would simply be against company policy. These questions always interest me, why the desire to maximize credit score?  There is no correlation between credit score and wealth.  There is no reward for anything beyond a sufficiently high score to obtain the lowest rates which is attained by simply paying one's bills on time.  One will always be limited by income when the amount able to borrow is calculated regardless of score.   I can understand wanting to maximize different aspects of personal finance such as income or investment return percentage, etc..  By why credit score?  This is further complicated by a evolving algorithm.  Attempts to game the score today, may not work in the future."
+      ],
+      [
+        "26263",
+        "Get in touch with a reliable company if you are looking for a range of small business financing solutions. Such companies offer consolidation loans to help smaller businesses take care of their previous obligations and this way manage their finances better"
+      ]
+    ],
+    "delta": 0.27472256646343535
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest improvement",
+    "qid": "2011feb353fed560b0643dc9db6528317c643957",
+    "query": "Democrats, republicans and starbucks afficionados: user classification in twitter",
+    "expansion": "In the vast digital landscape of Twitter, users can be categorized into various groups based on their interests and affiliations. One such group includes those who identify as Democrats, representing a significant portion of the political spectrum within the platform. Another notable subgroup consists of Republicans, whose followers often engage in discussions around politics, policy debates, and social issues related to their party's stance. Additionally, there exists an enthusiastic community of Starbucks aficionados, individuals deeply passionate about the brand and its products, who frequently share updates, reviews, and recommendations across the platform. These diverse classifications reflect the dynamic nature of online discourse and highlight how Twitter serves as a hub for",
+    "C": 0.8791643381118774,
+    "E": 0.19800267487735254,
+    "U": 0.3301500682334918,
+    "R": 0.4287806525189379,
+    "claims": [
+      {
+        "claim": "In the vast digital landscape of Twitter, users can be categorized into various groups based on their interests and affiliations.",
+        "support_doc": "0148bbc80ea2f2526ab019a317639b4fb357f399",
+        "support_chunk": 0,
+        "support_text": "A Machine Learning Approach to Twitter User Classification This paper addresses the task of user classification in social media, with an application to Twitter. We automatically infer the values of user attributes such as political orientation or ethnicity by leveraging observable information such as the user behavior, network structure and the linguistic content of the user’s Twitter feed. We employ a machine learning approach which relies on a comprehensive set of features derived from such user information. We report encouraging experimental results on 3 tasks with different characteristics: political affiliation detection, ethnicity identification and detecting affinity for a particular business. Finally, our analysis shows that rich linguistic features prove consistently valuable across the 3 tasks and show great promise for additional user classification needs.",
+        "contradiction_doc": "32f96626bd0aefad6417125c8d32428273756b4c",
+        "contradiction_text": "Is it really about me?: message content in social awareness streams In this work we examine the characteristics of social activity and patterns of communication on Twitter, a prominent example of the emerging class of communication systems we call \"social awareness streams.\" We use system data and message content from over 350 Twitter users, applying human coding and quantitative analysis to provide a deeper understanding of the activity of individuals on the Twitter network. In particular, we develop a content-based categorization of the type of messages posted by Twitter users, based on which we examine users' activity. Our analysis shows two common types of user behavior in terms of the content of the posted messages, and exposes differences between users in respect to these activities.",
+        "entailment": 0.9887992739677429,
+        "contradiction": 0.00022367213387042284,
+        "neutral": 0.011181547306478024,
+        "score": 0.9886874379008077,
+        "status": "supported candidate"
+      },
+      {
+        "claim": "One such group includes those who identify as Democrats, representing a significant portion of the political spectrum within the platform.",
+        "support_doc": "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "support_chunk": 0,
+        "support_text": "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.0001331876846961677,
+        "contradiction": 0.0003446257032919675,
+        "neutral": 0.999637246131897,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Another notable subgroup consists of Republicans, whose followers often engage in discussions around politics, policy debates, and social issues related to their party's stance.",
+        "support_doc": "d556f50b4cd41a140f52008860e3ab18552b4d6c",
+        "support_chunk": 0,
+        "support_text": "Analyzing User Modeling on Twitter for Personalized News Recommendations How can micro-blogging activities on Twitter be leveraged for user modeling and personalization? In this paper we investigate this question and introduce a framework for user modeling on Twitter which enriches the semantics of Twitter messages (tweets) and identifies topics and entities (e.g. persons, events, products) mentioned in tweets. We analyze how strategies for constructing hashtag-based, entity-based or topic-based user profiles benefit from semantic enrichment and explore the temporal dynamics of those profiles. We further measure and compare the performance of the user modeling strategies in context of a personalized news recommendation system. Our results reveal how semantic enrichment enhances the variety and quality of the generated user profiles. Further, we see how the different user modeling strategies impact personalization and discover that the consideration of temporal profile patterns can improve recommendation quality.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.00029160594567656517,
+        "contradiction": 0.00022614204499404877,
+        "neutral": 0.999639630317688,
+        "score": 0.00017853492317954078,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Additionally, there exists an enthusiastic community of Starbucks aficionados, individuals deeply passionate about the brand and its products, who frequently share updates, reviews, and recommendations across the platform.",
+        "support_doc": "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "support_chunk": 0,
+        "support_text": "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.00028384639881551266,
+        "contradiction": 0.0002738429175224155,
+        "neutral": 0.9996364116668701,
+        "score": 0.0001469249400543049,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "These diverse classifications reflect the dynamic nature of online discourse and highlight how Twitter serves as a hub for",
+        "support_doc": "d556f50b4cd41a140f52008860e3ab18552b4d6c",
+        "support_chunk": 0,
+        "support_text": "Analyzing User Modeling on Twitter for Personalized News Recommendations How can micro-blogging activities on Twitter be leveraged for user modeling and personalization? In this paper we investigate this question and introduce a framework for user modeling on Twitter which enriches the semantics of Twitter messages (tweets) and identifies topics and entities (e.g. persons, events, products) mentioned in tweets. We analyze how strategies for constructing hashtag-based, entity-based or topic-based user profiles benefit from semantic enrichment and explore the temporal dynamics of those profiles. We further measure and compare the performance of the user modeling strategies in context of a personalized news recommendation system. Our results reveal how semantic enrichment enhances the variety and quality of the generated user profiles. Further, we see how the different user modeling strategies impact personalization and discover that the consideration of temporal profile patterns can improve recommendation quality.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.0010995595948770642,
+        "contradiction": 0.00019816594431176782,
+        "neutral": 0.9988487958908081,
+        "score": 0.0010004766227211803,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.24054368864963088,
+      0.24377190438551366,
+      0.24959304388158812,
+      0.2660913630832673
+    ],
+    "adjusted": [
+      0.34098821587799605,
+      0.3455644470417715,
+      0.1517095997121456,
+      0.16173773736808683
+    ],
+    "base_docs": [
+      [
+        "c24b8e1af485085548d5fbe6ecb7bc97591f825e",
+        "Revisiting The American Voter on Twitter The American Voter - a seminal work in political science - uncovered the multifaceted nature of voting behavior which has been corroborated in electoral research for decades since. In this paper, we leverage The American Voter as an analysis framework in the realm of computational political science, employing the factors of party, personality, and policy to structure the analysis of public discourse on online social media during the 2016 U.S. presidential primaries. Our analysis of 50 million tweets reveals the continuing importance of these three factors; our understanding is also enriched by the application of sentiment analysis techniques. The overwhelmingly negative sentiment of conversations surrounding 10 major presidential candidates reveals more \"crosstalk\" from Democratic leaning users towards Republican candidates, and less vice-versa. We uncover the lack of moderation as the most discussed personality dimension during this campaign season, as the political field becomes more extreme - Clinton and Rubio are perceived as moderate, while Trump, Sanders, and Cruz are not. While the most discussed issues are foreign policy and immigration, Republicans tweet more about abortion than Democrats who tweet more about gay rights than Republicans. Finally, we illustrate the importance of multifaceted political discourse analysis by applying regression to quantify the impact of party, personality, and policy on national polls."
+      ],
+      [
+        "0148bbc80ea2f2526ab019a317639b4fb357f399",
+        "A Machine Learning Approach to Twitter User Classification This paper addresses the task of user classification in social media, with an application to Twitter. We automatically infer the values of user attributes such as political orientation or ethnicity by leveraging observable information such as the user behavior, network structure and the linguistic content of the user’s Twitter feed. We employ a machine learning approach which relies on a comprehensive set of features derived from such user information. We report encouraging experimental results on 3 tasks with different characteristics: political affiliation detection, ethnicity identification and detecting affinity for a particular business. Finally, our analysis shows that rich linguistic features prove consistently valuable across the 3 tasks and show great promise for additional user classification needs."
+      ],
+      [
+        "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication."
+      ],
+      [
+        "5cfd05faf428bcef6670978adb520564d0d69d32",
+        "Analysis of political discourse on twitter in the context of the 2016 US presidential elections Social media now plays a pivotal role in electoral campaigns. Rapid dissemination of information through platforms such as Twitter has enabled politicians to broadcast their message to a wide audience. In this paper, we investigated the sentiment of tweets by the two main presidential candidates, Hillary Clinton and Donald Trump, along with almost 2.9 million tweets by Twitter users during the 2016 US Presidential Elections. We analyzed these short texts to evaluate how accurately Twitter represented the public opinion and real world events of significance related with the elections. We also analyzed the behavior of over a million distinct Twitter users to identify whether the platform was used to share original opinions and to interact with other users or whether few opinions were repeated over and over again with little inter-user dialogue. Finally, we wanted to assess the sentiment of tweets by both candidates and their impact on the election related discourse on Twitter. Some of our findings included the discovery that little original content was created by users and Twitter was primarily used for rebroadcasting already present opinions in the form of retweets with little communication between users. Also of significance was the finding that sentiment and topics expressed on Twitter can be a good proxy of public opinion and important election related events. Moreover, we found that Donald Trump offered a more optimistic and positive campaign message than Hillary Clinton and enjoyed better sentiment when mentioned in messages by Twitter users."
+      ],
+      [
+        "71d55130ae9a96564ec176ff081ac5cba574db5c",
+        "Does Twitter motivate involvement in politics? Tweeting, opinion leadership, and political engagement"
+      ]
+    ],
+    "ra_docs": [
+      [
+        "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication."
+      ],
+      [
+        "c24b8e1af485085548d5fbe6ecb7bc97591f825e",
+        "Revisiting The American Voter on Twitter The American Voter - a seminal work in political science - uncovered the multifaceted nature of voting behavior which has been corroborated in electoral research for decades since. In this paper, we leverage The American Voter as an analysis framework in the realm of computational political science, employing the factors of party, personality, and policy to structure the analysis of public discourse on online social media during the 2016 U.S. presidential primaries. Our analysis of 50 million tweets reveals the continuing importance of these three factors; our understanding is also enriched by the application of sentiment analysis techniques. The overwhelmingly negative sentiment of conversations surrounding 10 major presidential candidates reveals more \"crosstalk\" from Democratic leaning users towards Republican candidates, and less vice-versa. We uncover the lack of moderation as the most discussed personality dimension during this campaign season, as the political field becomes more extreme - Clinton and Rubio are perceived as moderate, while Trump, Sanders, and Cruz are not. While the most discussed issues are foreign policy and immigration, Republicans tweet more about abortion than Democrats who tweet more about gay rights than Republicans. Finally, we illustrate the importance of multifaceted political discourse analysis by applying regression to quantify the impact of party, personality, and policy on national polls."
+      ],
+      [
+        "0148bbc80ea2f2526ab019a317639b4fb357f399",
+        "A Machine Learning Approach to Twitter User Classification This paper addresses the task of user classification in social media, with an application to Twitter. We automatically infer the values of user attributes such as political orientation or ethnicity by leveraging observable information such as the user behavior, network structure and the linguistic content of the user’s Twitter feed. We employ a machine learning approach which relies on a comprehensive set of features derived from such user information. We report encouraging experimental results on 3 tasks with different characteristics: political affiliation detection, ethnicity identification and detecting affinity for a particular business. Finally, our analysis shows that rich linguistic features prove consistently valuable across the 3 tasks and show great promise for additional user classification needs."
+      ],
+      [
+        "5cfd05faf428bcef6670978adb520564d0d69d32",
+        "Analysis of political discourse on twitter in the context of the 2016 US presidential elections Social media now plays a pivotal role in electoral campaigns. Rapid dissemination of information through platforms such as Twitter has enabled politicians to broadcast their message to a wide audience. In this paper, we investigated the sentiment of tweets by the two main presidential candidates, Hillary Clinton and Donald Trump, along with almost 2.9 million tweets by Twitter users during the 2016 US Presidential Elections. We analyzed these short texts to evaluate how accurately Twitter represented the public opinion and real world events of significance related with the elections. We also analyzed the behavior of over a million distinct Twitter users to identify whether the platform was used to share original opinions and to interact with other users or whether few opinions were repeated over and over again with little inter-user dialogue. Finally, we wanted to assess the sentiment of tweets by both candidates and their impact on the election related discourse on Twitter. Some of our findings included the discovery that little original content was created by users and Twitter was primarily used for rebroadcasting already present opinions in the form of retweets with little communication between users. Also of significance was the finding that sentiment and topics expressed on Twitter can be a good proxy of public opinion and important election related events. Moreover, we found that Donald Trump offered a more optimistic and positive campaign message than Hillary Clinton and enjoyed better sentiment when mentioned in messages by Twitter users."
+      ],
+      [
+        "71d55130ae9a96564ec176ff081ac5cba574db5c",
+        "Does Twitter motivate involvement in politics? Tweeting, opinion leadership, and political engagement"
+      ]
+    ],
+    "delta": 0.16958010263680806
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest degradation",
+    "qid": "9700939818a450d1bff3a3a29d71ef116d3a6a12",
+    "query": "Augmented : Reality : : Architecture : Interface",
+    "expansion": "Augmented reality (AR) and architecture interface refer to technologies that blend digital information into our physical environment, allowing users to interact with virtual objects within their surroundings. AR overlays computer-generated images onto real-world scenes, enabling architects to visualize designs before construction begins. This technology enhances communication between designers and clients, streamlining decision-making processes and reducing errors during the building process. By integrating AR interfaces into architectural design software, professionals can create more efficient workflows, collaborate seamlessly across teams, and deliver projects with greater accuracy and innovation.",
+    "C": 0.8678325414657593,
+    "E": 0.017892562475026352,
+    "U": 0.5391499881443061,
+    "R": 0.3771260413061022,
+    "claims": [
+      {
+        "claim": "Augmented reality (AR) and architecture interface refer to technologies that blend digital information into our physical environment, allowing users to interact with virtual objects within their surroundings.",
+        "support_doc": "de704a0347322014abc4b3ecc27e86bdc5fac2fd",
+        "support_chunk": 0,
+        "support_text": "KNOWLEDGE ACQUISITION AND CYBER SICKNESS : A COMPARISON OF VR DEVICES IN VIRTUAL TOURS SCIENCE JOURNAL 2015 | JUNE | SCIENCE JOURNAL | 613",
+        "contradiction_doc": "9d00c2e68ccb6017b8d68d57657c4267e607df7a",
+        "contradiction_text": "A service-oriented mobile augmented reality architecture for personalized museum environments This paper presents a mobile augmented reality platform that exploits service-orientation for the visualisation of cultural media objects in personalised interactive museum environments. The service orientated architecture is composed of a mobile client, web service framework and service providers utilized to perform augmented reality tasks as well as support for media contents acquisition and consumption via a mobile or wireless network. The mobile client performs augmented reality tasks including multiple object tracking of physical 3D objects concurrently and then visualizes associated media contents (e.g. 3D models, videos, images, text, social media data, etc.) that are associated with the tracked physical (or reference) objects and then overlaid in the correct perspective in the real scene in a personalised museum visualisation scenario. A unique feature includes media content acquisition from open service providers through a web service framework. Typical services include, a photogrammetry service that allows users to obtain virtual 3D models of preferred cultural objects through image-based reconstruction techniques. These acquired 3D reconstruction contents can then be integrated with existing associated",
+        "entailment": 0.0724220797419548,
+        "contradiction": 0.003290328662842512,
+        "neutral": 0.9264975786209106,
+        "score": 0.07077691541053355,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "AR overlays computer-generated images onto real-world scenes, enabling architects to visualize designs before construction begins.",
+        "support_doc": "9d00c2e68ccb6017b8d68d57657c4267e607df7a",
+        "support_chunk": 0,
+        "support_text": "A service-oriented mobile augmented reality architecture for personalized museum environments This paper presents a mobile augmented reality platform that exploits service-orientation for the visualisation of cultural media objects in personalised interactive museum environments. The service orientated architecture is composed of a mobile client, web service framework and service providers utilized to perform augmented reality tasks as well as support for media contents acquisition and consumption via a mobile or wireless network. The mobile client performs augmented reality tasks including multiple object tracking of physical 3D objects concurrently and then visualizes associated media contents (e.g. 3D models, videos, images, text, social media data, etc.) that are associated with the tracked physical (or reference) objects and then overlaid in the correct perspective in the real scene in a personalised museum visualisation scenario. A unique feature includes media content acquisition from open service providers through a web service framework. Typical services include, a photogrammetry service that allows users to obtain virtual 3D models of preferred cultural objects through image-based reconstruction techniques. These acquired 3D reconstruction contents can then be integrated with existing associated",
+        "contradiction_doc": "9d00c2e68ccb6017b8d68d57657c4267e607df7a",
+        "contradiction_text": "contents in a personalized augmented reality museum environment that can be stored and saved for later viewing, such as in the home after visiting a particular augmented reality based museum interactive. This paper focuses on describing the service orientation architectural components that supports personalized mobile augmented reality museum environments.",
+        "entailment": 0.002169853076338768,
+        "contradiction": 0.01791497692465782,
+        "neutral": 0.9958239793777466,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This technology enhances communication between designers and clients, streamlining decision-making processes and reducing errors during the building process.",
+        "support_doc": "4c256eff946c9e433b96a895842ce7ee0a9f8ce8",
+        "support_chunk": 0,
+        "support_text": "ARLearn: Augmented Reality Meets Augmented Virtuality This article deals with educational opportunities for mixed reality games and related scenarios for learning. It discusses several issues and educational challenges to be tackled when linking augmented reality and augmented virtuality. Second, the paper describes the architecture of the ARLearn system which offers highly flexible support for different educational settings. Three prototypical use cases implemented based on the underlying ARLearn framework are discussed, which are a field trip system, an augmented Google StreetView client called StreetLearn, and a real time crisis intervention game. ARLearn combines real time notification and mixed reality games across Mobile Augmented Reality and Virtual Reality and the authors aim to use the underlying (open source) framework for further case studies and mixed reality applications for learning support.",
+        "contradiction_doc": "4c256eff946c9e433b96a895842ce7ee0a9f8ce8",
+        "contradiction_text": "ARLearn: Augmented Reality Meets Augmented Virtuality This article deals with educational opportunities for mixed reality games and related scenarios for learning. It discusses several issues and educational challenges to be tackled when linking augmented reality and augmented virtuality. Second, the paper describes the architecture of the ARLearn system which offers highly flexible support for different educational settings. Three prototypical use cases implemented based on the underlying ARLearn framework are discussed, which are a field trip system, an augmented Google StreetView client called StreetLearn, and a real time crisis intervention game. ARLearn combines real time notification and mixed reality games across Mobile Augmented Reality and Virtual Reality and the authors aim to use the underlying (open source) framework for further case studies and mixed reality applications for learning support.",
+        "entailment": 0.0004791540850419551,
+        "contradiction": 0.0003143340290989727,
+        "neutral": 0.9992064833641052,
+        "score": 0.0003219870704924688,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "By integrating AR interfaces into architectural design software, professionals can create more efficient workflows, collaborate seamlessly across teams, and deliver projects with greater accuracy and innovation.",
+        "support_doc": "9d00c2e68ccb6017b8d68d57657c4267e607df7a",
+        "support_chunk": 0,
+        "support_text": "A service-oriented mobile augmented reality architecture for personalized museum environments This paper presents a mobile augmented reality platform that exploits service-orientation for the visualisation of cultural media objects in personalised interactive museum environments. The service orientated architecture is composed of a mobile client, web service framework and service providers utilized to perform augmented reality tasks as well as support for media contents acquisition and consumption via a mobile or wireless network. The mobile client performs augmented reality tasks including multiple object tracking of physical 3D objects concurrently and then visualizes associated media contents (e.g. 3D models, videos, images, text, social media data, etc.) that are associated with the tracked physical (or reference) objects and then overlaid in the correct perspective in the real scene in a personalised museum visualisation scenario. A unique feature includes media content acquisition from open service providers through a web service framework. Typical services include, a photogrammetry service that allows users to obtain virtual 3D models of preferred cultural objects through image-based reconstruction techniques. These acquired 3D reconstruction contents can then be integrated with existing associated",
+        "contradiction_doc": "9d00c2e68ccb6017b8d68d57657c4267e607df7a",
+        "contradiction_text": "contents in a personalized augmented reality museum environment that can be stored and saved for later viewing, such as in the home after visiting a particular augmented reality based museum interactive. This paper focuses on describing the service orientation architectural components that supports personalized mobile augmented reality museum environments.",
+        "entailment": 0.0008202896569855511,
+        "contradiction": 0.0006978844758123159,
+        "neutral": 0.9985777139663696,
+        "score": 0.00047134741907939315,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.25613729950107716,
+      0.24236728076050987,
+      0.24394518787026528,
+      0.2575502318681477
+    ],
+    "adjusted": [
+      0.3724920632168861,
+      0.352466777164444,
+      0.13378979092217777,
+      0.14125136869649213
+    ],
+    "base_docs": [
+      [
+        "5a01793b222acb13543d48b74cb8799b08e8f581",
+        "Designing augmented reality interfaces Most interactive computer graphics appear on a screen separate from the real world and the user's surroundings. However this does not always have to be the case. In augmented reality (AR) interfaces, three-dimensional virtual images appear superimposed over real objects. AR applications typically use head-mounted or handheld displays to make computer graphics appear in the user's environment."
+      ],
+      [
+        "ccab66ca5d4c7cbd38929161897f94a12593ec0d",
+        "Augmented Human: Augmented Reality and Beyond Will Augmented Reality (AR) allow us to access digital information, experience others' stories, and thus explore alternate realities? AR has recently attracted attention again due to the rapid advances in related multimedia technologies as well as various glass-type AR display devices. However, in order to widely adopt AR in alternated realities, it is necessary to improve various core technologies and integrate them into an AR platform. Especially, there are several remaining technical challenges such as 1) real-time recognition and tracking of multiple objects while generating an environment map, 2) organic user interface with awareness of user's implicit needs, intentions or emotion as well as explicit requests, 3) immersive multimodal content augmentation and just-in-time information visualization, 4) multimodal interaction and collaboration during augmented telecommunication, etc. In addition, in order to encourage user engagement and enable an AR ecosystem, AR standards should be established that support creating AR content, capturing user experiences, and sharing the captured experiences."
+      ],
+      [
+        "0f308ef439e65b6b7df4489df01e47a37e5fba7f",
+        "Augmented reality: linking real and virtual worlds: a new paradigm for interacting with computers A revolution in computer interface design is changing the way we think about computers. Rather than typing on a keyboard and watching a television monitor, Augmented Reality lets people use familiar, everyday objects in ordinary ways. The difference is that these objects also provide a link into a computer network. Doctors can examine patients while viewing superimposed medical images; children can program their own LEGO constructions; construction engineers can use ordinary paper engineering drawings to communicate with distant colleagues. Rather than immersing people in an artificially-created virtual world, the goal is to augment objects in the physical world by enhancing them with a wealth of digital information and communication capabilities."
+      ],
+      [
+        "a858bf95d8cdae54f21967f555b8831db6a149e3",
+        "1 Augmented Reality This paper is an overview of technologies that fall under the term augmented reality. Augmented reality refers to a system in which the physical surroundings of a person are mixed with real-time computer generated information creating an enhanced perception of surrounding environment. Being partly virtual and real, augmented reality applications have quite extreme requirements to be practical to use. It also has very much potential in numerous different application areas. These issues make augmented reality both an interesting and challenging subject from scientific and business perspectives."
+      ],
+      [
+        "5f0157e8a852fc2b1b548342102405aa53c39eb9",
+        "Usability Engineering for Augmented Reality: Employing User-Based Studies to Inform Design A major challenge, and thus opportunity, in the field of human-computer interaction and specifically usability engineering (UE) is designing effective user interfaces for emerging technologies that have no established design guidelines or interaction metaphors or introduce completely new ways for users to perceive and interact with technology and the world around them. Clearly, augmented reality (AR) is one such emerging technology. We propose a UE approach that employs user-based studies to inform design by iteratively inserting a series of user-based studies into a traditional usability-engineering life cycle to better inform initial user interface designs. We present an exemplar user-based study conducted to gain insight into how users perceive text in outdoor AR settings and to derive implications for design in outdoor AR. We also describe \"lessons learned\" from our experiences, conducting user-based studies as part of the design process."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "5a01793b222acb13543d48b74cb8799b08e8f581",
+        "Designing augmented reality interfaces Most interactive computer graphics appear on a screen separate from the real world and the user's surroundings. However this does not always have to be the case. In augmented reality (AR) interfaces, three-dimensional virtual images appear superimposed over real objects. AR applications typically use head-mounted or handheld displays to make computer graphics appear in the user's environment."
+      ],
+      [
+        "ccab66ca5d4c7cbd38929161897f94a12593ec0d",
+        "Augmented Human: Augmented Reality and Beyond Will Augmented Reality (AR) allow us to access digital information, experience others' stories, and thus explore alternate realities? AR has recently attracted attention again due to the rapid advances in related multimedia technologies as well as various glass-type AR display devices. However, in order to widely adopt AR in alternated realities, it is necessary to improve various core technologies and integrate them into an AR platform. Especially, there are several remaining technical challenges such as 1) real-time recognition and tracking of multiple objects while generating an environment map, 2) organic user interface with awareness of user's implicit needs, intentions or emotion as well as explicit requests, 3) immersive multimodal content augmentation and just-in-time information visualization, 4) multimodal interaction and collaboration during augmented telecommunication, etc. In addition, in order to encourage user engagement and enable an AR ecosystem, AR standards should be established that support creating AR content, capturing user experiences, and sharing the captured experiences."
+      ],
+      [
+        "a858bf95d8cdae54f21967f555b8831db6a149e3",
+        "1 Augmented Reality This paper is an overview of technologies that fall under the term augmented reality. Augmented reality refers to a system in which the physical surroundings of a person are mixed with real-time computer generated information creating an enhanced perception of surrounding environment. Being partly virtual and real, augmented reality applications have quite extreme requirements to be practical to use. It also has very much potential in numerous different application areas. These issues make augmented reality both an interesting and challenging subject from scientific and business perspectives."
+      ],
+      [
+        "de704a0347322014abc4b3ecc27e86bdc5fac2fd",
+        "KNOWLEDGE ACQUISITION AND CYBER SICKNESS : A COMPARISON OF VR DEVICES IN VIRTUAL TOURS SCIENCE JOURNAL 2015 | JUNE | SCIENCE JOURNAL | 613"
+      ],
+      [
+        "4c256eff946c9e433b96a895842ce7ee0a9f8ce8",
+        "ARLearn: Augmented Reality Meets Augmented Virtuality This article deals with educational opportunities for mixed reality games and related scenarios for learning. It discusses several issues and educational challenges to be tackled when linking augmented reality and augmented virtuality. Second, the paper describes the architecture of the ARLearn system which offers highly flexible support for different educational settings. Three prototypical use cases implemented based on the underlying ARLearn framework are discussed, which are a field trip system, an augmented Google StreetView client called StreetLearn, and a real time crisis intervention game. ARLearn combines real time notification and mixed reality games across Mobile Augmented Reality and Virtual Reality and the authors aim to use the underlying (open source) framework for further case studies and mixed reality applications for learning support."
+      ]
+    ],
+    "delta": -0.006060269390608261
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest expansion benefit",
+    "qid": "b42003018aef3d104271710690c4d662ab01571a",
+    "query": "Cartesian Cubical Computational Type Theory: Constructive Reasoning with Paths and Equalities",
+    "expansion": "Cartesian Cubical Computational Type Theory (CCCTT) is an advanced mathematical framework designed for constructive reasoning within computer science. This computational type theory combines elements of both classical and intuitionistic logic, allowing mathematicians and computer scientists to reason constructively about paths and equalities directly within their proofs. CCCTT's unique approach involves representing geometric shapes as higher-dimensional cubes, enabling a more intuitive understanding of complex mathematical structures through visualizations. By leveraging these cubical diagrams, researchers can explore various aspects of computation and mathematics, such as homotopy theory and category theory, in a way that aligns closely with human intuition. This method facilitates",
+    "C": 0.8999452590942383,
+    "E": 0.00020084701245650649,
+    "U": 0.499454812884834,
+    "R": 0.3699749638114665,
+    "claims": [
+      {
+        "claim": "Cartesian Cubical Computational Type Theory (CCCTT) is an advanced mathematical framework designed for constructive reasoning within computer science.",
+        "support_doc": "14cd735eada88905c3db3c16216112e214efc4a3",
+        "support_chunk": 0,
+        "support_text": "A Model of Type Theory in Cubical Sets We present a model of type theory with dependent product, sum, and identity, in cubical sets. We describe a universe and explain how to transform an equivalence between two types in an equality. We also explain how to model propositional truncation and the circle. While not expressed internally in type theory, the model is expressed in a constructive metalogic. Thus it is a step towards a computational interpretation of Voevodsky’s Univalence Axiom.",
+        "contradiction_doc": "87708f9d0168776227ad537e65c2fc45774e6fa4",
+        "contradiction_text": "Computational higher-dimensional type theory Formal constructive type theory has proved to be an effective language for mechanized proof. By avoiding non-constructive principles, such as the law of the excluded middle, type theory admits sharper proofs and broader interpretations of results. From a computer science perspective, interest in type theory arises from its applications to programming languages. Standard constructive type theories used in mechanization admit computational interpretations based on meta-mathematical normalization theorems. These proofs are notoriously brittle; any change to the theory potentially invalidates its computational meaning. As a case in point, Voevodsky's univalence axiom raises questions about the computational meaning of proofs. We consider the question: Can higher-dimensional type theory be construed as a programming language? We answer this question affirmatively by providing a direct, deterministic operational interpretation for a representative higher-dimensional dependent type theory with higher inductive types and an instance of univalence. Rather than being a formal type theory defined by rules, it is instead a computational type theory in the sense of Martin-Löf's meaning explanations and of the NuPRL semantics. The definition of the type theory starts",
+        "entailment": 0.0014178854180499911,
+        "contradiction": 0.007633024360984564,
+        "neutral": 0.9965434670448303,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This computational type theory combines elements of both classical and intuitionistic logic, allowing mathematicians and computer scientists to reason constructively about paths and equalities directly within their proofs.",
+        "support_doc": "b00d2790c1de04096021f19a10a58402bcee2fc4",
+        "support_chunk": 0,
+        "support_text": "Computational Higher Type Theory IV: Inductive Types This is the fourth in a series of papers extending Martin-Löf’s meaning explanation of dependent type theory to higher-dimensional types. In this installment, we show how to define cubical type systems supporting a general schema of indexed cubical inductive types whose constructors may take dimension parameters and have a specified boundary. Using this schema, we are able to specify and implement many of the higher inductive types which have been postulated in homotopy type theory, including homotopy pushouts, the torus, W-quotients, truncations, arbitrary localizations. By including indexed inductive types, we enable the definition of identity types. The addition of higher inductive types makes computational higher type theory a model of homotopy type theory, capable of interpreting almost all of the constructions in the HoTT Book [40] (with the exception of inductive-inductive types). This is the first such model with an explicit canonicity theorem, which specifies the canonical values of higher inductive types and confirms that every term in an inductive type evaluates to such a value.",
+        "contradiction_doc": "87708f9d0168776227ad537e65c2fc45774e6fa4",
+        "contradiction_text": "Computational higher-dimensional type theory Formal constructive type theory has proved to be an effective language for mechanized proof. By avoiding non-constructive principles, such as the law of the excluded middle, type theory admits sharper proofs and broader interpretations of results. From a computer science perspective, interest in type theory arises from its applications to programming languages. Standard constructive type theories used in mechanization admit computational interpretations based on meta-mathematical normalization theorems. These proofs are notoriously brittle; any change to the theory potentially invalidates its computational meaning. As a case in point, Voevodsky's univalence axiom raises questions about the computational meaning of proofs. We consider the question: Can higher-dimensional type theory be construed as a programming language? We answer this question affirmatively by providing a direct, deterministic operational interpretation for a representative higher-dimensional dependent type theory with higher inductive types and an instance of univalence. Rather than being a formal type theory defined by rules, it is instead a computational type theory in the sense of Martin-Löf's meaning explanations and of the NuPRL semantics. The definition of the type theory starts",
+        "entailment": 0.0008556405082345009,
+        "contradiction": 0.0009874493116512895,
+        "neutral": 0.9982176423072815,
+        "score": 0.00036191585240885615,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "CCCTT's unique approach involves representing geometric shapes as higher-dimensional cubes, enabling a more intuitive understanding of complex mathematical structures through visualizations.",
+        "support_doc": "b00d2790c1de04096021f19a10a58402bcee2fc4",
+        "support_chunk": 0,
+        "support_text": "Computational Higher Type Theory IV: Inductive Types This is the fourth in a series of papers extending Martin-Löf’s meaning explanation of dependent type theory to higher-dimensional types. In this installment, we show how to define cubical type systems supporting a general schema of indexed cubical inductive types whose constructors may take dimension parameters and have a specified boundary. Using this schema, we are able to specify and implement many of the higher inductive types which have been postulated in homotopy type theory, including homotopy pushouts, the torus, W-quotients, truncations, arbitrary localizations. By including indexed inductive types, we enable the definition of identity types. The addition of higher inductive types makes computational higher type theory a model of homotopy type theory, capable of interpreting almost all of the constructions in the HoTT Book [40] (with the exception of inductive-inductive types). This is the first such model with an explicit canonicity theorem, which specifies the canonical values of higher inductive types and confirms that every term in an inductive type evaluates to such a value.",
+        "contradiction_doc": "87708f9d0168776227ad537e65c2fc45774e6fa4",
+        "contradiction_text": "Computational higher-dimensional type theory Formal constructive type theory has proved to be an effective language for mechanized proof. By avoiding non-constructive principles, such as the law of the excluded middle, type theory admits sharper proofs and broader interpretations of results. From a computer science perspective, interest in type theory arises from its applications to programming languages. Standard constructive type theories used in mechanization admit computational interpretations based on meta-mathematical normalization theorems. These proofs are notoriously brittle; any change to the theory potentially invalidates its computational meaning. As a case in point, Voevodsky's univalence axiom raises questions about the computational meaning of proofs. We consider the question: Can higher-dimensional type theory be construed as a programming language? We answer this question affirmatively by providing a direct, deterministic operational interpretation for a representative higher-dimensional dependent type theory with higher inductive types and an instance of univalence. Rather than being a formal type theory defined by rules, it is instead a computational type theory in the sense of Martin-Löf's meaning explanations and of the NuPRL semantics. The definition of the type theory starts",
+        "entailment": 0.000753016967792064,
+        "contradiction": 0.005517485551536083,
+        "neutral": 0.9979684948921204,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "By leveraging these cubical diagrams, researchers can explore various aspects of computation and mathematics, such as homotopy theory and category theory, in a way that aligns closely with human intuition.",
+        "support_doc": "b00d2790c1de04096021f19a10a58402bcee2fc4",
+        "support_chunk": 0,
+        "support_text": "Computational Higher Type Theory IV: Inductive Types This is the fourth in a series of papers extending Martin-Löf’s meaning explanation of dependent type theory to higher-dimensional types. In this installment, we show how to define cubical type systems supporting a general schema of indexed cubical inductive types whose constructors may take dimension parameters and have a specified boundary. Using this schema, we are able to specify and implement many of the higher inductive types which have been postulated in homotopy type theory, including homotopy pushouts, the torus, W-quotients, truncations, arbitrary localizations. By including indexed inductive types, we enable the definition of identity types. The addition of higher inductive types makes computational higher type theory a model of homotopy type theory, capable of interpreting almost all of the constructions in the HoTT Book [40] (with the exception of inductive-inductive types). This is the first such model with an explicit canonicity theorem, which specifies the canonical values of higher inductive types and confirms that every term in an inductive type evaluates to such a value.",
+        "contradiction_doc": "87708f9d0168776227ad537e65c2fc45774e6fa4",
+        "contradiction_text": "Computational higher-dimensional type theory Formal constructive type theory has proved to be an effective language for mechanized proof. By avoiding non-constructive principles, such as the law of the excluded middle, type theory admits sharper proofs and broader interpretations of results. From a computer science perspective, interest in type theory arises from its applications to programming languages. Standard constructive type theories used in mechanization admit computational interpretations based on meta-mathematical normalization theorems. These proofs are notoriously brittle; any change to the theory potentially invalidates its computational meaning. As a case in point, Voevodsky's univalence axiom raises questions about the computational meaning of proofs. We consider the question: Can higher-dimensional type theory be construed as a programming language? We answer this question affirmatively by providing a direct, deterministic operational interpretation for a representative higher-dimensional dependent type theory with higher inductive types and an instance of univalence. Rather than being a formal type theory defined by rules, it is instead a computational type theory in the sense of Martin-Löf's meaning explanations and of the NuPRL semantics. The definition of the type theory starts",
+        "entailment": 0.0007218248210847378,
+        "contradiction": 0.00461604492738843,
+        "neutral": 0.9980158805847168,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This method facilitates",
+        "support_doc": "b00d2790c1de04096021f19a10a58402bcee2fc4",
+        "support_chunk": 0,
+        "support_text": "Computational Higher Type Theory IV: Inductive Types This is the fourth in a series of papers extending Martin-Löf’s meaning explanation of dependent type theory to higher-dimensional types. In this installment, we show how to define cubical type systems supporting a general schema of indexed cubical inductive types whose constructors may take dimension parameters and have a specified boundary. Using this schema, we are able to specify and implement many of the higher inductive types which have been postulated in homotopy type theory, including homotopy pushouts, the torus, W-quotients, truncations, arbitrary localizations. By including indexed inductive types, we enable the definition of identity types. The addition of higher inductive types makes computational higher type theory a model of homotopy type theory, capable of interpreting almost all of the constructions in the HoTT Book [40] (with the exception of inductive-inductive types). This is the first such model with an explicit canonicity theorem, which specifies the canonical values of higher inductive types and confirms that every term in an inductive type evaluates to such a value.",
+        "contradiction_doc": "b00d2790c1de04096021f19a10a58402bcee2fc4",
+        "contradiction_text": "Computational Higher Type Theory IV: Inductive Types This is the fourth in a series of papers extending Martin-Löf’s meaning explanation of dependent type theory to higher-dimensional types. In this installment, we show how to define cubical type systems supporting a general schema of indexed cubical inductive types whose constructors may take dimension parameters and have a specified boundary. Using this schema, we are able to specify and implement many of the higher inductive types which have been postulated in homotopy type theory, including homotopy pushouts, the torus, W-quotients, truncations, arbitrary localizations. By including indexed inductive types, we enable the definition of identity types. The addition of higher inductive types makes computational higher type theory a model of homotopy type theory, capable of interpreting almost all of the constructions in the HoTT Book [40] (with the exception of inductive-inductive types). This is the first such model with an explicit canonicity theorem, which specifies the canonical values of higher inductive types and confirms that every term in an inductive type evaluates to such a value.",
+        "entailment": 0.001218525692820549,
+        "contradiction": 0.0011524129658937454,
+        "neutral": 0.9976291060447693,
+        "score": 0.0006423192098736763,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.28360728969989035,
+      0.2344486694114049,
+      0.2450275685556264,
+      0.2369164723330783
+    ],
+    "adjusted": [
+      0.407269215987263,
+      0.33667585160268465,
+      0.13018216262082405,
+      0.12587276978922848
+    ],
+    "base_docs": [
+      [
+        "8f3eb3fea1f7b5a609730592c035f672e47a170c",
+        "Cubical Type Theory: A Constructive Interpretation of the Univalence Axiom This paper presents a type theory in which it is possible to directly manipulate n-dimensional cubes (points, lines, squares, cubes, etc.) based on an interpretation of dependent type theory in a cubical set model. This enables new ways to reason about identity types, for instance, function extensionality is directly provable in the system. Further, Voevodsky’s univalence axiom is provable in this system. We also explain an extension with some higher inductive types like the circle and propositional truncation. Finally we provide semantics for this cubical type theory in a constructive meta-theory. 1998 ACM Subject Classification F.3.2 Logics and Meanings of Programs: Semantics of Programming Languages, F.4.1 Mathematical Logic and Formal Languages: Mathematical Logic"
+      ],
+      [
+        "14cd735eada88905c3db3c16216112e214efc4a3",
+        "A Model of Type Theory in Cubical Sets We present a model of type theory with dependent product, sum, and identity, in cubical sets. We describe a universe and explain how to transform an equivalence between two types in an equality. We also explain how to model propositional truncation and the circle. While not expressed internally in type theory, the model is expressed in a constructive metalogic. Thus it is a step towards a computational interpretation of Voevodsky’s Univalence Axiom."
+      ],
+      [
+        "b00d2790c1de04096021f19a10a58402bcee2fc4",
+        "Computational Higher Type Theory IV: Inductive Types This is the fourth in a series of papers extending Martin-Löf’s meaning explanation of dependent type theory to higher-dimensional types. In this installment, we show how to define cubical type systems supporting a general schema of indexed cubical inductive types whose constructors may take dimension parameters and have a specified boundary. Using this schema, we are able to specify and implement many of the higher inductive types which have been postulated in homotopy type theory, including homotopy pushouts, the torus, W-quotients, truncations, arbitrary localizations. By including indexed inductive types, we enable the definition of identity types. The addition of higher inductive types makes computational higher type theory a model of homotopy type theory, capable of interpreting almost all of the constructions in the HoTT Book [40] (with the exception of inductive-inductive types). This is the first such model with an explicit canonicity theorem, which specifies the canonical values of higher inductive types and confirms that every term in an inductive type evaluates to such a value."
+      ],
+      [
+        "87708f9d0168776227ad537e65c2fc45774e6fa4",
+        "Computational higher-dimensional type theory Formal constructive type theory has proved to be an effective language for mechanized proof. By avoiding non-constructive principles, such as the law of the excluded middle, type theory admits sharper proofs and broader interpretations of results. From a computer science perspective, interest in type theory arises from its applications to programming languages. Standard constructive type theories used in mechanization admit computational interpretations based on meta-mathematical normalization theorems. These proofs are notoriously brittle; any change to the theory potentially invalidates its computational meaning. As a case in point, Voevodsky's univalence axiom raises questions about the computational meaning of proofs. \n We consider the question: Can higher-dimensional type theory be construed as a programming language? We answer this question affirmatively by providing a direct, deterministic operational interpretation for a representative higher-dimensional dependent type theory with higher inductive types and an instance of univalence. Rather than being a formal type theory defined by rules, it is instead a computational type theory in the sense of Martin-Löf's meaning explanations and of the NuPRL semantics. The definition of the type theory starts with programs; types are specifications of program behavior. The main result is a canonicity theorem stating that closed programs of boolean type evaluate to true or false."
+      ],
+      [
+        "f3221ec7074722e125fe9f0f12b5fee22a431254",
+        "Algorithms for continuous queries: A geometric approach Algorithms for Continuous Queries: A Geometric"
+      ]
+    ],
+    "ra_docs": [
+      [
+        "8f3eb3fea1f7b5a609730592c035f672e47a170c",
+        "Cubical Type Theory: A Constructive Interpretation of the Univalence Axiom This paper presents a type theory in which it is possible to directly manipulate n-dimensional cubes (points, lines, squares, cubes, etc.) based on an interpretation of dependent type theory in a cubical set model. This enables new ways to reason about identity types, for instance, function extensionality is directly provable in the system. Further, Voevodsky’s univalence axiom is provable in this system. We also explain an extension with some higher inductive types like the circle and propositional truncation. Finally we provide semantics for this cubical type theory in a constructive meta-theory. 1998 ACM Subject Classification F.3.2 Logics and Meanings of Programs: Semantics of Programming Languages, F.4.1 Mathematical Logic and Formal Languages: Mathematical Logic"
+      ],
+      [
+        "14cd735eada88905c3db3c16216112e214efc4a3",
+        "A Model of Type Theory in Cubical Sets We present a model of type theory with dependent product, sum, and identity, in cubical sets. We describe a universe and explain how to transform an equivalence between two types in an equality. We also explain how to model propositional truncation and the circle. While not expressed internally in type theory, the model is expressed in a constructive metalogic. Thus it is a step towards a computational interpretation of Voevodsky’s Univalence Axiom."
+      ],
+      [
+        "b00d2790c1de04096021f19a10a58402bcee2fc4",
+        "Computational Higher Type Theory IV: Inductive Types This is the fourth in a series of papers extending Martin-Löf’s meaning explanation of dependent type theory to higher-dimensional types. In this installment, we show how to define cubical type systems supporting a general schema of indexed cubical inductive types whose constructors may take dimension parameters and have a specified boundary. Using this schema, we are able to specify and implement many of the higher inductive types which have been postulated in homotopy type theory, including homotopy pushouts, the torus, W-quotients, truncations, arbitrary localizations. By including indexed inductive types, we enable the definition of identity types. The addition of higher inductive types makes computational higher type theory a model of homotopy type theory, capable of interpreting almost all of the constructions in the HoTT Book [40] (with the exception of inductive-inductive types). This is the first such model with an explicit canonicity theorem, which specifies the canonical values of higher inductive types and confirms that every term in an inductive type evaluates to such a value."
+      ],
+      [
+        "87708f9d0168776227ad537e65c2fc45774e6fa4",
+        "Computational higher-dimensional type theory Formal constructive type theory has proved to be an effective language for mechanized proof. By avoiding non-constructive principles, such as the law of the excluded middle, type theory admits sharper proofs and broader interpretations of results. From a computer science perspective, interest in type theory arises from its applications to programming languages. Standard constructive type theories used in mechanization admit computational interpretations based on meta-mathematical normalization theorems. These proofs are notoriously brittle; any change to the theory potentially invalidates its computational meaning. As a case in point, Voevodsky's univalence axiom raises questions about the computational meaning of proofs. \n We consider the question: Can higher-dimensional type theory be construed as a programming language? We answer this question affirmatively by providing a direct, deterministic operational interpretation for a representative higher-dimensional dependent type theory with higher inductive types and an instance of univalence. Rather than being a formal type theory defined by rules, it is instead a computational type theory in the sense of Martin-Löf's meaning explanations and of the NuPRL semantics. The definition of the type theory starts with programs; types are specifications of program behavior. The main result is a canonicity theorem stating that closed programs of boolean type evaluate to true or false."
+      ],
+      [
+        "f3221ec7074722e125fe9f0f12b5fee22a431254",
+        "Algorithms for continuous queries: A geometric approach Algorithms for Continuous Queries: A Geometric"
+      ]
+    ],
+    "delta": 0.0
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest expansion harm",
+    "qid": "2011feb353fed560b0643dc9db6528317c643957",
+    "query": "Democrats, republicans and starbucks afficionados: user classification in twitter",
+    "expansion": "In the vast digital landscape of Twitter, users can be categorized into various groups based on their interests and affiliations. One such group includes those who identify as Democrats, representing a significant portion of the political spectrum within the platform. Another notable subgroup consists of Republicans, whose followers often engage in discussions around politics, policy debates, and social issues related to their party's stance. Additionally, there exists an enthusiastic community of Starbucks aficionados, individuals deeply passionate about the brand and its products, who frequently share updates, reviews, and recommendations across the platform. These diverse classifications reflect the dynamic nature of online discourse and highlight how Twitter serves as a hub for",
+    "C": 0.8791643381118774,
+    "E": 0.19800267487735254,
+    "U": 0.3301500682334918,
+    "R": 0.4287806525189379,
+    "claims": [
+      {
+        "claim": "In the vast digital landscape of Twitter, users can be categorized into various groups based on their interests and affiliations.",
+        "support_doc": "0148bbc80ea2f2526ab019a317639b4fb357f399",
+        "support_chunk": 0,
+        "support_text": "A Machine Learning Approach to Twitter User Classification This paper addresses the task of user classification in social media, with an application to Twitter. We automatically infer the values of user attributes such as political orientation or ethnicity by leveraging observable information such as the user behavior, network structure and the linguistic content of the user’s Twitter feed. We employ a machine learning approach which relies on a comprehensive set of features derived from such user information. We report encouraging experimental results on 3 tasks with different characteristics: political affiliation detection, ethnicity identification and detecting affinity for a particular business. Finally, our analysis shows that rich linguistic features prove consistently valuable across the 3 tasks and show great promise for additional user classification needs.",
+        "contradiction_doc": "32f96626bd0aefad6417125c8d32428273756b4c",
+        "contradiction_text": "Is it really about me?: message content in social awareness streams In this work we examine the characteristics of social activity and patterns of communication on Twitter, a prominent example of the emerging class of communication systems we call \"social awareness streams.\" We use system data and message content from over 350 Twitter users, applying human coding and quantitative analysis to provide a deeper understanding of the activity of individuals on the Twitter network. In particular, we develop a content-based categorization of the type of messages posted by Twitter users, based on which we examine users' activity. Our analysis shows two common types of user behavior in terms of the content of the posted messages, and exposes differences between users in respect to these activities.",
+        "entailment": 0.9887992739677429,
+        "contradiction": 0.00022367213387042284,
+        "neutral": 0.011181547306478024,
+        "score": 0.9886874379008077,
+        "status": "supported candidate"
+      },
+      {
+        "claim": "One such group includes those who identify as Democrats, representing a significant portion of the political spectrum within the platform.",
+        "support_doc": "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "support_chunk": 0,
+        "support_text": "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.0001331876846961677,
+        "contradiction": 0.0003446257032919675,
+        "neutral": 0.999637246131897,
+        "score": 0,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Another notable subgroup consists of Republicans, whose followers often engage in discussions around politics, policy debates, and social issues related to their party's stance.",
+        "support_doc": "d556f50b4cd41a140f52008860e3ab18552b4d6c",
+        "support_chunk": 0,
+        "support_text": "Analyzing User Modeling on Twitter for Personalized News Recommendations How can micro-blogging activities on Twitter be leveraged for user modeling and personalization? In this paper we investigate this question and introduce a framework for user modeling on Twitter which enriches the semantics of Twitter messages (tweets) and identifies topics and entities (e.g. persons, events, products) mentioned in tweets. We analyze how strategies for constructing hashtag-based, entity-based or topic-based user profiles benefit from semantic enrichment and explore the temporal dynamics of those profiles. We further measure and compare the performance of the user modeling strategies in context of a personalized news recommendation system. Our results reveal how semantic enrichment enhances the variety and quality of the generated user profiles. Further, we see how the different user modeling strategies impact personalization and discover that the consideration of temporal profile patterns can improve recommendation quality.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.00029160594567656517,
+        "contradiction": 0.00022614204499404877,
+        "neutral": 0.999639630317688,
+        "score": 0.00017853492317954078,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Additionally, there exists an enthusiastic community of Starbucks aficionados, individuals deeply passionate about the brand and its products, who frequently share updates, reviews, and recommendations across the platform.",
+        "support_doc": "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "support_chunk": 0,
+        "support_text": "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.00028384639881551266,
+        "contradiction": 0.0002738429175224155,
+        "neutral": 0.9996364116668701,
+        "score": 0.0001469249400543049,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "These diverse classifications reflect the dynamic nature of online discourse and highlight how Twitter serves as a hub for",
+        "support_doc": "d556f50b4cd41a140f52008860e3ab18552b4d6c",
+        "support_chunk": 0,
+        "support_text": "Analyzing User Modeling on Twitter for Personalized News Recommendations How can micro-blogging activities on Twitter be leveraged for user modeling and personalization? In this paper we investigate this question and introduce a framework for user modeling on Twitter which enriches the semantics of Twitter messages (tweets) and identifies topics and entities (e.g. persons, events, products) mentioned in tweets. We analyze how strategies for constructing hashtag-based, entity-based or topic-based user profiles benefit from semantic enrichment and explore the temporal dynamics of those profiles. We further measure and compare the performance of the user modeling strategies in context of a personalized news recommendation system. Our results reveal how semantic enrichment enhances the variety and quality of the generated user profiles. Further, we see how the different user modeling strategies impact personalization and discover that the consideration of temporal profile patterns can improve recommendation quality.",
+        "contradiction_doc": "b510de361f440c2b3234077d7ad78deb4fefa27a",
+        "contradiction_text": "The State-of-the-Art in Twitter Sentiment Analysis: A Review and Benchmark Evaluation Twitter has emerged as a major social media platform and generated great interest from sentiment analysis researchers. Despite this attention, state-of-the-art Twitter sentiment analysis approaches perform relatively poorly with reported classification accuracies often below 70%, adversely impacting applications of the derived sentiment information. In this research, we investigate the unique challenges presented by Twitter sentiment analysis and review the literature to determine how the devised approaches have addressed these challenges. To assess the state-of-the-art in Twitter sentiment analysis, we conduct a benchmark evaluation of 28 top academic and commercial systems in tweet sentiment classification across five distinctive data sets. We perform an error analysis to uncover the causes of commonly occurring classification errors. To further the evaluation, we apply select systems in an event detection case study. Finally, we summarize the key trends and takeaways from the review and benchmark evaluation and provide suggestions to guide the design of the next generation of approaches.",
+        "entailment": 0.0010995595948770642,
+        "contradiction": 0.00019816594431176782,
+        "neutral": 0.9988487958908081,
+        "score": 0.0010004766227211803,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.24054368864963088,
+      0.24377190438551366,
+      0.24959304388158812,
+      0.2660913630832673
+    ],
+    "adjusted": [
+      0.34098821587799605,
+      0.3455644470417715,
+      0.1517095997121456,
+      0.16173773736808683
+    ],
+    "base_docs": [
+      [
+        "c24b8e1af485085548d5fbe6ecb7bc97591f825e",
+        "Revisiting The American Voter on Twitter The American Voter - a seminal work in political science - uncovered the multifaceted nature of voting behavior which has been corroborated in electoral research for decades since. In this paper, we leverage The American Voter as an analysis framework in the realm of computational political science, employing the factors of party, personality, and policy to structure the analysis of public discourse on online social media during the 2016 U.S. presidential primaries. Our analysis of 50 million tweets reveals the continuing importance of these three factors; our understanding is also enriched by the application of sentiment analysis techniques. The overwhelmingly negative sentiment of conversations surrounding 10 major presidential candidates reveals more \"crosstalk\" from Democratic leaning users towards Republican candidates, and less vice-versa. We uncover the lack of moderation as the most discussed personality dimension during this campaign season, as the political field becomes more extreme - Clinton and Rubio are perceived as moderate, while Trump, Sanders, and Cruz are not. While the most discussed issues are foreign policy and immigration, Republicans tweet more about abortion than Democrats who tweet more about gay rights than Republicans. Finally, we illustrate the importance of multifaceted political discourse analysis by applying regression to quantify the impact of party, personality, and policy on national polls."
+      ],
+      [
+        "0148bbc80ea2f2526ab019a317639b4fb357f399",
+        "A Machine Learning Approach to Twitter User Classification This paper addresses the task of user classification in social media, with an application to Twitter. We automatically infer the values of user attributes such as political orientation or ethnicity by leveraging observable information such as the user behavior, network structure and the linguistic content of the user’s Twitter feed. We employ a machine learning approach which relies on a comprehensive set of features derived from such user information. We report encouraging experimental results on 3 tasks with different characteristics: political affiliation detection, ethnicity identification and detecting affinity for a particular business. Finally, our analysis shows that rich linguistic features prove consistently valuable across the 3 tasks and show great promise for additional user classification needs."
+      ],
+      [
+        "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication."
+      ],
+      [
+        "5cfd05faf428bcef6670978adb520564d0d69d32",
+        "Analysis of political discourse on twitter in the context of the 2016 US presidential elections Social media now plays a pivotal role in electoral campaigns. Rapid dissemination of information through platforms such as Twitter has enabled politicians to broadcast their message to a wide audience. In this paper, we investigated the sentiment of tweets by the two main presidential candidates, Hillary Clinton and Donald Trump, along with almost 2.9 million tweets by Twitter users during the 2016 US Presidential Elections. We analyzed these short texts to evaluate how accurately Twitter represented the public opinion and real world events of significance related with the elections. We also analyzed the behavior of over a million distinct Twitter users to identify whether the platform was used to share original opinions and to interact with other users or whether few opinions were repeated over and over again with little inter-user dialogue. Finally, we wanted to assess the sentiment of tweets by both candidates and their impact on the election related discourse on Twitter. Some of our findings included the discovery that little original content was created by users and Twitter was primarily used for rebroadcasting already present opinions in the form of retweets with little communication between users. Also of significance was the finding that sentiment and topics expressed on Twitter can be a good proxy of public opinion and important election related events. Moreover, we found that Donald Trump offered a more optimistic and positive campaign message than Hillary Clinton and enjoyed better sentiment when mentioned in messages by Twitter users."
+      ],
+      [
+        "71d55130ae9a96564ec176ff081ac5cba574db5c",
+        "Does Twitter motivate involvement in politics? Tweeting, opinion leadership, and political engagement"
+      ]
+    ],
+    "ra_docs": [
+      [
+        "03efbbf1c8fa661f31fe94efcc894ad95eeff3e2",
+        "Classifying latent user attributes in twitter Social media outlets such as Twitter have become an important forum for peer interaction. Thus the ability to classify latent user attributes, including gender, age, regional origin, and political orientation solely from Twitter user language or similar highly informal content has important applications in advertising, personalization, and recommendation. This paper includes a novel investigation of stacked-SVM-based classification algorithms over a rich set of original features, applied to classifying these four user attributes. It also includes extensive analysis of features and approaches that are effective and not effective in classifying user attributes in Twitter-style informal written genres as distinct from the other primarily spoken genres previously studied in the user-property classification literature. Our models, singly and in ensemble, significantly outperform baseline models in all cases. A detailed analysis of model components and features provides an often entertaining insight into distinctive language-usage variation across gender, age, regional origin and political orientation in modern informal communication."
+      ],
+      [
+        "c24b8e1af485085548d5fbe6ecb7bc97591f825e",
+        "Revisiting The American Voter on Twitter The American Voter - a seminal work in political science - uncovered the multifaceted nature of voting behavior which has been corroborated in electoral research for decades since. In this paper, we leverage The American Voter as an analysis framework in the realm of computational political science, employing the factors of party, personality, and policy to structure the analysis of public discourse on online social media during the 2016 U.S. presidential primaries. Our analysis of 50 million tweets reveals the continuing importance of these three factors; our understanding is also enriched by the application of sentiment analysis techniques. The overwhelmingly negative sentiment of conversations surrounding 10 major presidential candidates reveals more \"crosstalk\" from Democratic leaning users towards Republican candidates, and less vice-versa. We uncover the lack of moderation as the most discussed personality dimension during this campaign season, as the political field becomes more extreme - Clinton and Rubio are perceived as moderate, while Trump, Sanders, and Cruz are not. While the most discussed issues are foreign policy and immigration, Republicans tweet more about abortion than Democrats who tweet more about gay rights than Republicans. Finally, we illustrate the importance of multifaceted political discourse analysis by applying regression to quantify the impact of party, personality, and policy on national polls."
+      ],
+      [
+        "0148bbc80ea2f2526ab019a317639b4fb357f399",
+        "A Machine Learning Approach to Twitter User Classification This paper addresses the task of user classification in social media, with an application to Twitter. We automatically infer the values of user attributes such as political orientation or ethnicity by leveraging observable information such as the user behavior, network structure and the linguistic content of the user’s Twitter feed. We employ a machine learning approach which relies on a comprehensive set of features derived from such user information. We report encouraging experimental results on 3 tasks with different characteristics: political affiliation detection, ethnicity identification and detecting affinity for a particular business. Finally, our analysis shows that rich linguistic features prove consistently valuable across the 3 tasks and show great promise for additional user classification needs."
+      ],
+      [
+        "5cfd05faf428bcef6670978adb520564d0d69d32",
+        "Analysis of political discourse on twitter in the context of the 2016 US presidential elections Social media now plays a pivotal role in electoral campaigns. Rapid dissemination of information through platforms such as Twitter has enabled politicians to broadcast their message to a wide audience. In this paper, we investigated the sentiment of tweets by the two main presidential candidates, Hillary Clinton and Donald Trump, along with almost 2.9 million tweets by Twitter users during the 2016 US Presidential Elections. We analyzed these short texts to evaluate how accurately Twitter represented the public opinion and real world events of significance related with the elections. We also analyzed the behavior of over a million distinct Twitter users to identify whether the platform was used to share original opinions and to interact with other users or whether few opinions were repeated over and over again with little inter-user dialogue. Finally, we wanted to assess the sentiment of tweets by both candidates and their impact on the election related discourse on Twitter. Some of our findings included the discovery that little original content was created by users and Twitter was primarily used for rebroadcasting already present opinions in the form of retweets with little communication between users. Also of significance was the finding that sentiment and topics expressed on Twitter can be a good proxy of public opinion and important election related events. Moreover, we found that Donald Trump offered a more optimistic and positive campaign message than Hillary Clinton and enjoyed better sentiment when mentioned in messages by Twitter users."
+      ],
+      [
+        "71d55130ae9a96564ec176ff081ac5cba574db5c",
+        "Does Twitter motivate involvement in politics? Tweeting, opinion leadership, and political engagement"
+      ]
+    ],
+    "delta": 0.16958010263680806
+  }
+]

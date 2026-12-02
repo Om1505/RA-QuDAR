@@ -1,0 +1,22 @@
+# Dependency list; use the notebooks' Colab installation cells for the experiments.
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+tqdm
+torch
+transformers
+sentence-transformers
+faiss-cpu
+rank-bm25
+PyStemmer
+openai
+python-dotenv
+accelerate
+bitsandbytes
+ipywidgets
+pytrec-eval-terrier
+sentencepiece
+datasets
+huggingface-hub

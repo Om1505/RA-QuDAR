@@ -1,0 +1,1064 @@
+[
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest improvement",
+    "qid": "1451",
+    "query": "How do you find an ethical, honest independent insurance broker in Canada?",
+    "expansion": "To find an ethical and honest independent insurance broker in Canada, start by researching local associations such as the Canadian Association of Insurance Brokers (CAIB) or the Insurance Brokers Association of Ontario (IBAO). These organizations often provide directories of licensed brokers who adhere to high standards of professionalism and integrity. Additionally, consider checking online reviews on platforms like Trustpilot or Yelp for feedback from other clients. It's also advisable to reach out directly to potential brokers through their websites or contact information provided on association listings to discuss your needs and inquire about their approach to ethics and honesty. Engaging with multiple sources can help ensure you select a reputable professional",
+    "C": 0.9772578775882721,
+    "E": 0.0015239385655149817,
+    "U": 0.4940478109564585,
+    "R": 0.5878956825550823,
+    "claims": [
+      {
+        "claim": "To find an ethical and honest independent insurance broker in Canada, start by researching local associations such as the Canadian Association of Insurance Brokers (CAIB) or the Insurance Brokers Association of Ontario (IBAO).",
+        "support_doc": "565762",
+        "support_chunk": 0,
+        "support_text": "It might be worth talking to a mortgage broker, even if you don't actually end up doing business with them. Upfront Mortgage Brokers explained Finding an upfront broker near you In a nutshell, upfront brokers disclose what they are paid for their services openly and transparently. Many brokers don't, and you can't be too careful. But a consultation should be free. An experienced broker can help you to navigate the pros and cons mentioned by the other responders. Personally, I would never do business with a broker who can't/won't show me a rate sheet on the day of the lock. That's my personal acid test. You might be surprised by what the broker has to say regarding your situation. That was my experience, anyway.",
+        "contradiction_doc": "197352",
+        "contradiction_text": "Street name is not what you think it is in the question. The broker is the owner in street name. There is no external secondary owner information. I don't know if there is available independent verification, but if the broker is in the US and they go out of business suddenly, you can make a claim to the SIPC.",
+        "entailment": 0.0009487752104178071,
+        "contradiction": 0.001193647738546133,
+        "neutral": 0.9988604784011841,
+        "score": 0.0009487752104178071,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "These organizations often provide directories of licensed brokers who adhere to high standards of professionalism and integrity.",
+        "support_doc": "565762",
+        "support_chunk": 0,
+        "support_text": "It might be worth talking to a mortgage broker, even if you don't actually end up doing business with them. Upfront Mortgage Brokers explained Finding an upfront broker near you In a nutshell, upfront brokers disclose what they are paid for their services openly and transparently. Many brokers don't, and you can't be too careful. But a consultation should be free. An experienced broker can help you to navigate the pros and cons mentioned by the other responders. Personally, I would never do business with a broker who can't/won't show me a rate sheet on the day of the lock. That's my personal acid test. You might be surprised by what the broker has to say regarding your situation. That was my experience, anyway.",
+        "contradiction_doc": "197352",
+        "contradiction_text": "Street name is not what you think it is in the question. The broker is the owner in street name. There is no external secondary owner information. I don't know if there is available independent verification, but if the broker is in the US and they go out of business suddenly, you can make a claim to the SIPC.",
+        "entailment": 0.0006617291364818811,
+        "contradiction": 0.0004777050344273448,
+        "neutral": 0.9991740584373474,
+        "score": 0.0006617291364818811,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Additionally, consider checking online reviews on platforms like Trustpilot or Yelp for feedback from other clients.",
+        "support_doc": "565762",
+        "support_chunk": 0,
+        "support_text": "It might be worth talking to a mortgage broker, even if you don't actually end up doing business with them. Upfront Mortgage Brokers explained Finding an upfront broker near you In a nutshell, upfront brokers disclose what they are paid for their services openly and transparently. Many brokers don't, and you can't be too careful. But a consultation should be free. An experienced broker can help you to navigate the pros and cons mentioned by the other responders. Personally, I would never do business with a broker who can't/won't show me a rate sheet on the day of the lock. That's my personal acid test. You might be surprised by what the broker has to say regarding your situation. That was my experience, anyway.",
+        "contradiction_doc": "108461",
+        "contradiction_text": "Your best bet would be to find an independent Property and Casualty Insurance agent and buy through him/her. Insurance agents make a commission, yes - BUT - the cost to consumer is THE SAME whether you buy through an agent or through directly through the company. Any P&C agent would be happy to run your numbers for you and tell you what the cheapest deal is. Just make sure you find someone who writes for several different large insurers. Obviously, some P&C Insurance agents are slick salesy types, which can get annoying, but if you find someone nice, he or she can help you out at no cost to you (they are paid by the insurance company they place the business with). If you are straightforward with the agent about exactly what your needs, they can get you quotes quickly and save you a lot of time and hassle.",
+        "entailment": 0.00024772732285782695,
+        "contradiction": 0.00024141462927218527,
+        "neutral": 0.9996545314788818,
+        "score": 0.00024772732285782695,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "It's also advisable to reach out directly to potential brokers through their websites or contact information provided on association listings to discuss your needs and inquire about their approach to ethics and honesty.",
+        "support_doc": "565762",
+        "support_chunk": 0,
+        "support_text": "It might be worth talking to a mortgage broker, even if you don't actually end up doing business with them. Upfront Mortgage Brokers explained Finding an upfront broker near you In a nutshell, upfront brokers disclose what they are paid for their services openly and transparently. Many brokers don't, and you can't be too careful. But a consultation should be free. An experienced broker can help you to navigate the pros and cons mentioned by the other responders. Personally, I would never do business with a broker who can't/won't show me a rate sheet on the day of the lock. That's my personal acid test. You might be surprised by what the broker has to say regarding your situation. That was my experience, anyway.",
+        "contradiction_doc": "108461",
+        "contradiction_text": "Your best bet would be to find an independent Property and Casualty Insurance agent and buy through him/her. Insurance agents make a commission, yes - BUT - the cost to consumer is THE SAME whether you buy through an agent or through directly through the company. Any P&C agent would be happy to run your numbers for you and tell you what the cheapest deal is. Just make sure you find someone who writes for several different large insurers. Obviously, some P&C Insurance agents are slick salesy types, which can get annoying, but if you find someone nice, he or she can help you out at no cost to you (they are paid by the insurance company they place the business with). If you are straightforward with the agent about exactly what your needs, they can get you quotes quickly and save you a lot of time and hassle.",
+        "entailment": 0.0003545934450812638,
+        "contradiction": 0.0004465229285415262,
+        "neutral": 0.9995465874671936,
+        "score": 0.0003545934450812638,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Engaging with multiple sources can help ensure you select a reputable professional",
+        "support_doc": "108461",
+        "support_chunk": 0,
+        "support_text": "Your best bet would be to find an independent Property and Casualty Insurance agent and buy through him/her. Insurance agents make a commission, yes - BUT - the cost to consumer is THE SAME whether you buy through an agent or through directly through the company. Any P&C agent would be happy to run your numbers for you and tell you what the cheapest deal is. Just make sure you find someone who writes for several different large insurers. Obviously, some P&C Insurance agents are slick salesy types, which can get annoying, but if you find someone nice, he or she can help you out at no cost to you (they are paid by the insurance company they place the business with). If you are straightforward with the agent about exactly what your needs, they can get you quotes quickly and save you a lot of time and hassle.",
+        "contradiction_doc": "108461",
+        "contradiction_text": "Your best bet would be to find an independent Property and Casualty Insurance agent and buy through him/her. Insurance agents make a commission, yes - BUT - the cost to consumer is THE SAME whether you buy through an agent or through directly through the company. Any P&C agent would be happy to run your numbers for you and tell you what the cheapest deal is. Just make sure you find someone who writes for several different large insurers. Obviously, some P&C Insurance agents are slick salesy types, which can get annoying, but if you find someone nice, he or she can help you out at no cost to you (they are paid by the insurance company they place the business with). If you are straightforward with the agent about exactly what your needs, they can get you quotes quickly and save you a lot of time and hassle.",
+        "entailment": 0.00540686771273613,
+        "contradiction": 0.00018002372235059738,
+        "neutral": 0.9944130778312683,
+        "score": 0.00540686771273613,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.2552587673805065,
+      0.2480330569134958,
+      0.24698699817604358,
+      0.24972117752995415
+    ],
+    "adjusted": [
+      0.3209573116342395,
+      0.31187184659835276,
+      0.18257485674965118,
+      0.1845959850177565
+    ],
+    "base_docs": [
+      [
+        "108461",
+        "Your best bet would be to find an independent Property and Casualty Insurance agent and buy through him/her. Insurance agents make a commission, yes - BUT - the cost to consumer is THE SAME whether you buy through an agent or through directly through the company. Any P&C agent would be happy to run your numbers for you and tell you what the cheapest deal is. Just make sure you find someone who writes for several different large insurers. Obviously, some P&C Insurance agents are slick salesy types, which can get annoying, but if you find someone nice, he or she can help you out at no cost to you (they are paid by the insurance company they place the business with). If you are straightforward with the agent about exactly what your needs, they can get you quotes quickly and save you a lot of time and hassle."
+      ],
+      [
+        "565762",
+        "It might be worth talking to a mortgage broker, even if you don't actually end up doing business with them. Upfront Mortgage Brokers explained Finding an upfront broker near you In a nutshell, upfront brokers disclose what they are paid for their services openly and transparently. Many brokers don't, and you can't be too careful. But a consultation should be free. An experienced broker can help you to navigate the pros and cons mentioned by the other responders. Personally, I would never do business with a broker who can't/won't show me a rate sheet on the day of the lock. That's my personal acid test. You might be surprised by what the broker has to say regarding your situation. That was my experience, anyway."
+      ],
+      [
+        "582562",
+        "Your broker should be able to answer this. Many brokers will buy it from you for the cost of a commission, if there's no legit buyer."
+      ],
+      [
+        "386799",
+        "No matter you want to rent, sell or buy the property, it’s very essential to find a reliable and professional broker who can ease the entire process for you. These are middle-men and are a great link between sellers and buyers of a specific property."
+      ],
+      [
+        "41857",
+        "Driving schools in Toronto vary widely in cost together with quality. When considering which school to select ask specific questions and do your research. Select a school which you understand has instructors using a proven reputation as well as the student’s best interests at heart."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "108461",
+        "Your best bet would be to find an independent Property and Casualty Insurance agent and buy through him/her. Insurance agents make a commission, yes - BUT - the cost to consumer is THE SAME whether you buy through an agent or through directly through the company. Any P&C agent would be happy to run your numbers for you and tell you what the cheapest deal is. Just make sure you find someone who writes for several different large insurers. Obviously, some P&C Insurance agents are slick salesy types, which can get annoying, but if you find someone nice, he or she can help you out at no cost to you (they are paid by the insurance company they place the business with). If you are straightforward with the agent about exactly what your needs, they can get you quotes quickly and save you a lot of time and hassle."
+      ],
+      [
+        "565762",
+        "It might be worth talking to a mortgage broker, even if you don't actually end up doing business with them. Upfront Mortgage Brokers explained Finding an upfront broker near you In a nutshell, upfront brokers disclose what they are paid for their services openly and transparently. Many brokers don't, and you can't be too careful. But a consultation should be free. An experienced broker can help you to navigate the pros and cons mentioned by the other responders. Personally, I would never do business with a broker who can't/won't show me a rate sheet on the day of the lock. That's my personal acid test. You might be surprised by what the broker has to say regarding your situation. That was my experience, anyway."
+      ],
+      [
+        "538005",
+        "How do you find an ethical, honest practitioner of any business? One: Make a small transaction with them and see how they treat you. If they cheat you on something small, don't give them a chance with something big. Two: Ask family and friends for recommendations. Three: Get information from public sources, like web sites where people post reviews of businesses, consumer advocacy organizations, groups like the Better Business Bureau, etc. Personally I consider all these of questionable value as you're asking one stranger to advise you on the reliability of another stranger, but better than nothing."
+      ],
+      [
+        "582562",
+        "Your broker should be able to answer this. Many brokers will buy it from you for the cost of a commission, if there's no legit buyer."
+      ],
+      [
+        "133586",
+        "I was in your situation a few years ago and I discovered something that worked perfectly for me - a local health insurance broker. I met with her, discussed my needs, reviewed the options with her, then acted. She received a commission from the insurer, so it cost me nothing. I would certainly follow a similar approach again."
+      ]
+    ],
+    "delta": 0.5
+  },
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest degradation",
+    "qid": "8537",
+    "query": "What is an “Options Account”?",
+    "expansion": "An \"Options Account\" is a financial account used for trading options contracts, which are derivative securities that give the holder the right, but not the obligation, to buy or sell an underlying asset at a predetermined price on or before a specified date. Options accounts allow investors and traders to speculate on future movements of stock prices, interest rates, currency exchange rates, or other market indices. These accounts enable users to open positions, manage their trades, and close out their holdings without having to physically own the underlying assets themselves. By leveraging these contracts, individuals can potentially earn profits from small changes in the value of the underlying asset, making them attractive to",
+    "C": 0.9606940150260925,
+    "E": 0.008159473654814065,
+    "U": 0.6274733419576924,
+    "R": 0.6082895180010289,
+    "claims": [
+      {
+        "claim": "An \"Options Account\" is a financial account used for trading options contracts, which are derivative securities that give the holder the right, but not the obligation, to buy or sell an underlying asset at a predetermined price on or before a specified date.",
+        "support_doc": "550450",
+        "support_chunk": 0,
+        "support_text": "\"So your argument is \"\"I don't have an argument, it's just the way it is, deal with it.\"\" That is equivalent to admitting that /u/tac1776 is correct. Because he's arguing over what ought, not over what is. Two different questions. \"\"What is moral?\"\" is a different question than \"\"What is the status quo presently/What is possible?\"\"\"",
+        "contradiction_doc": "550450",
+        "contradiction_text": "\"So your argument is \"\"I don't have an argument, it's just the way it is, deal with it.\"\" That is equivalent to admitting that /u/tac1776 is correct. Because he's arguing over what ought, not over what is. Two different questions. \"\"What is moral?\"\" is a different question than \"\"What is the status quo presently/What is possible?\"\"\"",
+        "entailment": 0.0211100485175848,
+        "contradiction": 0.002460039686411619,
+        "neutral": 0.9764299392700195,
+        "score": 0.0211100485175848,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Options accounts allow investors and traders to speculate on future movements of stock prices, interest rates, currency exchange rates, or other market indices.",
+        "support_doc": "550450",
+        "support_chunk": 0,
+        "support_text": "\"So your argument is \"\"I don't have an argument, it's just the way it is, deal with it.\"\" That is equivalent to admitting that /u/tac1776 is correct. Because he's arguing over what ought, not over what is. Two different questions. \"\"What is moral?\"\" is a different question than \"\"What is the status quo presently/What is possible?\"\"\"",
+        "contradiction_doc": "74839",
+        "contradiction_text": "The option is exercised. The option is converted into shares. That is an optional condition in closing that contract, hence why they are called options.",
+        "entailment": 0.0030157400760799646,
+        "contradiction": 0.002747454447671771,
+        "neutral": 0.9966109395027161,
+        "score": 0.0030157400760799646,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "These accounts enable users to open positions, manage their trades, and close out their holdings without having to physically own the underlying assets themselves.",
+        "support_doc": "550450",
+        "support_chunk": 0,
+        "support_text": "\"So your argument is \"\"I don't have an argument, it's just the way it is, deal with it.\"\" That is equivalent to admitting that /u/tac1776 is correct. Because he's arguing over what ought, not over what is. Two different questions. \"\"What is moral?\"\" is a different question than \"\"What is the status quo presently/What is possible?\"\"\"",
+        "contradiction_doc": "74839",
+        "contradiction_text": "The option is exercised. The option is converted into shares. That is an optional condition in closing that contract, hence why they are called options.",
+        "entailment": 0.005036517977714539,
+        "contradiction": 0.00992823950946331,
+        "neutral": 0.99457848072052,
+        "score": 0.005036517977714539,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "By leveraging these contracts, individuals can potentially earn profits from small changes in the value of the underlying asset, making them attractive to",
+        "support_doc": "550450",
+        "support_chunk": 0,
+        "support_text": "\"So your argument is \"\"I don't have an argument, it's just the way it is, deal with it.\"\" That is equivalent to admitting that /u/tac1776 is correct. Because he's arguing over what ought, not over what is. Two different questions. \"\"What is moral?\"\" is a different question than \"\"What is the status quo presently/What is possible?\"\"\"",
+        "contradiction_doc": "74839",
+        "contradiction_text": "The option is exercised. The option is converted into shares. That is an optional condition in closing that contract, hence why they are called options.",
+        "entailment": 0.003475588047876954,
+        "contradiction": 0.0006698336801491678,
+        "neutral": 0.9963042736053467,
+        "score": 0.003475588047876954,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.24939148416738124,
+      0.25384396906247053,
+      0.2553057301337484,
+      0.24145881663639981
+    ],
+    "adjusted": [
+      0.3096445633131464,
+      0.3151727702830082,
+      0.1928202912275871,
+      0.18236237517625825
+    ],
+    "base_docs": [
+      [
+        "6574",
+        "Options are a derivative product, and in this case, derive their value from an underlying security, a traded stock. An option gives you the right, but not the obligation, to buy a stock at a given price (the strike price) by a given time (the expiration date.) What I just described is a call option. The opposite instrument is a put, giving you the right, but not the obligation, to sell the stock at a given price.  Volumes have been written on the subject, but I'd suggest that for a custodial Roth, I'd not activate the ability to trade options.  How to get started with options investing? offers a nice introduction to trading options. In my response, I offer an example of a trade that's actually less risky due to the option component."
+      ],
+      [
+        "247870",
+        "No, if you are trading options to profit solely off the option and not own the underlying, you should trade it away because it costs more to exercise:"
+      ],
+      [
+        "74839",
+        "The option is exercised. The option is converted into shares. That is an optional condition in closing that contract, hence why they are called options."
+      ],
+      [
+        "40702",
+        "Yes, if there is liquidity you can sell your option to someone else as a profit. This is what the majority of option trading volume is used for: speculative trading with leverage."
+      ],
+      [
+        "416307",
+        "\"Can anyone explain what each of them mean and how they're different from each other? When you \"\"buy to open\"\", you are purchasing an option and opening a new position. When you \"\"sell to open\"\", you are creating a brand new options contract and selling it. \"\"Covered\"\" means that you have assets in your account to satisfy the terms of the options contract. A \"\"covered call\"\" is a call option for which you own shares of the underlying stock that you will sell to the buyer at the option's strike price if he exercises the option. If you previously made a \"\"sell to open\"\" trade to create a new position, and you want to close the position, you can buy back the option. If you previously made a \"\"buy to open\"\" trade, you can \"\"sell to close\"\" which will sell back your option and close your position. In summary:\""
+      ]
+    ],
+    "ra_docs": [
+      [
+        "74839",
+        "The option is exercised. The option is converted into shares. That is an optional condition in closing that contract, hence why they are called options."
+      ],
+      [
+        "247870",
+        "No, if you are trading options to profit solely off the option and not own the underlying, you should trade it away because it costs more to exercise:"
+      ],
+      [
+        "40702",
+        "Yes, if there is liquidity you can sell your option to someone else as a profit. This is what the majority of option trading volume is used for: speculative trading with leverage."
+      ],
+      [
+        "6574",
+        "Options are a derivative product, and in this case, derive their value from an underlying security, a traded stock. An option gives you the right, but not the obligation, to buy a stock at a given price (the strike price) by a given time (the expiration date.) What I just described is a call option. The opposite instrument is a put, giving you the right, but not the obligation, to sell the stock at a given price.  Volumes have been written on the subject, but I'd suggest that for a custodial Roth, I'd not activate the ability to trade options.  How to get started with options investing? offers a nice introduction to trading options. In my response, I offer an example of a trade that's actually less risky due to the option component."
+      ],
+      [
+        "421311",
+        "What it means is that the stock has already moved down. Options and other derivatives follow the price of the underlying they are not a precursor to what the underlying is going to do. In other words, the price of a derivative is derived from the underlying."
+      ]
+    ],
+    "delta": -0.5693234419266069
+  },
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest expansion benefit",
+    "qid": "5150",
+    "query": "What credit card information are offline US merchants allowed to collect for purposes other than the transaction?",
+    "expansion": "Offline U.S. merchants are permitted to collect certain types of credit card information from customers as part of their normal business practices beyond just processing transactions. This includes collecting and storing customer names, addresses, phone numbers, email addresses, and sometimes even financial account details such as credit card expiration dates and CVV (Card Verification Value) codes. However, it's important to note that these entities are generally restricted from using this data for marketing purposes without explicit consent from the customer. Additionally, while they can retain this information for internal record-keeping and fraud prevention measures, they cannot share it with third parties without proper authorization unless required by law or contract",
+    "C": 0.9527764916419983,
+    "E": 0.0005541183025343343,
+    "U": 0.6817867556154239,
+    "R": 0.6129118324348443,
+    "claims": [
+      {
+        "claim": "Offline U.S.",
+        "support_doc": "443487",
+        "support_chunk": 0,
+        "support_text": "Generally, credit card networks (as opposed to debit/ATM cards that may or may not have Visa/MC logos) have a rule that a merchant must accept any credit card with their logo. Visa rules for merchants in the US say it explicitly: Accept all types of valid Visa cards. Although Visa card acceptance rules may vary based on country specific requirements or local regulations, to offer the broadest possible range of payment options to cardholder customers, most merchants choose to accept all categories of Visa debit, credit, and prepaid cards.* Unfortunately the Visa site for China is in Chinese, so I can't find similar reference there. You can complain against a merchant who you think had violated Visa rules here. That said, its not a law, its a contract between the merchant processor and the Visa International organization, and merchants are known to break these rules here and there (most commonly - refusing to accept foreign cards, including in the US). Also, local laws may affect these contracts (for example, in the US it is legal to set minimum amount requirements",
+        "contradiction_doc": "443487",
+        "contradiction_text": "when accepting credit cards). This only affects credit card processing, and merchants that don't accept credit cards may still accept debit cards since those work in different networks, under a different set of rules. Those who accept credit cards, are also required to accept debit cards (at least if used as credit).",
+        "entailment": 0.00025448601809330285,
+        "contradiction": 0.998521625995636,
+        "neutral": 0.9993922710418701,
+        "score": 0.00025448601809330285,
+        "status": "contradiction candidate"
+      },
+      {
+        "claim": "merchants are permitted to collect certain types of credit card information from customers as part of their normal business practices beyond just processing transactions.",
+        "support_doc": "350237",
+        "support_chunk": 0,
+        "support_text": "Some businesses verify the shipping address with the credit card company, and refuse to ship to an alternate address without additional, offline verification. Of course, this is only useful for physical goods.",
+        "contradiction_doc": "443487",
+        "contradiction_text": "when accepting credit cards). This only affects credit card processing, and merchants that don't accept credit cards may still accept debit cards since those work in different networks, under a different set of rules. Those who accept credit cards, are also required to accept debit cards (at least if used as credit).",
+        "entailment": 0.0009145662188529968,
+        "contradiction": 0.9389046430587769,
+        "neutral": 0.9987524747848511,
+        "score": 0.0009145662188529968,
+        "status": "contradiction candidate"
+      },
+      {
+        "claim": "This includes collecting and storing customer names, addresses, phone numbers, email addresses, and sometimes even financial account details such as credit card expiration dates and CVV (Card Verification Value) codes.",
+        "support_doc": "443487",
+        "support_chunk": 0,
+        "support_text": "Generally, credit card networks (as opposed to debit/ATM cards that may or may not have Visa/MC logos) have a rule that a merchant must accept any credit card with their logo. Visa rules for merchants in the US say it explicitly: Accept all types of valid Visa cards. Although Visa card acceptance rules may vary based on country specific requirements or local regulations, to offer the broadest possible range of payment options to cardholder customers, most merchants choose to accept all categories of Visa debit, credit, and prepaid cards.* Unfortunately the Visa site for China is in Chinese, so I can't find similar reference there. You can complain against a merchant who you think had violated Visa rules here. That said, its not a law, its a contract between the merchant processor and the Visa International organization, and merchants are known to break these rules here and there (most commonly - refusing to accept foreign cards, including in the US). Also, local laws may affect these contracts (for example, in the US it is legal to set minimum amount requirements",
+        "contradiction_doc": "350237",
+        "contradiction_text": "Some businesses verify the shipping address with the credit card company, and refuse to ship to an alternate address without additional, offline verification. Of course, this is only useful for physical goods.",
+        "entailment": 0.00020227105414960533,
+        "contradiction": 0.9996930360794067,
+        "neutral": 0.9994388222694397,
+        "score": 0.00020227105414960533,
+        "status": "contradiction candidate"
+      },
+      {
+        "claim": "However, it's important to note that these entities are generally restricted from using this data for marketing purposes without explicit consent from the customer.",
+        "support_doc": "350237",
+        "support_chunk": 0,
+        "support_text": "Some businesses verify the shipping address with the credit card company, and refuse to ship to an alternate address without additional, offline verification. Of course, this is only useful for physical goods.",
+        "contradiction_doc": "443487",
+        "contradiction_text": "when accepting credit cards). This only affects credit card processing, and merchants that don't accept credit cards may still accept debit cards since those work in different networks, under a different set of rules. Those who accept credit cards, are also required to accept debit cards (at least if used as credit).",
+        "entailment": 0.0010043648071587086,
+        "contradiction": 0.008791456930339336,
+        "neutral": 0.9987980127334595,
+        "score": 0.0010043648071587086,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Additionally, while they can retain this information for internal record-keeping and fraud prevention measures, they cannot share it with third parties without proper authorization unless required by law or contract",
+        "support_doc": "350237",
+        "support_chunk": 0,
+        "support_text": "Some businesses verify the shipping address with the credit card company, and refuse to ship to an alternate address without additional, offline verification. Of course, this is only useful for physical goods.",
+        "contradiction_doc": "443487",
+        "contradiction_text": "when accepting credit cards). This only affects credit card processing, and merchants that don't accept credit cards may still accept debit cards since those work in different networks, under a different set of rules. Those who accept credit cards, are also required to accept debit cards (at least if used as credit).",
+        "entailment": 0.00039490341441705823,
+        "contradiction": 0.32190680503845215,
+        "neutral": 0.9995241165161133,
+        "score": 0.00039490341441705823,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.23625029387615187,
+      0.2568700067302923,
+      0.24696417742039742,
+      0.25991552197315837
+    ],
+    "adjusted": [
+      0.2939193713624399,
+      0.3195723893558908,
+      0.18831626023809378,
+      0.19819197904357552
+    ],
+    "base_docs": [
+      [
+        "350237",
+        "Some businesses verify the shipping address with the credit card company, and refuse to ship to an alternate address without additional, offline verification.  Of course, this is only useful for physical goods."
+      ],
+      [
+        "196233",
+        "The truth is that Visa does not require a merchant to enter the cvv number before authorizing a transaction.  The only information that is really needed is the credit card number and expiration date."
+      ],
+      [
+        "443487",
+        "Generally, credit card networks (as opposed to debit/ATM cards that may or may not have Visa/MC logos) have a rule that a merchant must accept any credit card with their logo. Visa rules for merchants in the US say it explicitly: Accept all types of valid Visa cards. Although Visa card acceptance   rules may vary based on country specific requirements or local   regulations, to offer the broadest possible range of payment options   to cardholder customers, most merchants choose to accept all   categories of Visa debit, credit, and prepaid cards.* Unfortunately the Visa site for China is in Chinese, so I can't find similar reference there. You can complain against a merchant who you think had violated Visa rules here. That said, its not a law, its a contract between the merchant processor and the Visa International organization, and merchants are known to break these rules here and there (most commonly - refusing to accept foreign cards, including in the US). Also, local laws may affect these contracts (for example, in the US it is legal to set minimum amount requirements when accepting credit cards). This only affects credit card processing, and merchants that don't accept credit cards may still accept debit cards since those work in different networks, under a different set of rules. Those who accept credit cards, are also required to accept debit cards (at least if used as credit)."
+      ],
+      [
+        "140500",
+        "Credit card companies organize types of businesses into different categories. (They charge different types of businesses different fees.) When a business first sets up their credit card processing merchant account, they need to specify the category.  Here is a list of categories that Visa uses. Grocery stores and supermarkets are category number 5411. Other types of businesses, such as the examples you provided in your question, have a different category number. American Express simply looks at the merchant category code for each of your transactions and only gives you rewards for the ones in the grocery store category. It's all automated. They likely don't have a list of every grocery store in the US, and even if they did, they would probably not provide it to the public, for proprietary reasons. If you are in doubt about whether or not a particular store is in the grocery category, you'll just have to charge it to your card and see what happens. Often, the category of transaction will be shown for each transaction on your credit card's website."
+      ],
+      [
+        "249505",
+        "Many businesses that accept regular VISA credit cards will not accept VISA purchase cards intended for corporate/gov purchasing departments and able to furnish a more detailed audit trail (purchase order #, lot #, etc.) than a regular credit card.  Other merchants take ONLY VISA purchase cards."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "350237",
+        "Some businesses verify the shipping address with the credit card company, and refuse to ship to an alternate address without additional, offline verification.  Of course, this is only useful for physical goods."
+      ],
+      [
+        "196233",
+        "The truth is that Visa does not require a merchant to enter the cvv number before authorizing a transaction.  The only information that is really needed is the credit card number and expiration date."
+      ],
+      [
+        "443487",
+        "Generally, credit card networks (as opposed to debit/ATM cards that may or may not have Visa/MC logos) have a rule that a merchant must accept any credit card with their logo. Visa rules for merchants in the US say it explicitly: Accept all types of valid Visa cards. Although Visa card acceptance   rules may vary based on country specific requirements or local   regulations, to offer the broadest possible range of payment options   to cardholder customers, most merchants choose to accept all   categories of Visa debit, credit, and prepaid cards.* Unfortunately the Visa site for China is in Chinese, so I can't find similar reference there. You can complain against a merchant who you think had violated Visa rules here. That said, its not a law, its a contract between the merchant processor and the Visa International organization, and merchants are known to break these rules here and there (most commonly - refusing to accept foreign cards, including in the US). Also, local laws may affect these contracts (for example, in the US it is legal to set minimum amount requirements when accepting credit cards). This only affects credit card processing, and merchants that don't accept credit cards may still accept debit cards since those work in different networks, under a different set of rules. Those who accept credit cards, are also required to accept debit cards (at least if used as credit)."
+      ],
+      [
+        "177403",
+        "My guess would be for small merchants there could be a small difference. For large merchants, the cash is also at a cost equivalent to the card fees. Check for my other answer at  How do credit card companies make profit?"
+      ],
+      [
+        "249505",
+        "Many businesses that accept regular VISA credit cards will not accept VISA purchase cards intended for corporate/gov purchasing departments and able to furnish a more detailed audit trail (purchase order #, lot #, etc.) than a regular credit card.  Other merchants take ONLY VISA purchase cards."
+      ]
+    ],
+    "delta": -0.2890648263178879
+  },
+  {
+    "dataset": "fiqa",
+    "variant": "confidence",
+    "reason": "largest expansion harm",
+    "qid": "2891",
+    "query": "May I claim money earned but not received in 2012",
+    "expansion": "Certainly! To claim money earned but not yet received in 2012, one would typically need to review their financial records and ensure all transactions for that year have been properly recorded. This process involves checking bank statements, tax returns, and any other relevant documents to confirm whether payments were made on time and if there are outstanding invoices or receipts from clients or suppliers. Once verified, individuals can then contact their employer or service provider directly to request reimbursement of these amounts. It's important to follow up promptly as late claims may incur additional fees or penalties.",
+    "C": 0.9478666484355927,
+    "E": 0.19763399097137152,
+    "U": 0.0033692698810540017,
+    "R": 0.5338973754854186,
+    "claims": [
+      {
+        "claim": "Certainly!",
+        "support_doc": "59303",
+        "support_chunk": 0,
+        "support_text": "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty. Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty.",
+        "contradiction_doc": "295121",
+        "contradiction_text": "Well, consult with a CPA, but I guess you don't have to pay taxes on 2012 with a correct accounting system since this is the money you are going to completely earn within 2013 so you can record it as future earning which is called deferred revenue or advance payments or unearned revenue.",
+        "entailment": 0.9841225147247314,
+        "contradiction": 0.9957024455070496,
+        "neutral": 0.012998087331652641,
+        "score": 0.9841225147247314,
+        "status": "contradiction candidate"
+      },
+      {
+        "claim": "To claim money earned but not yet received in 2012, one would typically need to review their financial records and ensure all transactions for that year have been properly recorded.",
+        "support_doc": "59303",
+        "support_chunk": 0,
+        "support_text": "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty. Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty.",
+        "contradiction_doc": "59303",
+        "contradiction_text": "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty. Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty.",
+        "entailment": 0.0013195878127589822,
+        "contradiction": 0.02460923045873642,
+        "neutral": 0.9740712642669678,
+        "score": 0.0013195878127589822,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This process involves checking bank statements, tax returns, and any other relevant documents to confirm whether payments were made on time and if there are outstanding invoices or receipts from clients or suppliers.",
+        "support_doc": "31117",
+        "support_chunk": 0,
+        "support_text": "If you didn't receive the money in 2012 or have constructive receipt you really can't claim the income. If the company is going to give you a 1099 for the work they aren't going to give you one until next year and if you claim it this year you will have a hard time explaining the income difference. On the other hand if this isn't miscellaneous income, but rather self employment income and expenses you should be able to claim the expenses in 2012 and if you have a loss that would carry over to 2013. Note it is possible to use an accrual basis if you are running a business (which would allow you to do this), but it is more complex than the cash accounting individual tax payers use.",
+        "contradiction_doc": "59303",
+        "contradiction_text": "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty. Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty.",
+        "entailment": 0.0005044443532824516,
+        "contradiction": 0.004574265331029892,
+        "neutral": 0.9993377327919006,
+        "score": 0.0005044443532824516,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Once verified, individuals can then contact their employer or service provider directly to request reimbursement of these amounts.",
+        "support_doc": "31117",
+        "support_chunk": 0,
+        "support_text": "If you didn't receive the money in 2012 or have constructive receipt you really can't claim the income. If the company is going to give you a 1099 for the work they aren't going to give you one until next year and if you claim it this year you will have a hard time explaining the income difference. On the other hand if this isn't miscellaneous income, but rather self employment income and expenses you should be able to claim the expenses in 2012 and if you have a loss that would carry over to 2013. Note it is possible to use an accrual basis if you are running a business (which would allow you to do this), but it is more complex than the cash accounting individual tax payers use.",
+        "contradiction_doc": "59303",
+        "contradiction_text": "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty. Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty.",
+        "entailment": 0.00044783903285861015,
+        "contradiction": 0.004605519585311413,
+        "neutral": 0.99934321641922,
+        "score": 0.00044783903285861015,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "It's important to follow up promptly as late claims may incur additional fees or penalties.",
+        "support_doc": "59303",
+        "support_chunk": 0,
+        "support_text": "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty. Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty.",
+        "contradiction_doc": "59303",
+        "contradiction_text": "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty. Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty.",
+        "entailment": 0.0017755689332261682,
+        "contradiction": 0.001050085760653019,
+        "neutral": 0.9971743822097778,
+        "score": 0.0017755689332261682,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.2488582584053112,
+      0.23907893674491945,
+      0.2564344725983064,
+      0.25562833225146303
+    ],
+    "adjusted": [
+      0.32687468794074637,
+      0.31402957387261504,
+      0.1798305312591611,
+      0.1792652069274775
+    ],
+    "base_docs": [
+      [
+        "31117",
+        "If you didn't receive the money in 2012 or have constructive receipt you really can't claim the income. If the company is going to give you a 1099 for the work they aren't going to give you one until next year and if you claim it this year you will have a hard time explaining the income difference. On the other hand if this isn't miscellaneous income, but rather self employment income and expenses you should be able to claim the expenses in 2012 and if you have a loss that would carry over to 2013. Note it is possible to use an accrual basis if you are running a business (which would allow you to do this), but it is more complex than the cash accounting individual tax payers use."
+      ],
+      [
+        "295121",
+        "Well, consult with a CPA, but I guess you don't have to pay taxes on 2012 with a correct accounting system since this is the money you are going to completely earn within 2013 so you can record it as future earning which is called deferred revenue or advance payments or unearned revenue."
+      ],
+      [
+        "537763",
+        "Form 1099-misc reports PAYMENTS, not earnings.  This does not imply the EARNINGS are not taxable in the year they were earned."
+      ],
+      [
+        "60590",
+        "You need to give specific dates! In the United States, you have three years to file an amended tax return. https://www.irs.gov/uac/Newsroom/Ten-Facts-about-Amended-Tax-Returns Did the restaurant fail in 2012? If so, that's probably the year to take the loss. If you need to amend your 2012 return, which you filed in 2013, you should have until 2016 to file this. The exact date may be based on when you filed 2012 taxes!"
+      ],
+      [
+        "140977",
+        "Yes, legitimate, documented, expenses are written off against that income."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "31117",
+        "If you didn't receive the money in 2012 or have constructive receipt you really can't claim the income. If the company is going to give you a 1099 for the work they aren't going to give you one until next year and if you claim it this year you will have a hard time explaining the income difference. On the other hand if this isn't miscellaneous income, but rather self employment income and expenses you should be able to claim the expenses in 2012 and if you have a loss that would carry over to 2013. Note it is possible to use an accrual basis if you are running a business (which would allow you to do this), but it is more complex than the cash accounting individual tax payers use."
+      ],
+      [
+        "295121",
+        "Well, consult with a CPA, but I guess you don't have to pay taxes on 2012 with a correct accounting system since this is the money you are going to completely earn within 2013 so you can record it as future earning which is called deferred revenue or advance payments or unearned revenue."
+      ],
+      [
+        "59303",
+        "The DTAA (Double Taxation Avoidance Agreement) Article 20 will apply to the Provident Fund money received while you were a resident in the US. Yes, you will add the Interest received on PF (Interest only for the year/s when you were a resident of US, and not when you were a Resident in India) in your 1040 and claim exemption under the treaty.  Do not add all of your PF contribution for last 10 years or 10 years of interest to 1040, as this was not contributed/earned when you were a US Resident. Consider, just the Interest Earned in the year when you become a Resident of US and then claim exemption under the treaty."
+      ],
+      [
+        "60590",
+        "You need to give specific dates! In the United States, you have three years to file an amended tax return. https://www.irs.gov/uac/Newsroom/Ten-Facts-about-Amended-Tax-Returns Did the restaurant fail in 2012? If so, that's probably the year to take the loss. If you need to amend your 2012 return, which you filed in 2013, you should have until 2016 to file this. The exact date may be based on when you filed 2012 taxes!"
+      ],
+      [
+        "537763",
+        "Form 1099-misc reports PAYMENTS, not earnings.  This does not imply the EARNINGS are not taxable in the year they were earned."
+      ]
+    ],
+    "delta": 0.0
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest improvement",
+    "qid": "7740048416e8f39c3d6eb4f3ee02ca2dfd3590bb",
+    "query": "Low Latency Live Video Streaming over HTTP 2.0",
+    "expansion": "Low latency live video streaming over HTTP/2.0 involves optimizing real-time communication between servers and clients for seamless delivery of high-quality video content without significant delays. This approach leverages the advanced features of HTTP/2.0, such as multiplexing multiple streams on a single TCP connection and prioritizing data transmission, to ensure minimal buffering and jitter during playback. By utilizing these techniques, providers can deliver live events more efficiently, allowing viewers to experience smooth, uninterrupted video feeds even when network conditions fluctuate. This method enhances user satisfaction by reducing perceived lag and improving overall engagement with online broadcasts.",
+    "C": 0.7106681764125824,
+    "E": 0.0007328949213842861,
+    "U": 0.0013397660504326737,
+    "R": 0.35582190989279305,
+    "claims": [
+      {
+        "claim": "Low latency live video streaming over HTTP/2.0 involves optimizing real-time communication between servers and clients for seamless delivery of high-quality video content without significant delays.",
+        "support_doc": "b55293a413ec8b432429d2ce11157b308cd79d65",
+        "support_chunk": 0,
+        "support_text": "Low delay MPEG DASH streaming over the WebRTC data channel Dynamic Adaptive Streaming over HTTP (MPEG-DASH) is becoming the de-facto data format and streaming solution for over-the-top (OTT) video on-demand streaming. The underlying HTTP transport has its limitations and known penalties in slow start, under-utilization, and other inefficiency. An alternate approach to DASH is the new transport schemes like HTTP/2.0 and WebSocket. In this work, we explore WebRTC as a streaming transport to carry DASH data and demonstrate that it is competitive in serving low delay streaming applications with fast channel switching, with proper video data coding and streaming signaling/control solutions.",
+        "contradiction_doc": "b55293a413ec8b432429d2ce11157b308cd79d65",
+        "contradiction_text": "Low delay MPEG DASH streaming over the WebRTC data channel Dynamic Adaptive Streaming over HTTP (MPEG-DASH) is becoming the de-facto data format and streaming solution for over-the-top (OTT) video on-demand streaming. The underlying HTTP transport has its limitations and known penalties in slow start, under-utilization, and other inefficiency. An alternate approach to DASH is the new transport schemes like HTTP/2.0 and WebSocket. In this work, we explore WebRTC as a streaming transport to carry DASH data and demonstrate that it is competitive in serving low delay streaming applications with fast channel switching, with proper video data coding and streaming signaling/control solutions.",
+        "entailment": 0.0006176389288157225,
+        "contradiction": 0.00017084006685763597,
+        "neutral": 0.9992115497589111,
+        "score": 0.0006176389288157225,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This approach leverages the advanced features of HTTP/2.0, such as multiplexing multiple streams on a single TCP connection and prioritizing data transmission, to ensure minimal buffering and jitter during playback.",
+        "support_doc": "b55293a413ec8b432429d2ce11157b308cd79d65",
+        "support_chunk": 0,
+        "support_text": "Low delay MPEG DASH streaming over the WebRTC data channel Dynamic Adaptive Streaming over HTTP (MPEG-DASH) is becoming the de-facto data format and streaming solution for over-the-top (OTT) video on-demand streaming. The underlying HTTP transport has its limitations and known penalties in slow start, under-utilization, and other inefficiency. An alternate approach to DASH is the new transport schemes like HTTP/2.0 and WebSocket. In this work, we explore WebRTC as a streaming transport to carry DASH data and demonstrate that it is competitive in serving low delay streaming applications with fast channel switching, with proper video data coding and streaming signaling/control solutions.",
+        "contradiction_doc": "c6504fbbfcf32854e0bd35eb70539cafbecf332f",
+        "contradiction_text": "Client-side rate adaptation scheme for HTTP adaptive streaming based on playout buffer model HTTP Adaptive Streaming (HAS) is an adaptive bitrate streaming technique which is able to adapt to the network conditions using conventional HTTP web servers. An HAS player periodically requests pre-encoded video chunks by sending an HTTP GET message. When the downloading a video chunk is finished, the player estimates the network bandwidth by calculating the goodput and adjusts the video quality based on its estimates. However, the bandwidth estimation in application layer is pretty inaccurate due to its architectural limitation. We show that inaccurate bandwidth estimation in rate adaptation may incur serious rate oscillations which is poor quality-of-experience for users. In this paper, we propose a buffer-based rate adaptation scheme which eliminates the bandwidth estimation step in rate adaptation to provide a smooth playback of HTTP-based streaming. We evaluate the performance of the HAS player implemented in the ns-3 network simulator. Our simulation results show that the proposed scheme significantly improves the stability by replacing bandwidth estimation with buffer occupancy estimation.",
+        "entailment": 0.00033334121690131724,
+        "contradiction": 0.00029240429284982383,
+        "neutral": 0.9995183944702148,
+        "score": 0.00033334121690131724,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "By utilizing these techniques, providers can deliver live events more efficiently, allowing viewers to experience smooth, uninterrupted video feeds even when network conditions fluctuate.",
+        "support_doc": "c6504fbbfcf32854e0bd35eb70539cafbecf332f",
+        "support_chunk": 0,
+        "support_text": "Client-side rate adaptation scheme for HTTP adaptive streaming based on playout buffer model HTTP Adaptive Streaming (HAS) is an adaptive bitrate streaming technique which is able to adapt to the network conditions using conventional HTTP web servers. An HAS player periodically requests pre-encoded video chunks by sending an HTTP GET message. When the downloading a video chunk is finished, the player estimates the network bandwidth by calculating the goodput and adjusts the video quality based on its estimates. However, the bandwidth estimation in application layer is pretty inaccurate due to its architectural limitation. We show that inaccurate bandwidth estimation in rate adaptation may incur serious rate oscillations which is poor quality-of-experience for users. In this paper, we propose a buffer-based rate adaptation scheme which eliminates the bandwidth estimation step in rate adaptation to provide a smooth playback of HTTP-based streaming. We evaluate the performance of the HAS player implemented in the ns-3 network simulator. Our simulation results show that the proposed scheme significantly improves the stability by replacing bandwidth estimation with buffer occupancy estimation.",
+        "contradiction_doc": "b55293a413ec8b432429d2ce11157b308cd79d65",
+        "contradiction_text": "Low delay MPEG DASH streaming over the WebRTC data channel Dynamic Adaptive Streaming over HTTP (MPEG-DASH) is becoming the de-facto data format and streaming solution for over-the-top (OTT) video on-demand streaming. The underlying HTTP transport has its limitations and known penalties in slow start, under-utilization, and other inefficiency. An alternate approach to DASH is the new transport schemes like HTTP/2.0 and WebSocket. In this work, we explore WebRTC as a streaming transport to carry DASH data and demonstrate that it is competitive in serving low delay streaming applications with fast channel switching, with proper video data coding and streaming signaling/control solutions.",
+        "entailment": 0.000848050054628402,
+        "contradiction": 0.00015656375035177916,
+        "neutral": 0.9990705847740173,
+        "score": 0.000848050054628402,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This method enhances user satisfaction by reducing perceived lag and improving overall engagement with online broadcasts.",
+        "support_doc": "67377bd63c40dda67befce699c80a6caf25d3a8c",
+        "support_chunk": 0,
+        "support_text": "Low-latency adaptive streaming over tcp Media streaming over TCP has become increasingly popular because TCP's congestion control provides remarkable stability to the Internet. Streaming over TCP requires adapting to bandwidth availability, but unforunately, TCP can introduce significant latency at the application level, which causes unresponsive and poor adaptation. This article shows that this latency is not inherent in TCP but occurs as a result of throughput-optimized TCP implementations. We show that this latency can be minimized by dynamically tuning TCP's send buffer. Our evaluation shows that this approach leads to better application-level adaptation and it allows supporting interactive and other low-latency applications over TCP.",
+        "contradiction_doc": "b55293a413ec8b432429d2ce11157b308cd79d65",
+        "contradiction_text": "Low delay MPEG DASH streaming over the WebRTC data channel Dynamic Adaptive Streaming over HTTP (MPEG-DASH) is becoming the de-facto data format and streaming solution for over-the-top (OTT) video on-demand streaming. The underlying HTTP transport has its limitations and known penalties in slow start, under-utilization, and other inefficiency. An alternate approach to DASH is the new transport schemes like HTTP/2.0 and WebSocket. In this work, we explore WebRTC as a streaming transport to carry DASH data and demonstrate that it is competitive in serving low delay streaming applications with fast channel switching, with proper video data coding and streaming signaling/control solutions.",
+        "entailment": 0.0011325494851917028,
+        "contradiction": 0.00010246075544273481,
+        "neutral": 0.9988430738449097,
+        "score": 0.0011325494851917028,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.24628905829676292,
+      0.24104281467768532,
+      0.26836550473078247,
+      0.24430262229476923
+    ],
+    "adjusted": [
+      0.3677325897473065,
+      0.35989945754959385,
+      0.1425759848261723,
+      0.12979196787692737
+    ],
+    "base_docs": [
+      [
+        "b55293a413ec8b432429d2ce11157b308cd79d65",
+        "Low delay MPEG DASH streaming over the WebRTC data channel Dynamic Adaptive Streaming over HTTP (MPEG-DASH) is becoming the de-facto data format and streaming solution for over-the-top (OTT) video on-demand streaming. The underlying HTTP transport has its limitations and known penalties in slow start, under-utilization, and other inefficiency. An alternate approach to DASH is the new transport schemes like HTTP/2.0 and WebSocket. In this work, we explore WebRTC as a streaming transport to carry DASH data and demonstrate that it is competitive in serving low delay streaming applications with fast channel switching, with proper video data coding and streaming signaling/control solutions."
+      ],
+      [
+        "67377bd63c40dda67befce699c80a6caf25d3a8c",
+        "Low-latency adaptive streaming over tcp Media streaming over TCP has become increasingly popular because TCP's congestion control provides remarkable stability to the Internet. Streaming over TCP requires adapting to bandwidth availability, but unforunately, TCP can introduce significant latency at the application level, which causes unresponsive and poor adaptation. This article shows that this latency is not inherent in TCP but occurs as a result of throughput-optimized TCP implementations. We show that this latency can be minimized by dynamically tuning TCP's send buffer. Our evaluation shows that this approach leads to better application-level adaptation and it allows supporting interactive and other low-latency applications over TCP."
+      ],
+      [
+        "c5bc2a38192c60d00e5160caabfd4a242e699b74",
+        "Multipath TCP path schedulers for streaming video Modern internet traffic is heavily composed of some form of video communication. In addition, video streaming is slowly replacing regular phone connections. Given that most video transport utilizes Video over Hypertext Transfer Protocol/Transmission Control Protocol (HTTP/TCP), it is important to understand TCP performance in transporting video streams. Recently, multipath transport protocols have allowed video streaming over multiple paths to become a reality. In this paper, we investigate packet scheduling disciplines for injecting video stream packets into multiple paths at the video server. We study video streaming performance when subjected to these schedulers in conjunction with various TCP variants. We utilize network performance measures, as well as video quality metrics, to characterize the performance and interactions between network and application layers of video streams for various network scenarios."
+      ],
+      [
+        "0bd4ac51804a813aa309bb578b7d716461e6f32b",
+        "Streaming Live Media over a Peer-to-Peer Network The high bandwidth required by live streaming video greatly limits the number of clients that can be served by a source. In this work, we discuss and evaluate an architecture, calledSpreadIt, for streaming live media over a network of clients, using the resources of the clients themselves. Using SpreadIt, we can distribute bandwidth requirements over the network. The key challenge is to allow an application level multicast tree to be easily maintained over a network of transient peers, while ensuring that quality of service does not degrade. We propose a basic peering infrastructure layer for streaming applications, which uses a redirect primitive to meet the challenge successfully. Through empirical and simulation studies, we show that SpreadIt provides a good quality of service, which degrades gracefully with increasing number of clients. Perhaps more significantly, existing applications can be made to work with SpreadIt, without any change to their code base. Keywords— peer-to-peer networks, live streaming media, peering layer, redirect primitive, transient nodes"
+      ],
+      [
+        "11afd01a3c1f9713f9b04d4b1327326dc357d14d",
+        "Analysis of H.264 Bitstream Prioritization for Dual TCP/UDP Streaming of HD video over WLANs Flexible Dual-TCP/UDP Streaming Protocol (FDSP) is a new method for streaming H.264-encoded HD video over wireless networks. The method takes advantage of the hierarchical structure of H.264/AVC syntax and uses TCP to transmit important syntax elements of H.264/AVC video and UDP to transmit less important elements. FDSP was shown to outperform pure-UDP streaming in visual quality and pure-TCP streaming in delay. In this work, FDSP is expanded to include a new parameter called Bitstream Prioritization (BP). The newly modified algorithm, FDSP-BP, is analyzed to measure the impact of BP on the quality of streaming for partially and fully congested networks. Our analysis shows that FDSP-BP is superior to pure-TCP streaming methods with respect to rebuffering instances, while still maintaining high visual quality."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "b55293a413ec8b432429d2ce11157b308cd79d65",
+        "Low delay MPEG DASH streaming over the WebRTC data channel Dynamic Adaptive Streaming over HTTP (MPEG-DASH) is becoming the de-facto data format and streaming solution for over-the-top (OTT) video on-demand streaming. The underlying HTTP transport has its limitations and known penalties in slow start, under-utilization, and other inefficiency. An alternate approach to DASH is the new transport schemes like HTTP/2.0 and WebSocket. In this work, we explore WebRTC as a streaming transport to carry DASH data and demonstrate that it is competitive in serving low delay streaming applications with fast channel switching, with proper video data coding and streaming signaling/control solutions."
+      ],
+      [
+        "67377bd63c40dda67befce699c80a6caf25d3a8c",
+        "Low-latency adaptive streaming over tcp Media streaming over TCP has become increasingly popular because TCP's congestion control provides remarkable stability to the Internet. Streaming over TCP requires adapting to bandwidth availability, but unforunately, TCP can introduce significant latency at the application level, which causes unresponsive and poor adaptation. This article shows that this latency is not inherent in TCP but occurs as a result of throughput-optimized TCP implementations. We show that this latency can be minimized by dynamically tuning TCP's send buffer. Our evaluation shows that this approach leads to better application-level adaptation and it allows supporting interactive and other low-latency applications over TCP."
+      ],
+      [
+        "48289b7d57e43bb5a001c334cf96694e933f7001",
+        "An experimental evaluation of rate-adaptation algorithms in adaptive streaming over HTTP Adaptive (video) streaming over HTTP is gradually being adopted, as it offers significant advantages in terms of both user-perceived quality and resource utilization for content and network service providers. In this paper, we focus on the rate-adaptation mechanisms of adaptive streaming and experimentally evaluate two major commercial players (Smooth Streaming, Netflix) and one open source player (OSMF). Our experiments cover three important operating conditions. First, how does an adaptive video player react to either persistent or short-term changes in the underlying network available bandwidth. Can the player quickly converge to the maximum sustainable bitrate? Second, what happens when two adaptive video players compete for available bandwidth in the bottleneck link? Can they share the resources in a stable and fair manner? And third, how does adaptive streaming perform with live content? Is the player able to sustain a short playback delay? We identify major differences between the three players, and significant inefficiencies in each of them."
+      ],
+      [
+        "c5bc2a38192c60d00e5160caabfd4a242e699b74",
+        "Multipath TCP path schedulers for streaming video Modern internet traffic is heavily composed of some form of video communication. In addition, video streaming is slowly replacing regular phone connections. Given that most video transport utilizes Video over Hypertext Transfer Protocol/Transmission Control Protocol (HTTP/TCP), it is important to understand TCP performance in transporting video streams. Recently, multipath transport protocols have allowed video streaming over multiple paths to become a reality. In this paper, we investigate packet scheduling disciplines for injecting video stream packets into multiple paths at the video server. We study video streaming performance when subjected to these schedulers in conjunction with various TCP variants. We utilize network performance measures, as well as video quality metrics, to characterize the performance and interactions between network and application layers of video streams for various network scenarios."
+      ],
+      [
+        "95609bd3a8a23bcf43871b486d352e51a60689a5",
+        "Dynamic Adaptive Streaming over HTTP/2.0 MPEG Dynamic Adaptive Streaming over HTTP (DASH) is a new streaming standard that has been recently ratified as an international standard (IS). In comparison to other streaming systems, e.g., HTTP progressive download, DASH is able to handle varying bandwidth conditions providing smooth streaming. Furthermore, it enables NAT and Firewall traversal, flexible and scalable deployment as well as reduced infrastructure costs due to the reuse of existing Internet infrastructure components, e.g., proxies, caches, and Content Distribution Networks (CDN). Recently, the Hypertext Transfer Protocol Bis (httpbis) working group of the IETF has officially started the development of HTTP 2.0. Initially three major proposals have been submitted to the IETF i.e., Googles' SPDY, Microsofts' HTTP Speed+Mobility and Network-Friendly HTTP Upgrade, but SPDY has been chosen as working draft for HTTP 2.0. In this paper we implemented MPEG-DASH over HTTP 2.0 (i.e., SPDY), demonstrating its potential benefits and drawbacks. Moreover, several experimental evaluations have been performed that compare HTTP 2.0 with HTTP 1.1 and HTTP 1.0 in the context of DASH. In particular, the protocol overhead, the performance for different round trip times, and DASH with HTTP 2.0 in a lab test scenario has been evaluated in detail."
+      ]
+    ],
+    "delta": 0.2286935384674289
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest degradation",
+    "qid": "d7c0189c35a3ee56b13b0488f925df1152a8cfd4",
+    "query": "A Taxonomy of Modeling Techniques using Sketch-Based Interfaces",
+    "expansion": "In the realm of computer graphics and user interface design, modeling techniques have evolved significantly over time, particularly through the integration of sketch-based interfaces. These innovative approaches leverage digital tools to create intricate 3D models directly from hand-drawn sketches, offering artists and designers unprecedented flexibility and creativity. This method allows for rapid prototyping and iterative refinement, enabling users to experiment freely without being constrained by traditional modeling software limitations. By combining the precision of digital manipulation with the intuitive nature of drawing, sketch-based interfaces facilitate a more fluid workflow, making complex designs accessible even to those with limited technical expertise. As technology continues to advance, these techniques promise to transform",
+    "C": 0.4456579089164734,
+    "E": 0.0005777384620159864,
+    "U": 0.614282829996272,
+    "R": 0.3458588419960959,
+    "claims": [
+      {
+        "claim": "In the realm of computer graphics and user interface design, modeling techniques have evolved significantly over time, particularly through the integration of sketch-based interfaces.",
+        "support_doc": "4b4afd45404d2fd994c5bd0fb79181e702594b61",
+        "support_chunk": 0,
+        "support_text": "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations A useful starting point for designing advanced graphical user interfaces is the Visual InformationSeeking Mantra: Overview first, zoom and filter, then details-on-demand. But this is only a starting point in trying to understand the rich and varied set of information visualizations that have been proposed in recent years. This paper offers a task by data type taxonomy with seven data types (1-, 2-, 3-dimensional data, temporal and multi-dimensional data, and tree and network data) and seven tasks (overview, zoom, filter, details-on-demand, relate, history, and extract).",
+        "contradiction_doc": "1c1406a873ac215ac4ccfdb37d9876e7902e080c",
+        "contradiction_text": "Tangible Query Interfaces: Physically Constrained Tokens for Manipulating Database Queries We present a new approach for using physically constrained tokens to express, manipulate, and visualize parameterized database queries. This method extends tangible interfaces to enable interaction with large aggregates of information. We describe two interface prototypes that use physical tokens to represent database parameters. These tokens are manipulated upon physical constraints, which map compositions of tokens onto interpretations including database queries, views, and Boolean operations. We propose a framework for “ token + constraint” interfaces, and compare one of our prototypes with a comparable graphical interface in a preliminary user study. † Current affiliation: Visualization Dept., Zuse Institute Berlin (ZIB), ullmer@zib.de †† Current affiliation: Computer Science Dept., Tufts University, jacob@cs.tufts.edu",
+        "entailment": 0.0006903998437337577,
+        "contradiction": 0.0009250124567188323,
+        "neutral": 0.9989197254180908,
+        "score": 0.0006903998437337577,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "These innovative approaches leverage digital tools to create intricate 3D models directly from hand-drawn sketches, offering artists and designers unprecedented flexibility and creativity.",
+        "support_doc": "1c1406a873ac215ac4ccfdb37d9876e7902e080c",
+        "support_chunk": 0,
+        "support_text": "Tangible Query Interfaces: Physically Constrained Tokens for Manipulating Database Queries We present a new approach for using physically constrained tokens to express, manipulate, and visualize parameterized database queries. This method extends tangible interfaces to enable interaction with large aggregates of information. We describe two interface prototypes that use physical tokens to represent database parameters. These tokens are manipulated upon physical constraints, which map compositions of tokens onto interpretations including database queries, views, and Boolean operations. We propose a framework for “ token + constraint” interfaces, and compare one of our prototypes with a comparable graphical interface in a preliminary user study. † Current affiliation: Visualization Dept., Zuse Institute Berlin (ZIB), ullmer@zib.de †† Current affiliation: Computer Science Dept., Tufts University, jacob@cs.tufts.edu",
+        "contradiction_doc": "1c1406a873ac215ac4ccfdb37d9876e7902e080c",
+        "contradiction_text": "Tangible Query Interfaces: Physically Constrained Tokens for Manipulating Database Queries We present a new approach for using physically constrained tokens to express, manipulate, and visualize parameterized database queries. This method extends tangible interfaces to enable interaction with large aggregates of information. We describe two interface prototypes that use physical tokens to represent database parameters. These tokens are manipulated upon physical constraints, which map compositions of tokens onto interpretations including database queries, views, and Boolean operations. We propose a framework for “ token + constraint” interfaces, and compare one of our prototypes with a comparable graphical interface in a preliminary user study. † Current affiliation: Visualization Dept., Zuse Institute Berlin (ZIB), ullmer@zib.de †† Current affiliation: Computer Science Dept., Tufts University, jacob@cs.tufts.edu",
+        "entailment": 0.0006664216052740812,
+        "contradiction": 0.0022907888051122427,
+        "neutral": 0.9970428347587585,
+        "score": 0.0006664216052740812,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This method allows for rapid prototyping and iterative refinement, enabling users to experiment freely without being constrained by traditional modeling software limitations.",
+        "support_doc": "4b4afd45404d2fd994c5bd0fb79181e702594b61",
+        "support_chunk": 0,
+        "support_text": "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations A useful starting point for designing advanced graphical user interfaces is the Visual InformationSeeking Mantra: Overview first, zoom and filter, then details-on-demand. But this is only a starting point in trying to understand the rich and varied set of information visualizations that have been proposed in recent years. This paper offers a task by data type taxonomy with seven data types (1-, 2-, 3-dimensional data, temporal and multi-dimensional data, and tree and network data) and seven tasks (overview, zoom, filter, details-on-demand, relate, history, and extract).",
+        "contradiction_doc": "1c1406a873ac215ac4ccfdb37d9876e7902e080c",
+        "contradiction_text": "Tangible Query Interfaces: Physically Constrained Tokens for Manipulating Database Queries We present a new approach for using physically constrained tokens to express, manipulate, and visualize parameterized database queries. This method extends tangible interfaces to enable interaction with large aggregates of information. We describe two interface prototypes that use physical tokens to represent database parameters. These tokens are manipulated upon physical constraints, which map compositions of tokens onto interpretations including database queries, views, and Boolean operations. We propose a framework for “ token + constraint” interfaces, and compare one of our prototypes with a comparable graphical interface in a preliminary user study. † Current affiliation: Visualization Dept., Zuse Institute Berlin (ZIB), ullmer@zib.de †† Current affiliation: Computer Science Dept., Tufts University, jacob@cs.tufts.edu",
+        "entailment": 0.0003664487157948315,
+        "contradiction": 0.0017218354623764753,
+        "neutral": 0.9994943141937256,
+        "score": 0.0003664487157948315,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "By combining the precision of digital manipulation with the intuitive nature of drawing, sketch-based interfaces facilitate a more fluid workflow, making complex designs accessible even to those with limited technical expertise.",
+        "support_doc": "4b4afd45404d2fd994c5bd0fb79181e702594b61",
+        "support_chunk": 0,
+        "support_text": "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations A useful starting point for designing advanced graphical user interfaces is the Visual InformationSeeking Mantra: Overview first, zoom and filter, then details-on-demand. But this is only a starting point in trying to understand the rich and varied set of information visualizations that have been proposed in recent years. This paper offers a task by data type taxonomy with seven data types (1-, 2-, 3-dimensional data, temporal and multi-dimensional data, and tree and network data) and seven tasks (overview, zoom, filter, details-on-demand, relate, history, and extract).",
+        "contradiction_doc": "1c1406a873ac215ac4ccfdb37d9876e7902e080c",
+        "contradiction_text": "Tangible Query Interfaces: Physically Constrained Tokens for Manipulating Database Queries We present a new approach for using physically constrained tokens to express, manipulate, and visualize parameterized database queries. This method extends tangible interfaces to enable interaction with large aggregates of information. We describe two interface prototypes that use physical tokens to represent database parameters. These tokens are manipulated upon physical constraints, which map compositions of tokens onto interpretations including database queries, views, and Boolean operations. We propose a framework for “ token + constraint” interfaces, and compare one of our prototypes with a comparable graphical interface in a preliminary user study. † Current affiliation: Visualization Dept., Zuse Institute Berlin (ZIB), ullmer@zib.de †† Current affiliation: Computer Science Dept., Tufts University, jacob@cs.tufts.edu",
+        "entailment": 0.0009971618419513106,
+        "contradiction": 0.004130157176405191,
+        "neutral": 0.9988808035850525,
+        "score": 0.0009971618419513106,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "As technology continues to advance, these techniques promise to transform",
+        "support_doc": "4b4afd45404d2fd994c5bd0fb79181e702594b61",
+        "support_chunk": 0,
+        "support_text": "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations A useful starting point for designing advanced graphical user interfaces is the Visual InformationSeeking Mantra: Overview first, zoom and filter, then details-on-demand. But this is only a starting point in trying to understand the rich and varied set of information visualizations that have been proposed in recent years. This paper offers a task by data type taxonomy with seven data types (1-, 2-, 3-dimensional data, temporal and multi-dimensional data, and tree and network data) and seven tasks (overview, zoom, filter, details-on-demand, relate, history, and extract).",
+        "contradiction_doc": "1c1406a873ac215ac4ccfdb37d9876e7902e080c",
+        "contradiction_text": "Tangible Query Interfaces: Physically Constrained Tokens for Manipulating Database Queries We present a new approach for using physically constrained tokens to express, manipulate, and visualize parameterized database queries. This method extends tangible interfaces to enable interaction with large aggregates of information. We describe two interface prototypes that use physical tokens to represent database parameters. These tokens are manipulated upon physical constraints, which map compositions of tokens onto interpretations including database queries, views, and Boolean operations. We propose a framework for “ token + constraint” interfaces, and compare one of our prototypes with a comparable graphical interface in a preliminary user study. † Current affiliation: Visualization Dept., Zuse Institute Berlin (ZIB), ullmer@zib.de †† Current affiliation: Computer Science Dept., Tufts University, jacob@cs.tufts.edu",
+        "entailment": 0.0001682603033259511,
+        "contradiction": 0.0007093942840583622,
+        "neutral": 0.9996722936630249,
+        "score": 0.0001682603033259511,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.2521303063561612,
+      0.24255630555691512,
+      0.2594193511395616,
+      0.24589403694736198
+    ],
+    "adjusted": [
+      0.3766209681802571,
+      0.3623197542465499,
+      0.13402341990857897,
+      0.12703585766461423
+    ],
+    "base_docs": [
+      [
+        "ec5ba7b84ce66ff47968d568a1d32a74baab2fed",
+        "SketchInsight: Natural data exploration on interactive whiteboards leveraging pen and touch interaction In this work, we advance research efforts in combining the casual sketching approach of whiteboards with the machine's computing power. We present SketchInsight, a system that applies the familiar and collaborative features of a whiteboard interface to the accurate data exploration capabilities of interactive visualizations. SketchInsight enables data analysis with more fluid interaction, allowing people to visually explore their data by drawing simple charts and directly manipulating them. In addition, we report results from a qualitative study conducted to evaluate user experience in exploring data with SketchInsight, expanding our understanding on how people use a pen- and touch-enabled digital whiteboard for data exploration. We also discuss the challenges in building a working system that supports data analytic capabilities with pen and touch interaction and freeform annotation."
+      ],
+      [
+        "3e88d6f867ec3d1c0347b20698d2e82117485219",
+        "Suede: a Wizard of Oz prototyping tool for speech user interfaces Speech-based user interfaces are growing in popularity. Unfortunately, the technology expertise required to build speech UIs precludes many individuals from participating in the speech interface design process. Furthermore, the time and knowledge costs of building even simple speech systems make it difficult for designers to iteratively design speech UIs. SUEDE, the speech interface prototyping tool we describe in this paper, allows designers to rapidly create prompt/response speech interfaces. It offers an electronically supported Wizard of Oz (WOz) technique that captures test data, allowing designers to analyze the interface after testing. This informal tool enables speech user interface designers, even non-experts, to quickly create, test, and analyze speech user interface prototypes."
+      ],
+      [
+        "37fa040ec0c4bc1b85f3ca2929445f3229ed7f72",
+        "A Neural Representation of Sketch Drawings We present sketch-rnn, a recurrent neural network (RNN) able to construct stroke-based drawings of common objects. The model is trained on thousands of crude human-drawn images representing hundreds of classes. We outline a framework for conditional and unconditional sketch generation, and describe new robust training methods for generating coherent sketch drawings in a vector format."
+      ],
+      [
+        "f3e999df19ad5ef6cd61e73742e362b872e51215",
+        "Towards a design generation methodology Inspired by the recent advances of deep learning and computer graphics techniques in generating sophisticated artistic styles and architectural designs, we envision a general design generation methodology that uses various specification and generative methods and tools in an integral design cycle."
+      ],
+      [
+        "017f3cc6c4b25e6aa4e48c4ef204d0f558a6a12a",
+        "DreamSketch: Early Stage 3D Design Explorations with Sketching and Generative Design We present DreamSketch, a novel 3D design interface that combines the free-form and expressive qualities of sketching with the computational power of generative design algorithms. In DreamSketch, a user coarsely defines the problem by sketching the design context. Then, a generative design algorithm produces multiple solutions that are augmented as 3D objects in the sketched context. The user can interact with the scene to navigate through the generated solutions. The combination of sketching and generative algorithms enables designers to explore multiple ideas and make better informed design decisions during the early stages of design. Design study sessions with designers and mechanical engineers demonstrate the expressive nature and creative possibilities of DreamSketch."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "8c366344669769983f0c238a5f0548cac2afcc43",
+        "Scribbles to Vectors: Preparation of Scribble Drawings for CAD Interpretation This paper describes the work carried out on off-line paper based scribbles such that they can be incorporated into a sketch-based interface without forcing designers to change their natural drawing habits. In this work, the scribbled drawings are converted into a vectorial format which can be recognized by a CAD system. This is achieved by using pattern analysis techniques, namely the Gabor filter to simplify the scribbled drawing. Vector line are then extracted from the resulting drawing by means of Kalman filtering."
+      ],
+      [
+        "d82d9cb8411cc8d39a26b821f98cda80b08124d7",
+        "An Ontology based Dialog Interface to Database In this paper, we extend the state-of-the-art NLIDB system and present a dialog interface to relational databases. Dialog interface enables users to automatically exploit the semantic context of the conversation while asking natural language queries over RDBMS, thereby making it simpler to express complex questions in a natural, piece-wise manner. We propose novel ontology-driven techniques for addressing each of the dialog-specific challenges such as co-reference resolution, ellipsis resolution, and query disambiguation, and use them in determining the overall intent of the user query. We demonstrate the applicability and usefulness of dialog interface over two different domains viz. finance and healthcare."
+      ],
+      [
+        "ec5ba7b84ce66ff47968d568a1d32a74baab2fed",
+        "SketchInsight: Natural data exploration on interactive whiteboards leveraging pen and touch interaction In this work, we advance research efforts in combining the casual sketching approach of whiteboards with the machine's computing power. We present SketchInsight, a system that applies the familiar and collaborative features of a whiteboard interface to the accurate data exploration capabilities of interactive visualizations. SketchInsight enables data analysis with more fluid interaction, allowing people to visually explore their data by drawing simple charts and directly manipulating them. In addition, we report results from a qualitative study conducted to evaluate user experience in exploring data with SketchInsight, expanding our understanding on how people use a pen- and touch-enabled digital whiteboard for data exploration. We also discuss the challenges in building a working system that supports data analytic capabilities with pen and touch interaction and freeform annotation."
+      ],
+      [
+        "37fa040ec0c4bc1b85f3ca2929445f3229ed7f72",
+        "A Neural Representation of Sketch Drawings We present sketch-rnn, a recurrent neural network (RNN) able to construct stroke-based drawings of common objects. The model is trained on thousands of crude human-drawn images representing hundreds of classes. We outline a framework for conditional and unconditional sketch generation, and describe new robust training methods for generating coherent sketch drawings in a vector format."
+      ],
+      [
+        "6777d0f3b5b606f218437905346a9182712840cc",
+        "A general framework for brain-computer interface design The Brain-Computer Interface (BCI) research community has acknowledged that researchers are experiencing difficulties when they try to compare the BCI techniques described in the literature. In response to this situation, the community has stressed the need for objective methods to compare BCI technologies. Suggested improvements have included the development and use of benchmark applications and standard data sets. However, as a young, multidisciplinary research field, the BCI community lacks a common vocabulary. As a result, this deficiency leads to poor intergroup communication, which hinders the development of the desired methods of comparison. One of the principle reasons for the lack of common vocabulary is the absence of a common functional model of a BCI System. This paper proposes a new functional model for BCI System design. The model supports many features that facilitate the comparison of BCI technologies with other BCI and non-BCI user interface technologies. From this model, taxonomy for BCI System design is developed. Together the model and taxonomy are considered a general framework for BCI System design. The representational power of the proposed framework was evaluated by applying it to a set of existing BCI technologies. The framework could effectively describe all of the BCI System designs tested."
+      ]
+    ],
+    "delta": -0.32703966649239957
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest expansion benefit",
+    "qid": "a7633785229e2db5ef7d4dd8b7e63b017c5eb3d3",
+    "query": "nTorrent: Peer-to-Peer File Sharing in Named Data Networking",
+    "expansion": "Named data networking (NDN) has revolutionized the way we share files across networks, offering unprecedented flexibility and efficiency compared to traditional peer-to-peer file sharing methods like BitTorrent. NDN utilizes named data objects instead of raw IP addresses for communication, enabling more targeted and secure data exchange between peers. This approach significantly reduces bandwidth usage and enhances privacy by allowing users to access content without revealing their location or identity. In contrast to BitTorrent's decentralized structure, which relies on a global overlay network, NDN employs a hierarchical naming system rooted at a central authority known as the root name server. This centralized model facilitates better scalability and management of large",
+    "C": 0.45274245738983154,
+    "E": 0.0008458642172627151,
+    "U": 0.732893246161295,
+    "R": 0.3732036371923536,
+    "claims": [
+      {
+        "claim": "Named data networking (NDN) has revolutionized the way we share files across networks, offering unprecedented flexibility and efficiency compared to traditional peer-to-peer file sharing methods like BitTorrent.",
+        "support_doc": "4c5cc196232e15cd54c81993ab0aeb334fa8b585",
+        "support_chunk": 0,
+        "support_text": "Leveraging Peer Centrality in the Designof Socially-Informed Peer-to-Peer Systems Social applications mine user social graphs to improve performance in search, provide recommendations, allow resource sharing and increase data privacy. When such applications are implemented on a peer-to-peer (P2P) architecture, the social graph is distributed on the P2P system: the traversal of the social graph translates into a socially-informed routing in the peer-to-peer layer. In this work we introduce the model of a projection graph that is the result of decentralizing a social graph onto a peer-to-peer network. We focus on three social network metrics: degree, node betweenness and edge betweenness centrality and analytically formulate the relation between metrics in the social graph and in the projection graph. We demonstrate with an application scenario on real social networks the usability of the projection graph properties in designing social search applications and unstructured P2P overlays that exhibit improved performance and reduced overhead over baseline scenarios.",
+        "contradiction_doc": "4c5cc196232e15cd54c81993ab0aeb334fa8b585",
+        "contradiction_text": "Leveraging Peer Centrality in the Designof Socially-Informed Peer-to-Peer Systems Social applications mine user social graphs to improve performance in search, provide recommendations, allow resource sharing and increase data privacy. When such applications are implemented on a peer-to-peer (P2P) architecture, the social graph is distributed on the P2P system: the traversal of the social graph translates into a socially-informed routing in the peer-to-peer layer. In this work we introduce the model of a projection graph that is the result of decentralizing a social graph onto a peer-to-peer network. We focus on three social network metrics: degree, node betweenness and edge betweenness centrality and analytically formulate the relation between metrics in the social graph and in the projection graph. We demonstrate with an application scenario on real social networks the usability of the projection graph properties in designing social search applications and unstructured P2P overlays that exhibit improved performance and reduced overhead over baseline scenarios.",
+        "entailment": 0.00046267229481600225,
+        "contradiction": 0.008292517624795437,
+        "neutral": 0.9912447333335876,
+        "score": 0.00046267229481600225,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "NDN utilizes named data objects instead of raw IP addresses for communication, enabling more targeted and secure data exchange between peers.",
+        "support_doc": "2c2360e3015f1433671ec715ce0b71c42b46e7b5",
+        "support_chunk": 0,
+        "support_text": "A measurement study of Napster and Gnutella as examples of peer-to-peer file sharing systems In this paper, we present and analyze an extensive measurement study of Napster and Gnutella.",
+        "contradiction_doc": "4c5cc196232e15cd54c81993ab0aeb334fa8b585",
+        "contradiction_text": "Leveraging Peer Centrality in the Designof Socially-Informed Peer-to-Peer Systems Social applications mine user social graphs to improve performance in search, provide recommendations, allow resource sharing and increase data privacy. When such applications are implemented on a peer-to-peer (P2P) architecture, the social graph is distributed on the P2P system: the traversal of the social graph translates into a socially-informed routing in the peer-to-peer layer. In this work we introduce the model of a projection graph that is the result of decentralizing a social graph onto a peer-to-peer network. We focus on three social network metrics: degree, node betweenness and edge betweenness centrality and analytically formulate the relation between metrics in the social graph and in the projection graph. We demonstrate with an application scenario on real social networks the usability of the projection graph properties in designing social search applications and unstructured P2P overlays that exhibit improved performance and reduced overhead over baseline scenarios.",
+        "entailment": 0.001321812509559095,
+        "contradiction": 0.0010817028814926744,
+        "neutral": 0.9985733032226562,
+        "score": 0.001321812509559095,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This approach significantly reduces bandwidth usage and enhances privacy by allowing users to access content without revealing their location or identity.",
+        "support_doc": "4c5cc196232e15cd54c81993ab0aeb334fa8b585",
+        "support_chunk": 0,
+        "support_text": "Leveraging Peer Centrality in the Designof Socially-Informed Peer-to-Peer Systems Social applications mine user social graphs to improve performance in search, provide recommendations, allow resource sharing and increase data privacy. When such applications are implemented on a peer-to-peer (P2P) architecture, the social graph is distributed on the P2P system: the traversal of the social graph translates into a socially-informed routing in the peer-to-peer layer. In this work we introduce the model of a projection graph that is the result of decentralizing a social graph onto a peer-to-peer network. We focus on three social network metrics: degree, node betweenness and edge betweenness centrality and analytically formulate the relation between metrics in the social graph and in the projection graph. We demonstrate with an application scenario on real social networks the usability of the projection graph properties in designing social search applications and unstructured P2P overlays that exhibit improved performance and reduced overhead over baseline scenarios.",
+        "contradiction_doc": "3fa284afe4d429c0805d95a4bd9564a7be0c8de3",
+        "contradiction_text": "The Evolution of the Peer-to-Peer File Sharing Industry and the Security Risks for Users Peer-to-peer file sharing is a growing security risk for firms and individuals. Users who participate in these networks to share music, pictures, and video are subject to many security risks including inadvertent publishing of private information, exposure to viruses and worms, and the consequences of spyware. In this paper, we examine the peer-to-peer file sharing phenomena, including an overview of the industry, its business models, and evolution. We describe the information security risks users' face including personal identification disclosure and leakage of proprietary business information. We illustrate those risks through honey-pot experiments and discuss how peer-to-peer industry dynamics are contributing to the security problem.",
+        "entailment": 0.00024728605058044195,
+        "contradiction": 0.0025806233752518892,
+        "neutral": 0.9995111227035522,
+        "score": 0.00024728605058044195,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "In contrast to BitTorrent's decentralized structure, which relies on a global overlay network, NDN employs a hierarchical naming system rooted at a central authority known as the root name server.",
+        "support_doc": "2c2360e3015f1433671ec715ce0b71c42b46e7b5",
+        "support_chunk": 0,
+        "support_text": "A measurement study of Napster and Gnutella as examples of peer-to-peer file sharing systems In this paper, we present and analyze an extensive measurement study of Napster and Gnutella.",
+        "contradiction_doc": "4c5cc196232e15cd54c81993ab0aeb334fa8b585",
+        "contradiction_text": "Leveraging Peer Centrality in the Designof Socially-Informed Peer-to-Peer Systems Social applications mine user social graphs to improve performance in search, provide recommendations, allow resource sharing and increase data privacy. When such applications are implemented on a peer-to-peer (P2P) architecture, the social graph is distributed on the P2P system: the traversal of the social graph translates into a socially-informed routing in the peer-to-peer layer. In this work we introduce the model of a projection graph that is the result of decentralizing a social graph onto a peer-to-peer network. We focus on three social network metrics: degree, node betweenness and edge betweenness centrality and analytically formulate the relation between metrics in the social graph and in the projection graph. We demonstrate with an application scenario on real social networks the usability of the projection graph properties in designing social search applications and unstructured P2P overlays that exhibit improved performance and reduced overhead over baseline scenarios.",
+        "entailment": 0.0018374653300270438,
+        "contradiction": 0.0010697749676182866,
+        "neutral": 0.9979962110519409,
+        "score": 0.0018374653300270438,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This centralized model facilitates better scalability and management of large",
+        "support_doc": "3fa284afe4d429c0805d95a4bd9564a7be0c8de3",
+        "support_chunk": 0,
+        "support_text": "The Evolution of the Peer-to-Peer File Sharing Industry and the Security Risks for Users Peer-to-peer file sharing is a growing security risk for firms and individuals. Users who participate in these networks to share music, pictures, and video are subject to many security risks including inadvertent publishing of private information, exposure to viruses and worms, and the consequences of spyware. In this paper, we examine the peer-to-peer file sharing phenomena, including an overview of the industry, its business models, and evolution. We describe the information security risks users' face including personal identification disclosure and leakage of proprietary business information. We illustrate those risks through honey-pot experiments and discuss how peer-to-peer industry dynamics are contributing to the security problem.",
+        "contradiction_doc": "2c2360e3015f1433671ec715ce0b71c42b46e7b5",
+        "contradiction_text": "A measurement study of Napster and Gnutella as examples of peer-to-peer file sharing systems In this paper, we present and analyze an extensive measurement study of Napster and Gnutella.",
+        "entailment": 0.0003600849013309926,
+        "contradiction": 0.9953709244728088,
+        "neutral": 0.9995799660682678,
+        "score": 0.0003600849013309926,
+        "status": "contradiction candidate"
+      }
+    ],
+    "weights": [
+      0.2625176794142679,
+      0.24165167779436383,
+      0.24639759174790907,
+      0.24943305104345917
+    ],
+    "adjusted": [
+      0.3808936540746546,
+      0.3506186355666974,
+      0.13342201860266442,
+      0.1350656917559835
+    ],
+    "base_docs": [
+      [
+        "3fa284afe4d429c0805d95a4bd9564a7be0c8de3",
+        "The Evolution of the Peer-to-Peer File Sharing Industry and the Security Risks for Users Peer-to-peer file sharing is a growing security risk for firms and individuals. Users who participate in these networks to share music, pictures, and video are subject to many security risks including inadvertent publishing of private information, exposure to viruses and worms, and the consequences of spyware. In this paper, we examine the peer-to-peer file sharing phenomena, including an overview of the industry, its business models, and evolution. We describe the information security risks users' face including personal identification disclosure and leakage of proprietary business information. We illustrate those risks through honey-pot experiments and discuss how peer-to-peer industry dynamics are contributing to the security problem."
+      ],
+      [
+        "0bafcffb9274aafe39830da451e6f44f38f434a4",
+        "Plutus: Scalable Secure File Sharing on Untrusted Storage Plutus is a cryptographic storage system that enables secure file sharing without placing much trust on the file servers. In particular, it makes novel use of cryptographic primitives to protect and share files. Plutus features highly scalable key management while allowing individual users to retain direct control over who gets access to their files. We explain the mechanisms in Plutus to reduce the number of cryptographic keys exchanged between users by using filegroups, distinguish file read and write access, handle user revocation efficiently, and allow an untrusted server to authorize file writes. We have built a prototype of Plutus on OpenAFS. Measurements of this prototype show that Plutus achieves strong security with overhead comparable to systems that encrypt all network traffic."
+      ],
+      [
+        "205d9beb9499fe4eebb2ff008d3eb57e9f823622",
+        "NLSR: named-data link state routing protocol This paper presents the design of the Named-data Link State Routing protocol (NLSR), a routing protocol for Named Data Networking (NDN). Since NDN uses names to identify and retrieve data, NLSR propagates reachability to name prefixes instead of IP prefixes. Moreover, NLSR differs from IP-based link-state routing protocols in two fundamental ways. First, NLSR uses Interest/Data packets to disseminate routing updates, directly benefiting from NDN's data authenticity. Second, NLSR produces a list of ranked forwarding options for each name prefix to facilitate NDN's adaptive forwarding strategies. In this paper we discuss NLSR's main design choices on (1) a hierarchical naming scheme for routers, keys, and routing updates, (2) a hierarchical trust model for routing within a single administrative domain, (3) a hop-by-hop synchronization protocol to replace the traditional network-wide flooding for routing update dissemination, and (4) a simple way to rank multiple forwarding options. Compared with IP-based link state routing, NLSR offers more efficient update dissemination, built-in update authentication, and native support of multipath forwarding."
+      ],
+      [
+        "18e7dde371cf17ca4089a4a59660483e70160b09",
+        "Named data networking Named Data Networking (NDN) is one of five projects funded by the U.S. National Science Foundation under its Future Internet Architecture Program. NDN has its roots in an earlier project, Content-Centric Networking (CCN), which Van Jacobson first publicly presented in 2006. The NDN project investigates Jacobson's proposed evolution from today's host-centric network architecture (IP) to a data-centric network architecture (NDN). This conceptually simple shift has far-reaching implications for how we design, develop, deploy, and use networks and applications. We describe the motivation and vision of this new architecture, and its basic components and operations. We also provide a snapshot of its current design, development status, and research challenges. More information about the project, including prototype implementations, publications, and annual reports, is available on named-data.net."
+      ],
+      [
+        "2c2360e3015f1433671ec715ce0b71c42b46e7b5",
+        "A measurement study of Napster and Gnutella as examples of peer-to-peer file sharing systems In this paper, we present and analyze an extensive measurement study of Napster and Gnutella."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "3fa284afe4d429c0805d95a4bd9564a7be0c8de3",
+        "The Evolution of the Peer-to-Peer File Sharing Industry and the Security Risks for Users Peer-to-peer file sharing is a growing security risk for firms and individuals. Users who participate in these networks to share music, pictures, and video are subject to many security risks including inadvertent publishing of private information, exposure to viruses and worms, and the consequences of spyware. In this paper, we examine the peer-to-peer file sharing phenomena, including an overview of the industry, its business models, and evolution. We describe the information security risks users' face including personal identification disclosure and leakage of proprietary business information. We illustrate those risks through honey-pot experiments and discuss how peer-to-peer industry dynamics are contributing to the security problem."
+      ],
+      [
+        "2c2360e3015f1433671ec715ce0b71c42b46e7b5",
+        "A measurement study of Napster and Gnutella as examples of peer-to-peer file sharing systems In this paper, we present and analyze an extensive measurement study of Napster and Gnutella."
+      ],
+      [
+        "0bafcffb9274aafe39830da451e6f44f38f434a4",
+        "Plutus: Scalable Secure File Sharing on Untrusted Storage Plutus is a cryptographic storage system that enables secure file sharing without placing much trust on the file servers. In particular, it makes novel use of cryptographic primitives to protect and share files. Plutus features highly scalable key management while allowing individual users to retain direct control over who gets access to their files. We explain the mechanisms in Plutus to reduce the number of cryptographic keys exchanged between users by using filegroups, distinguish file read and write access, handle user revocation efficiently, and allow an untrusted server to authorize file writes. We have built a prototype of Plutus on OpenAFS. Measurements of this prototype show that Plutus achieves strong security with overhead comparable to systems that encrypt all network traffic."
+      ],
+      [
+        "4c5cc196232e15cd54c81993ab0aeb334fa8b585",
+        "Leveraging Peer Centrality in the Designof Socially-Informed Peer-to-Peer Systems Social applications mine user social graphs to improve performance in search, provide recommendations, allow resource sharing and increase data privacy. When such applications are implemented on a peer-to-peer (P2P) architecture, the social graph is distributed on the P2P system: the traversal of the social graph translates into a socially-informed routing in the peer-to-peer layer. In this work we introduce the model of a projection graph that is the result of decentralizing a social graph onto a peer-to-peer network. We focus on three social network metrics: degree, node betweenness and edge betweenness centrality and analytically formulate the relation between metrics in the social graph and in the projection graph. We demonstrate with an application scenario on real social networks the usability of the projection graph properties in designing social search applications and unstructured P2P overlays that exhibit improved performance and reduced overhead over baseline scenarios."
+      ],
+      [
+        "9bdca67c6b2e3b0a906b7e58195be584b2dec8ee",
+        "An expanding reference library for Peer-to-Peer content Many Peer-to-Peer (P2P) networks have emerged as scalable platforms for enabling file-sharing and content-distribution applications. Due to their reliance on decentralized models encompassing millions of users, P2P networks are subjected to being infested with contraband material, copyright infringing content, as well as malicious viruses and programs. Moreover, the dynamics involved as users join and leave these networks make investigating them quite complex and time-dependent. To that end, this paper presents PxP, a tool that creates an expanding reference library for content that appears on P2P networks. PxP continuously searches the P2P networks for new files, downloads and fingerprints them, deletes them, and add their meta data to a public reference library. We envision that this library will aid investigators in criminal investigations that involve contraband material, civil investigations with copyright infringement content. In addition, this library can be used to speed up forensics examination of media through skipping over some of the files shared on P2P networks and in validating carving tools. We assess the performance of our framework through analysis, simulations and real experiments for content collected from the Gnutella P2P network."
+      ]
+    ],
+    "delta": -0.10455576489028545
+  },
+  {
+    "dataset": "scidocs",
+    "variant": "confidence",
+    "reason": "largest expansion harm",
+    "qid": "6197dbd691037a412b67df688541df7c9ae87c0d",
+    "query": "Posterior distribution analysis for Bayesian inference in neural networks",
+    "expansion": "In the realm of machine learning and artificial intelligence, posterior distribution analysis plays a crucial role in Bayesian inference within neural networks. This process involves updating our beliefs about parameters based on observed data through iterative calculations. By employing advanced mathematical techniques such as Markov Chain Monte Carlo (MCMC) methods, researchers can effectively explore the complex landscapes of high-dimensional parameter spaces typical of deep neural architectures. These analyses help in understanding how uncertainty propagates through the network during training, enabling more robust model predictions and improved generalization capabilities. Through careful examination of these distributions, practitioners gain valuable insights into the reliability and effectiveness of their neural network models, ultimately guiding them",
+    "C": 0.9460248351097107,
+    "E": 0.0009531565068755299,
+    "U": 0.06324506005356718,
+    "R": 0.4859473765176314,
+    "claims": [
+      {
+        "claim": "In the realm of machine learning and artificial intelligence, posterior distribution analysis plays a crucial role in Bayesian inference within neural networks.",
+        "support_doc": "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "support_chunk": 0,
+        "support_text": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation.",
+        "contradiction_doc": "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "contradiction_text": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation.",
+        "entailment": 0.0035001870710402727,
+        "contradiction": 0.001399395288899541,
+        "neutral": 0.9951004385948181,
+        "score": 0.0035001870710402727,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "This process involves updating our beliefs about parameters based on observed data through iterative calculations.",
+        "support_doc": "57344d036f349600e918be3c0676bde7f47ad7bf",
+        "support_chunk": 0,
+        "support_text": "Exact Inference Techniques for the Dynamic Analysis of Bayesian Attack Graphs Attack graphs are a powerful tool for security risk assessment by analysing network vulnerabilities and the paths attackers can use to compromise valuable network resources. The uncertainty about the attacker’s behaviour and capabilities make Bayesian networks suitable to model attack graphs to perform static and dynamic analysis. Previous approaches have focused on the formalization of traditional attack graphs into a Bayesian model rather than proposing mechanisms for their analysis. In this paper we propose to use efficient algorithms to make exact inference in Bayesian attack graphs, enabling the static and dynamic network risk assessments. To support the validity of our proposed approach we have performed an extensive experimental evaluation on synthetic Bayesian attack graphs with different topologies, showing the computational advantages in terms of time and memory use of the proposed techniques when compared to existing approaches.",
+        "contradiction_doc": "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "contradiction_text": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation.",
+        "entailment": 0.00024707557167857885,
+        "contradiction": 0.00029991433257237077,
+        "neutral": 0.999657154083252,
+        "score": 0.00024707557167857885,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "By employing advanced mathematical techniques such as Markov Chain Monte Carlo (MCMC) methods, researchers can effectively explore the complex landscapes of high-dimensional parameter spaces typical of deep neural architectures.",
+        "support_doc": "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "support_chunk": 0,
+        "support_text": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation.",
+        "contradiction_doc": "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "contradiction_text": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation.",
+        "entailment": 0.00038895916077308357,
+        "contradiction": 0.0013669359032064676,
+        "neutral": 0.9982441663742065,
+        "score": 0.00038895916077308357,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "These analyses help in understanding how uncertainty propagates through the network during training, enabling more robust model predictions and improved generalization capabilities.",
+        "support_doc": "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "support_chunk": 0,
+        "support_text": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation.",
+        "contradiction_doc": "2878bd8a17c2ba7c4df445cd88dd7fc2cb44e15d",
+        "contradiction_text": "Bayesian Modeling with Gaussian Processes using the GPstuff Toolbox Gaussian processes (GP) are powerful tools for probabilistic modeling purposes. They can be used to define prior distributions over latent functions in hierarchical Bayesian models. The prior over functions is defined implicitly by the mean and covariance function, which determine the smoothness and variability of the function. The inference can then be conducted directly in the function space by evaluating or approximating the posterior process. Despite their attractive theoretical properties GPs provide practical challenges in their implementation. GPstuff is a versatile collection of computational tools for GP models compatible with Linux and Windows MATLAB and Octave. It includes, among others, various inference methods, sparse approximations and tools for model assessment. In this work, we review these tools and demonstrate the use of GPstuff in several models.",
+        "entailment": 0.0003412002988625318,
+        "contradiction": 0.00016445246001239866,
+        "neutral": 0.9995261430740356,
+        "score": 0.0003412002988625318,
+        "status": "unsupported candidate"
+      },
+      {
+        "claim": "Through careful examination of these distributions, practitioners gain valuable insights into the reliability and effectiveness of their neural network models, ultimately guiding them",
+        "support_doc": "57344d036f349600e918be3c0676bde7f47ad7bf",
+        "support_chunk": 0,
+        "support_text": "Exact Inference Techniques for the Dynamic Analysis of Bayesian Attack Graphs Attack graphs are a powerful tool for security risk assessment by analysing network vulnerabilities and the paths attackers can use to compromise valuable network resources. The uncertainty about the attacker’s behaviour and capabilities make Bayesian networks suitable to model attack graphs to perform static and dynamic analysis. Previous approaches have focused on the formalization of traditional attack graphs into a Bayesian model rather than proposing mechanisms for their analysis. In this paper we propose to use efficient algorithms to make exact inference in Bayesian attack graphs, enabling the static and dynamic network risk assessments. To support the validity of our proposed approach we have performed an extensive experimental evaluation on synthetic Bayesian attack graphs with different topologies, showing the computational advantages in terms of time and memory use of the proposed techniques when compared to existing approaches.",
+        "contradiction_doc": "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "contradiction_text": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation.",
+        "entailment": 0.0002883604320231825,
+        "contradiction": 0.00023787144164089113,
+        "neutral": 0.999523401260376,
+        "score": 0.0002883604320231825,
+        "status": "unsupported candidate"
+      }
+    ],
+    "weights": [
+      0.261158626311733,
+      0.24773195663049974,
+      0.2555933599477627,
+      0.23551605711000456
+    ],
+    "adjusted": [
+      0.34935556401608525,
+      0.33139451932232944,
+      0.16615067035658115,
+      0.15309924630500416
+    ],
+    "base_docs": [
+      [
+        "43c46282c1f4cf2e718387d2c136a66d9c832cd1",
+        "Inference Over Distribution of Posterior Class Probabilities for Reliable Bayesian Classification and Object-Level Perception State of the art Bayesian classification approaches typically maintain a posterior distribution over possible classes given available sensor observations (images). Yet, while these approaches fuse all classifier outputs thus far, they do not provide any indication regarding how reliable the posterior classification is, thus limiting its functionality in terms of autonomous systems and robotics. On the other hand, current deep learning based classifiers provide an uncertainty measure, thereby quantifying model uncertainty. However, they do so on a single frame basis and do not consider a sequential framework. In this letter, we develop a novel approach that infers a distribution over posterior class probabilities, while accounting for model uncertainty. This distribution enables reasoning about uncertainty in the posterior classification and, therefore, is of prime importance for robust classification, object-level perception in uncertain and ambiguous scenarios, and for safe autonomy in general. The distribution of the posterior class probability has no known analytical solution; thus, we propose to approximate this distribution via sampling. We evaluate our approach in simulation and using real images fed into a convolutional neural network classifier."
+      ],
+      [
+        "30667550901b9420e02c7d61cdf8fa7d5db207af",
+        "Bayesian Learning for Neural Networks"
+      ],
+      [
+        "9346a6fc28681eaa56fcf71816bc2070d786062e",
+        "Variational Sequential Monte Carlo Many recent advances in large scale probabilistic inference rely on variational methods. The success of variational approaches depends on (i) formulating a flexible parametric family of distributions, and (ii) optimizing the parameters to find the member of this family that most closely approximates the exact posterior. In this paper we present a new approximating family of distributions, the variational sequential Monte Carlo (VSMC) family, and show how to optimize it in variational inference. VSMC melds variational inference (VI) and sequential Monte Carlo (SMC), providing practitioners with flexible, accurate, and powerful Bayesian inference. The VSMC family is a variational family that can approximate the posterior arbitrarily well, while still allowing for efficient optimization of its parameters. We demonstrate its utility on state space models, stochastic volatility models for financial data, and deep Markov models of brain neural circuits."
+      ],
+      [
+        "d9c4b1ca997583047a8721b7dfd9f0ea2efdc42c",
+        "Learning Inference Models for Computer Vision Computer vision can be understood as the ability to perform inference on image data. Breakthroughs in computer vision technology are often marked by advances in inference techniques, as even the model design is often dictated by the complexity of inference in them. This thesis proposes learning based inference schemes and demonstrates applications in computer vision. We propose techniques for inference in both generative and discriminative computer vision models. Despite their intuitive appeal, the use of generative models in vision is hampered by the difficulty of posterior inference, which is often too complex or too slow to be practical. We propose techniques for improving inference in two widely used techniques: Markov Chain Monte Carlo (MCMC) sampling and message-passing inference. Our inference strategy is to learn separate discriminative models that assist Bayesian inference in a generative model. Experiments on a range of generative vision models show that the proposed techniques accelerate the inference process and/or converge to better solutions. A main complication in the design of discriminative models is the inclusion of prior knowledge in a principled way. For better inference in discriminative models, we propose techniques that modify the original model itself, as inference is simple evaluation of the model. We concentrate on convolutional neural network (CNN) models and propose a generalization of standard spatial convolutions, which are the basic building blocks of CNN architectures, to bilateral convolutions. First, we generalize the existing use of bilateral filters and then propose new neural network architectures with learnable bilateral filters, which we call ‘Bilateral Neural Networks’. We show how the bilateral filtering modules can be used for modifying existing CNN architectures for better image segmentation and propose a neural network approach for temporal information propagation in videos. Experiments demonstrate the potential of the proposed bilateral networks on a wide range of vision tasks and datasets. In summary, we propose learning based techniques for better inference in several computer vision models ranging from inverse graphics to freely parameterized neural networks. In generative vision models, our inference techniques alleviate some of the crucial hurdles in Bayesian posterior inference, paving new ways for the use of model based machine learning in vision. In discriminative CNN models, the proposed filter generalizations aid in the design of new neural network architectures that can handle sparse high-dimensional data as well as provide a way for incorporating prior knowledge into CNNs."
+      ],
+      [
+        "11d11c127be2a23596e38e868977188f8eb59cd8",
+        "Bayesian Inference and Learning in Gaussian Process State-Space Models with Particle MCMC State-space models are successfully used in many areas of science, engineering and economics to model time series and dynamical systems. We present a fully Bayesian approach to inference and learning in nonlinear nonparametric statespace models. We place a Gaussian process prior over the transition dynamics, resulting in a flexible model able to capture complex dynamical phenomena. However, to enable efficient inference, we marginalize over the dynamics of the model and instead infer directly the joint smoothing distribution through the use of specially tailored Particle Markov Chain Monte Carlo samplers. Once an approximation of the smoothing distribution is computed, the state transition predictive distribution can be formulated analytically. We make use of sparse Gaussian process models to greatly reduce the computational complexity of the approach."
+      ]
+    ],
+    "ra_docs": [
+      [
+        "43c46282c1f4cf2e718387d2c136a66d9c832cd1",
+        "Inference Over Distribution of Posterior Class Probabilities for Reliable Bayesian Classification and Object-Level Perception State of the art Bayesian classification approaches typically maintain a posterior distribution over possible classes given available sensor observations (images). Yet, while these approaches fuse all classifier outputs thus far, they do not provide any indication regarding how reliable the posterior classification is, thus limiting its functionality in terms of autonomous systems and robotics. On the other hand, current deep learning based classifiers provide an uncertainty measure, thereby quantifying model uncertainty. However, they do so on a single frame basis and do not consider a sequential framework. In this letter, we develop a novel approach that infers a distribution over posterior class probabilities, while accounting for model uncertainty. This distribution enables reasoning about uncertainty in the posterior classification and, therefore, is of prime importance for robust classification, object-level perception in uncertain and ambiguous scenarios, and for safe autonomy in general. The distribution of the posterior class probability has no known analytical solution; thus, we propose to approximate this distribution via sampling. We evaluate our approach in simulation and using real images fed into a convolutional neural network classifier."
+      ],
+      [
+        "30667550901b9420e02c7d61cdf8fa7d5db207af",
+        "Bayesian Learning for Neural Networks"
+      ],
+      [
+        "245414e768c3b8c8288ac0651604a36b1a44a446",
+        "Stochastic Backpropagation and Approximate Inference in Deep Generative Models We marry ideas from deep neural networks and approximate Bayesian inference to derive a generalised class of deep, directed generative models, endowed with a new algorithm for scalable inference and learning. Our algorithm introduces a recognition model to represent an approximate posterior distribution and uses this for optimisation of a variational lower bound. We develop stochastic backpropagation – rules for gradient backpropagation through stochastic variables – and derive an algorithm that allows for joint optimisation of the parameters of both the generative and recognition models. We demonstrate on several real-world data sets that by using stochastic backpropagation and variational inference, we obtain models that are able to generate realistic samples of data, allow for accurate imputations of missing data, and provide a useful tool for high-dimensional data visualisation."
+      ],
+      [
+        "d9c4b1ca997583047a8721b7dfd9f0ea2efdc42c",
+        "Learning Inference Models for Computer Vision Computer vision can be understood as the ability to perform inference on image data. Breakthroughs in computer vision technology are often marked by advances in inference techniques, as even the model design is often dictated by the complexity of inference in them. This thesis proposes learning based inference schemes and demonstrates applications in computer vision. We propose techniques for inference in both generative and discriminative computer vision models. Despite their intuitive appeal, the use of generative models in vision is hampered by the difficulty of posterior inference, which is often too complex or too slow to be practical. We propose techniques for improving inference in two widely used techniques: Markov Chain Monte Carlo (MCMC) sampling and message-passing inference. Our inference strategy is to learn separate discriminative models that assist Bayesian inference in a generative model. Experiments on a range of generative vision models show that the proposed techniques accelerate the inference process and/or converge to better solutions. A main complication in the design of discriminative models is the inclusion of prior knowledge in a principled way. For better inference in discriminative models, we propose techniques that modify the original model itself, as inference is simple evaluation of the model. We concentrate on convolutional neural network (CNN) models and propose a generalization of standard spatial convolutions, which are the basic building blocks of CNN architectures, to bilateral convolutions. First, we generalize the existing use of bilateral filters and then propose new neural network architectures with learnable bilateral filters, which we call ‘Bilateral Neural Networks’. We show how the bilateral filtering modules can be used for modifying existing CNN architectures for better image segmentation and propose a neural network approach for temporal information propagation in videos. Experiments demonstrate the potential of the proposed bilateral networks on a wide range of vision tasks and datasets. In summary, we propose learning based techniques for better inference in several computer vision models ranging from inverse graphics to freely parameterized neural networks. In generative vision models, our inference techniques alleviate some of the crucial hurdles in Bayesian posterior inference, paving new ways for the use of model based machine learning in vision. In discriminative CNN models, the proposed filter generalizations aid in the design of new neural network architectures that can handle sparse high-dimensional data as well as provide a way for incorporating prior knowledge into CNNs."
+      ],
+      [
+        "2878bd8a17c2ba7c4df445cd88dd7fc2cb44e15d",
+        "Bayesian Modeling with Gaussian Processes using the GPstuff Toolbox Gaussian processes (GP) are powerful tools for probabilistic modeling purposes. They can be used to define prior distributions over latent functions in hierarchical Bayesian models. The prior over functions is defined implicitly by the mean and covariance function, which determine the smoothness and variability of the function. The inference can then be conducted directly in the function space by evaluating or approximating the posterior process. Despite their attractive theoretical properties GPs provide practical challenges in their implementation. GPstuff is a versatile collection of computational tools for GP models compatible with Linux and Windows MATLAB and Octave. It includes, among others, various inference methods, sparse approximations and tools for model assessment. In this work, we review these tools and demonstrate the use of GPstuff in several models."
+      ]
+    ],
+    "delta": 0.04876879993731392
+  }
+]

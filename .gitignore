@@ -1,0 +1,19 @@
+# Secrets and local runtime files
+.env
+.env.*
+!.env.example
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+# Large reproducible artifacts
+/data/
+/indexes/
+/qudar_workspace/
+/huggingface_cache/
+/cache.sqlite3*
+*.faiss
+*.safetensors
+*.pt
+*.pth
+*.bin

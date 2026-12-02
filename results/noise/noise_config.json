@@ -1,0 +1,32 @@
+{
+  "source_run": "07fdb65525",
+  "n_per_dataset": 12,
+  "kinds": [
+    "drift",
+    "negation"
+  ],
+  "rates": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "params": {
+    "coefficients": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "eta": 1,
+    "gamma": 0,
+    "evidence_k": 3,
+    "usefulness_k": 3,
+    "usefulness_temperature": 0.1,
+    "constraint_mix": 0.5,
+    "confidence_tau": 2.0,
+    "llm_tau": 3.0
+  },
+  "constant_gate": {
+    "confidence": 0.6000000000000001
+  },
+  "seed": 42
+}
