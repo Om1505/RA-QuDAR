@@ -1,7 +1,13 @@
-# Experimental outputs
+# Experimental Results
 
-The executed notebooks already include tables and plots. Add selected CSV/JSON/PNG exports from the completed Google Drive runs here before submission, if available. This starter does not contain the separately exported result files because they were not attached.
+This directory contains the exported experimental results of the RA-QuDAR project.
 
-Suggested subdirectories: `smoke/`, `full/`, `noise/`.
+## Directory Structure
 
-Prioritize FULL: `config.json`, `frozen_parameters.json`, `dataset_stats.csv`, `final_metrics.csv`, `ablation.csv`, `sensitivity_dev.csv`, `paired_statistics.csv`, `published_comparison.csv`, `query_analysis.csv`, and selected plots. For noise: `noise_config.json`, `noise_summary.csv`, `noise_drops.csv`, `noise_per_query.csv`, and the four noise plots. The FULL reliability JSON files contain the exact expansions required by the noise notebook; retain them in Drive and consider including them if size and redistribution terms permit. Avoid publishing the raw cache or datasets.
+- **smoke/** — Initial functional validation and small-scale evaluation.
+- **full/** — Complete benchmark evaluation on FiQA and SciDocs, including baseline comparisons, ablation studies, hyperparameter sensitivity, reliability calibration, statistical significance tests and computational cost analysis.
+- **noise/** — Exploratory noise robustness evaluation using topic drift and negation with frozen FULL-mode hyperparameters.
+
+Each directory includes the corresponding experimental configurations, evaluation metrics and generated visualizations.
+
+Raw datasets, model checkpoints, retrieval indexes and runtime caches are excluded because they can be regenerated using the provided notebooks.
